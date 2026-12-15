@@ -235,3 +235,59 @@ def test_logged_out_score_is_saved_on_sign_up(live_app, browser):
     assert body["best_first_try"] == total - 2
     assert body["stars"] == 2
     context.close()
+
+
+def _open_question(page, base: str, lesson_id: str, prompt: str) -> None:
+    """Start a lesson's test with only the question that has this prompt."""
+
+    def only_this_question(route):
+        response = route.fetch()
+        start = '<script type="application/json" id="practice-data">'
+        head, rest = response.text().split(start, 1)
+        data, tail = rest.split("</script>", 1)
+        items = [i for i in json.loads(data) if i.get("prompt") == prompt]
+        assert len(items) == 1, f"{prompt!r} is in {lesson_id} {len(items)} times"
+        body = f"{head}{start}{json.dumps(items)}</script>{tail}"
+        route.fulfill(response=response, body=body)
+
+    page.route("**/lessons/*?tab=test", only_this_question)
+    page.goto(f"{base}/lessons/{lesson_id}?tab=test")
+    page.get_by_role("button", name="Start the test").click()
+
+
+def test_answer_without_special_character_is_right_with_a_reminder(live_app, browser):
+    _, base, _ = live_app
+    expect = playwright_api.expect
+    page = browser.new_page()
+    _open_question(page, base, "definite-articles", "the station")
+    root = page.locator("#practice-item")
+    root.locator("input").fill("l'estacio")
+    root.locator("input").press("Enter")
+
+    expect(root.locator(".exercise__explain")).to_contain_text(
+        "Nice, but remember the special character: l'estació"
+    )
+    expect(root.locator("input")).not_to_have_class("input input--error")
+    expect(root.get_by_text("This question comes back at the end.")).to_have_count(0)
+    # The reminder stays until the learner moves on, and the answer counts.
+    next_button = root.get_by_role("button", name="Continue")
+    expect(next_button).to_be_focused()
+    next_button.click()
+    expect(page.locator("#practice-done")).to_be_visible()
+    expect(page.locator("#test-score-text")).to_have_text("1 of 1 right first time")
+
+
+def test_answer_with_special_character_is_praised(live_app, browser):
+    _, base, _ = live_app
+    expect = playwright_api.expect
+    page = browser.new_page()
+    _open_question(page, base, "definite-articles", "the station")
+    root = page.locator("#practice-item")
+    root.locator("input").fill("l'estació")
+    root.get_by_role("button", name="Check").click()
+
+    expect(root.locator(".exercise__explain")).to_contain_text(
+        "Well done for getting the special character!"
+    )
+    expect(page.locator("#practice-done")).to_be_visible()
+    expect(page.locator("#test-score-text")).to_have_text("1 of 1 right first time")

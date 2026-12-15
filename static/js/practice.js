@@ -34,14 +34,23 @@
   let answered = false;
   let finishing = false;
 
+  // app/services/practice_match.py mirrors the matching functions below; keep
+  // the two in step.
   function normalizeAnswer(value) {
     return String(value || "")
       .trim()
       // Phone keyboards type a curly apostrophe (l’estació); treat it as '.
       .replace(/[\u2018\u2019\u02bc`\u00b4]/g, "'")
-      .replace(/[^\p{L}\p{N}\s'-]+/gu, "")
+      // One code per accented letter, however the keyboard sent it.
+      .normalize("NFKC")
+      .replace(/[^\p{L}\p{N}\s'·-]+/gu, "")
       .replace(/\s+/g, " ")
       .toLocaleLowerCase();
+  }
+
+  // Replace special characters with plain ones: à -> a, ç -> c, l·l -> ll.
+  function foldSpecial(text) {
+    return text.normalize("NFD").replace(/[\p{Mn}·]/gu, "");
   }
 
   function acceptedAnswers(item) {
@@ -55,6 +64,43 @@
   function answersMatch(userValue, accepted) {
     const needle = normalizeAnswer(userValue);
     return accepted.some((entry) => normalizeAnswer(entry) === needle);
+  }
+
+  // Check a typed answer. Every result but "wrong" counts as right:
+  // - "exact": spelled right, no special characters in the answer
+  // - "exact_special": spelled right, special characters included
+  // - "missed_special": right once special characters are ignored
+  // - "extra_special": as above, but the answer has no special characters
+  function checkAnswer(userValue, accepted) {
+    const needle = normalizeAnswer(userValue);
+    const hasSpecial = (entry) => {
+      const target = normalizeAnswer(entry);
+      return foldSpecial(target) !== target;
+    };
+    const exact = accepted.find((entry) => normalizeAnswer(entry) === needle);
+    if (exact !== undefined) {
+      return { result: hasSpecial(exact) ? "exact_special" : "exact", matched: exact };
+    }
+    const close = accepted.find(
+      (entry) => foldSpecial(normalizeAnswer(entry)) === foldSpecial(needle)
+    );
+    if (close !== undefined) {
+      return {
+        result: hasSpecial(close) ? "missed_special" : "extra_special",
+        matched: close,
+      };
+    }
+    return { result: "wrong", matched: null };
+  }
+
+  // What to say about the special characters in a right answer, if anything.
+  function specialMessage(result, matched) {
+    const count = [...normalizeAnswer(matched)].filter((c) => foldSpecial(c) !== c).length;
+    const noun = count === 1 ? "special character" : "special characters";
+    if (result === "exact_special") return `Well done for getting the ${noun}!`;
+    if (result === "missed_special") return `Nice, but remember the ${noun}: ${matched}`;
+    if (result === "extra_special") return `Nice, but there are no special characters here: ${matched}`;
+    return "";
   }
 
   function setProgress() {
@@ -86,6 +132,17 @@
     return true;
   }
 
+  // Answered right apart from special characters: it counts as right, but the
+  // test waits for the learner to read the correct spelling.
+  function answerAlmostRight(root, message) {
+    if (answered) return false;
+    answered = true;
+    queue.shift();
+    showExplain(root, message, true);
+    addContinue(root);
+    return true;
+  }
+
   // Answered wrong: show the answer, send the question to the back of the
   // queue, and wait for the learner to read it before moving on.
   function answerWrong(root, message) {
@@ -98,6 +155,11 @@
     note.className = "text-small text-muted";
     note.textContent = "This question comes back at the end.";
     root.appendChild(note);
+    addContinue(root);
+    return true;
+  }
+
+  function addContinue(root) {
     const row = document.createElement("div");
     row.className = "study-actions__end";
     const next = document.createElement("button");
@@ -108,7 +170,6 @@
     row.appendChild(next);
     root.appendChild(row);
     window.setTimeout(() => next.focus(), 0);
-    return true;
   }
 
   function answerMessage(answer, explanation) {
@@ -255,14 +316,22 @@
     function check() {
       if (finishing || answered) return;
       const accepted = acceptedAnswers(item);
-      const ok = answersMatch(input.value, accepted);
+      const { result, matched } = checkAnswer(input.value, accepted);
+      const ok = result !== "wrong";
       input.classList.toggle("input--error", !ok);
       input.disabled = true;
       submit.disabled = true;
       actions.hidden = true;
-      if (ok) {
+      const special = ok ? specialMessage(result, matched) : "";
+      if (result === "exact") {
         showExplain(root, item.explanation || "Correct.", true);
         answerRight(450);
+      } else if (result === "exact_special") {
+        showExplain(root, [special, item.explanation].filter(Boolean).join(" "), true);
+        // Long enough to read the praise.
+        answerRight(1500);
+      } else if (ok) {
+        answerAlmostRight(root, [special, item.explanation].filter(Boolean).join(" - "));
       } else {
         answerWrong(root, answerMessage(accepted[0] || "", item.explanation));
       }
@@ -354,7 +423,8 @@
         status.textContent = "Listening…";
         try {
           const transcript = await Speech.listenOnce({ lang: "ca-ES" });
-          const ok = answersMatch(transcript, [item.speak, ...(item.answers || [])]);
+          const heard = checkAnswer(transcript, [item.speak, ...(item.answers || [])]);
+          const ok = heard.result !== "wrong";
           status.textContent = ok
             ? `Heard: “${transcript}” - close enough.`
             : `Heard: “${transcript}” - model is “${item.speak}”. You can still tap I said it.`;
