@@ -37,44 +37,120 @@
   "sections": [
     {
       "type": "text",
-      "content": "Official A1 reading leans on signs, notices and short web or info texts. Writing is brief replies (often chat-like). This lesson drills both."
+      "content": "Signs and messages use very few words, so one key word often tells you the meaning."
     },
     {
-      "type": "rule",
-      "content": "Scan for key words: obert/tancat, gratis, prohibit, entrada, sortida. Chat replies: D'acord., Fins demà., Sí, gràcies., No puc."
+      "type": "heading",
+      "content": "Open and closed"
     },
     {
       "type": "examples",
       "items": [
         {
+          "catalan": "obert",
+          "english": "open"
+        },
+        {
+          "catalan": "tancat",
+          "english": "closed"
+        },
+        {
           "catalan": "Obert de 9 a 14 h",
           "english": "Open from 9 to 2",
-          "note": "notice / sign"
+          "note": "de … a = from … to"
         },
         {
           "catalan": "Obert de nou a dues",
           "english": "Open from nine to two",
           "note": "the sign above, read aloud"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Going in and out"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "entrada",
+          "english": "entrance, entry"
+        },
+        {
+          "catalan": "sortida",
+          "english": "exit"
+        },
+        {
+          "catalan": "gratis",
+          "english": "free"
         },
         {
           "catalan": "Entrada gratuïta",
           "english": "Free entry",
-          "note": ""
-        },
+          "note": "gratuïta also means free, and matches entrada (feminine)"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "What you must not do"
+    },
+    {
+      "type": "rule",
+      "content": "Prohibit means 'forbidden'. The word after it is what you must not do."
+    },
+    {
+      "type": "examples",
+      "items": [
         {
           "catalan": "Prohibit fumar",
           "english": "No smoking",
-          "note": ""
+          "note": "fumar = to smoke"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Reply to a message"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "D'acord.",
+          "english": "OK."
         },
         {
+          "catalan": "Sí, gràcies.",
+          "english": "Yes, thanks."
+        },
+        {
+          "catalan": "Fins demà!",
+          "english": "See you tomorrow!",
+          "note": "fins = until"
+        },
+        {
+          "catalan": "No puc avui.",
+          "english": "I can't today.",
+          "note": "puc = I can"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "content": "You can join them to make a full reply."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
           "catalan": "D'acord. Fins demà!",
-          "english": "OK. See you tomorrow!",
-          "note": "chat reply"
+          "english": "OK. See you tomorrow!"
         },
         {
           "catalan": "No puc avui. Demà?",
-          "english": "I can't today. Tomorrow?",
-          "note": "chat reply"
+          "english": "I can't today. Tomorrow?"
         }
       ]
     }
@@ -84,7 +160,11 @@
       "id": "sm-p01",
       "kind": "multiple_choice",
       "question": "Sign: «Obert» - what does it mean?",
-      "options": ["Open", "Closed", "Free"],
+      "options": [
+        "Open",
+        "Closed",
+        "Free"
+      ],
       "answer": "Open",
       "explanation": "obert = open."
     },
@@ -92,7 +172,11 @@
       "id": "sm-p02",
       "kind": "multiple_choice",
       "question": "Sign: «Tancat» - what does it mean?",
-      "options": ["Closed", "Open", "Exit"],
+      "options": [
+        "Closed",
+        "Open",
+        "Exit"
+      ],
       "answer": "Closed",
       "explanation": "tancat = closed."
     },
@@ -100,7 +184,11 @@
       "id": "sm-p03",
       "kind": "multiple_choice",
       "question": "Notice: «Entrada gratuïta» means…",
-      "options": ["Free entry", "Paid entry", "No entry"],
+      "options": [
+        "Free entry",
+        "Paid entry",
+        "No entry"
+      ],
       "answer": "Free entry",
       "explanation": "gratuïta = free."
     },
@@ -108,7 +196,11 @@
       "id": "sm-p04",
       "kind": "multiple_choice",
       "question": "Sign: «Prohibit fumar» means…",
-      "options": ["No smoking", "Smoking area", "Exit only"],
+      "options": [
+        "No smoking",
+        "Smoking area",
+        "Exit only"
+      ],
       "answer": "No smoking",
       "explanation": "Prohibit = forbidden."
     },
@@ -140,21 +232,31 @@
       "id": "sm-p08",
       "kind": "type_in",
       "prompt": "Reply to a friend: OK / agreed",
-      "answers": ["D'acord.", "D'acord"],
+      "answers": [
+        "D'acord.",
+        "D'acord"
+      ],
       "explanation": "D'acord."
     },
     {
       "id": "sm-p09",
       "kind": "type_in",
       "prompt": "Reply: See you tomorrow",
-      "answers": ["Fins demà.", "Fins demà", "Fins demà!"],
+      "answers": [
+        "Fins demà.",
+        "Fins demà",
+        "Fins demà!"
+      ],
       "explanation": "Fins demà!"
     },
     {
       "id": "sm-p10",
       "kind": "type_in",
       "prompt": "Reply: I can't today",
-      "answers": ["No puc avui.", "No puc avui"],
+      "answers": [
+        "No puc avui.",
+        "No puc avui"
+      ],
       "explanation": "No puc avui."
     },
     {
@@ -162,7 +264,11 @@
       "kind": "listen_choice",
       "speak": "Obert de nou a dues",
       "question": "What did you hear?",
-      "options": ["Open from nine to two", "Closed all day", "Free entry"],
+      "options": [
+        "Open from nine to two",
+        "Closed all day",
+        "Free entry"
+      ],
       "answer": "Open from nine to two",
       "explanation": "opening hours."
     },
@@ -171,7 +277,11 @@
       "kind": "listen_type",
       "speak": "Fins demà",
       "prompt": "Type the Catalan you hear",
-      "answers": ["Fins demà", "Fins demà.", "Fins demà!"],
+      "answers": [
+        "Fins demà",
+        "Fins demà.",
+        "Fins demà!"
+      ],
       "explanation": "See you tomorrow."
     },
     {

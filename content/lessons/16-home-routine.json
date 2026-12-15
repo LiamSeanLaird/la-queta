@@ -5,61 +5,159 @@
   "summary": "Name rooms at home and say simple daily actions.",
   "deck": "home_daily",
   "words": [
-    { "catalan": "la cuina", "english": "the kitchen" },
-    { "catalan": "el bany", "english": "the bathroom" },
-    { "catalan": "el menjador", "english": "the dining room" },
-    { "catalan": "l'habitació", "english": "the bedroom" },
-    { "catalan": "hi ha", "english": "there is / there are" },
-    { "catalan": "A casa hi ha tres habitacions.", "english": "At home there are three bedrooms." },
-    { "catalan": "Em llevo", "english": "I get up" },
-    { "catalan": "Esmorzo", "english": "I have breakfast" },
-    { "catalan": "Vaig a dormir", "english": "I go to sleep" }
+    {
+      "catalan": "la cuina",
+      "english": "the kitchen"
+    },
+    {
+      "catalan": "el bany",
+      "english": "the bathroom"
+    },
+    {
+      "catalan": "el menjador",
+      "english": "the dining room"
+    },
+    {
+      "catalan": "l'habitació",
+      "english": "the bedroom"
+    },
+    {
+      "catalan": "hi ha",
+      "english": "there is / there are"
+    },
+    {
+      "catalan": "A casa hi ha tres habitacions.",
+      "english": "At home there are three bedrooms."
+    },
+    {
+      "catalan": "Em llevo",
+      "english": "I get up"
+    },
+    {
+      "catalan": "Esmorzo",
+      "english": "I have breakfast"
+    },
+    {
+      "catalan": "Vaig a dormir",
+      "english": "I go to sleep"
+    }
   ],
   "sections": [
     {
-      "type": "text",
-      "content": "Home life at A1: rooms and furniture, plus short daily routines (wake up, eat, sleep, go to work)."
-    },
-    {
-      "type": "rule",
-      "content": "A casa hi ha… to list rooms. Em llevo / Esmorzo / Vaig a treballar / Vaig a dormir for basic routine. Location: a la cuina, al menjador."
+      "type": "heading",
+      "content": "Rooms"
     },
     {
       "type": "examples",
       "items": [
-        { "catalan": "la cuina", "english": "the kitchen", "note": "" },
-        { "catalan": "el bany", "english": "the bathroom", "note": "" },
-        { "catalan": "el menjador", "english": "the dining room", "note": "" },
-        { "catalan": "l'habitació", "english": "the bedroom", "note": "plural: les habitacions" }
+        {
+          "catalan": "la cuina",
+          "english": "the kitchen"
+        },
+        {
+          "catalan": "el bany",
+          "english": "the bathroom"
+        },
+        {
+          "catalan": "el menjador",
+          "english": "the dining room"
+        },
+        {
+          "catalan": "l'habitació",
+          "english": "the bedroom",
+          "note": "plural: les habitacions"
+        }
       ]
     },
     {
+      "type": "heading",
+      "content": "Say what your home has"
+    },
+    {
+      "type": "text",
+      "content": "English changes between 'there is' and 'there are'. Catalan uses 'hi ha' for both. 'A casa' means 'at home'."
+    },
+    {
       "type": "examples",
       "items": [
         {
-          "catalan": "A casa hi ha tres habitacions.",
-          "english": "At home there are three bedrooms.",
-          "note": ""
+          "catalan": "A casa hi ha un menjador.",
+          "english": "At home there is a dining room."
         },
         {
-          "catalan": "La cuina és petita.",
-          "english": "The kitchen is small.",
-          "note": ""
+          "catalan": "A casa hi ha tres habitacions.",
+          "english": "At home there are three bedrooms."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Say which room you are in"
+    },
+    {
+      "type": "text",
+      "content": "As in Ser vs Estar, use 'soc a' (I am in). You will also hear 'estic a'."
+    },
+    {
+      "type": "rule",
+      "content": "A + el becomes al: al menjador. A + la stays the same: a la cuina."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Soc a la cuina.",
+          "english": "I'm in the kitchen."
         },
+        {
+          "catalan": "Soc al menjador.",
+          "english": "I'm in the dining room."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Your day"
+    },
+    {
+      "type": "text",
+      "content": "'Vaig a' means 'I go to'. Put what you are going to do after it."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Em llevo",
+          "english": "I get up"
+        },
+        {
+          "catalan": "Esmorzo",
+          "english": "I have breakfast"
+        },
+        {
+          "catalan": "Vaig a treballar",
+          "english": "I go to work"
+        },
+        {
+          "catalan": "Vaig a dormir",
+          "english": "I go to sleep"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "content": "Add 'a les' (at) and a number to say what time."
+    },
+    {
+      "type": "examples",
+      "items": [
         {
           "catalan": "Em llevo a les set.",
-          "english": "I get up at seven.",
-          "note": ""
+          "english": "I get up at seven."
         },
         {
           "catalan": "Vaig a dormir a les onze.",
-          "english": "I go to sleep at eleven.",
-          "note": ""
-        },
-        {
-          "catalan": "Soc a la cuina.",
-          "english": "I'm in the kitchen.",
-          "note": "location → estar is also common: Estic a la cuina."
+          "english": "I go to sleep at eleven."
         }
       ]
     }
@@ -69,7 +167,11 @@
       "id": "hr-p01",
       "kind": "multiple_choice",
       "question": "‘Kitchen’ is…",
-      "options": ["la cuina", "el bany", "el llit"],
+      "options": [
+        "la cuina",
+        "el bany",
+        "el llit"
+      ],
       "answer": "la cuina",
       "explanation": "la cuina = kitchen."
     },
@@ -77,7 +179,11 @@
       "id": "hr-p02",
       "kind": "multiple_choice",
       "question": "‘Bathroom’ is…",
-      "options": ["el bany", "la cuina", "el menjador"],
+      "options": [
+        "el bany",
+        "la cuina",
+        "el menjador"
+      ],
       "answer": "el bany",
       "explanation": "el bany = bathroom."
     },
@@ -85,7 +191,11 @@
       "id": "hr-p03",
       "kind": "multiple_choice",
       "question": "‘I get up’ is often…",
-      "options": ["Em llevo", "Vaig a dormir", "Esmorzo"],
+      "options": [
+        "Em llevo",
+        "Vaig a dormir",
+        "Esmorzo"
+      ],
       "answer": "Em llevo",
       "explanation": "Em llevo = I get up."
     },
@@ -93,7 +203,11 @@
       "id": "hr-p04",
       "kind": "multiple_choice",
       "question": "‘There is / there are’ is…",
-      "options": ["Hi ha", "Soc", "Vull"],
+      "options": [
+        "Hi ha",
+        "Soc",
+        "Vull"
+      ],
       "answer": "Hi ha",
       "explanation": "Hi ha + noun."
     },
@@ -125,21 +239,31 @@
       "id": "hr-p08",
       "kind": "type_in",
       "prompt": "the kitchen",
-      "answers": ["la cuina", "La cuina"],
+      "answers": [
+        "la cuina",
+        "La cuina"
+      ],
       "explanation": "la cuina."
     },
     {
       "id": "hr-p09",
       "kind": "type_in",
       "prompt": "I get up",
-      "answers": ["Em llevo", "Em llevo.", "em llevo"],
+      "answers": [
+        "Em llevo",
+        "Em llevo.",
+        "em llevo"
+      ],
       "explanation": "Em llevo."
     },
     {
       "id": "hr-p10",
       "kind": "type_in",
       "prompt": "the bathroom",
-      "answers": ["el bany", "El bany"],
+      "answers": [
+        "el bany",
+        "El bany"
+      ],
       "explanation": "el bany."
     },
     {
@@ -147,7 +271,11 @@
       "kind": "listen_choice",
       "speak": "la cuina",
       "question": "What did you hear?",
-      "options": ["the kitchen", "the bathroom", "the bedroom"],
+      "options": [
+        "the kitchen",
+        "the bathroom",
+        "the bedroom"
+      ],
       "answer": "the kitchen",
       "explanation": "la cuina."
     },
@@ -156,7 +284,10 @@
       "kind": "listen_type",
       "speak": "Em llevo",
       "prompt": "Type the Catalan you hear",
-      "answers": ["Em llevo", "em llevo"],
+      "answers": [
+        "Em llevo",
+        "em llevo"
+      ],
       "explanation": "I get up."
     },
     {

@@ -5,56 +5,159 @@
   "summary": "Name close family and say who people are with meu / meva.",
   "deck": "family",
   "words": [
-    { "catalan": "la mare", "english": "the mother" },
-    { "catalan": "el pare", "english": "the father" },
-    { "catalan": "els pares", "english": "the parents" },
-    { "catalan": "el germà / la germana", "english": "the brother / the sister" },
-    { "catalan": "el fill / la filla", "english": "the son / the daughter" },
-    { "catalan": "el meu / la meva", "english": "my (masculine / feminine)" },
-    { "catalan": "els meus / les meves", "english": "my (plural)" },
-    { "catalan": "Aquesta és la meva mare.", "english": "This is my mother." }
+    {
+      "catalan": "la mare",
+      "english": "the mother"
+    },
+    {
+      "catalan": "el pare",
+      "english": "the father"
+    },
+    {
+      "catalan": "els pares",
+      "english": "the parents"
+    },
+    {
+      "catalan": "el germà / la germana",
+      "english": "the brother / the sister"
+    },
+    {
+      "catalan": "el fill / la filla",
+      "english": "the son / the daughter"
+    },
+    {
+      "catalan": "el meu / la meva",
+      "english": "my (masculine / feminine)"
+    },
+    {
+      "catalan": "els meus / les meves",
+      "english": "my (plural)"
+    },
+    {
+      "catalan": "Aquesta és la meva mare.",
+      "english": "This is my mother."
+    }
   ],
   "sections": [
     {
-      "type": "text",
-      "content": "A1 domestic/personal scenarios expect you to talk about immediate family: parents, siblings, children, and partners - often with possessives."
-    },
-    {
-      "type": "rule",
-      "content": "el meu / la meva + family noun. els meus / les meves for plurals. El meu germà; la meva germana; els meus pares."
-    },
-    {
-      "type": "examples",
-      "items": [
-        { "catalan": "la mare", "english": "the mother", "note": "" },
-        { "catalan": "el pare", "english": "the father", "note": "" },
-        { "catalan": "els pares", "english": "the parents", "note": "mother and father together" },
-        { "catalan": "el germà / la germana", "english": "the brother / the sister", "note": "" },
-        { "catalan": "el fill / la filla", "english": "the son / the daughter", "note": "els fills = the children" }
-      ]
+      "type": "heading",
+      "content": "Close family"
     },
     {
       "type": "examples",
       "items": [
         {
+          "catalan": "la mare",
+          "english": "the mother"
+        },
+        {
+          "catalan": "el pare",
+          "english": "the father"
+        },
+        {
+          "catalan": "el germà / la germana",
+          "english": "the brother / the sister"
+        },
+        {
+          "catalan": "el fill / la filla",
+          "english": "the son / the daughter"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "content": "For a mixed group, Catalan uses the masculine plural."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "els pares",
+          "english": "the parents",
+          "note": "mother and father together"
+        },
+        {
+          "catalan": "els fills",
+          "english": "the children",
+          "note": "sons and daughters together"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Say 'my'"
+    },
+    {
+      "type": "text",
+      "content": "English has one word for 'my'. In Catalan it matches the family member, like an adjective, and keeps 'the' in front: 'el meu pare' is literally 'the my father'."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "el meu pare",
+          "english": "my father",
+          "note": "masculine"
+        },
+        {
+          "catalan": "la meva mare",
+          "english": "my mother",
+          "note": "feminine"
+        },
+        {
+          "catalan": "els meus pares",
+          "english": "my parents",
+          "note": "masculine plural"
+        },
+        {
+          "catalan": "les meves germanes",
+          "english": "my sisters",
+          "note": "feminine plural"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Introduce your family"
+    },
+    {
+      "type": "text",
+      "content": "'This is' changes too: 'aquest és' for a man, 'aquesta és' for a woman."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Aquest és el meu germà.",
+          "english": "This is my brother."
+        },
+        {
           "catalan": "Aquesta és la meva mare.",
-          "english": "This is my mother.",
-          "note": ""
+          "english": "This is my mother."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Say more about them"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Tinc un germà i una germana.",
+          "english": "I have a brother and a sister.",
+          "note": "tinc = I have"
         },
         {
           "catalan": "El meu pare es diu Joan.",
           "english": "My father's name is Joan.",
-          "note": ""
-        },
-        {
-          "catalan": "Tinc un germà i una germana.",
-          "english": "I have a brother and a sister.",
-          "note": ""
+          "note": "es diu = he/she is called"
         },
         {
           "catalan": "Els meus fills viuen a Girona.",
           "english": "My children live in Girona.",
-          "note": ""
+          "note": "viuen = they live"
         }
       ]
     }
@@ -64,7 +167,11 @@
       "id": "fam-p01",
       "kind": "multiple_choice",
       "question": "‘Mother’ is…",
-      "options": ["la mare", "el pare", "el fill"],
+      "options": [
+        "la mare",
+        "el pare",
+        "el fill"
+      ],
       "answer": "la mare",
       "explanation": "la mare = mother."
     },
@@ -72,7 +179,11 @@
       "id": "fam-p02",
       "kind": "multiple_choice",
       "question": "‘My brother’ is…",
-      "options": ["el meu germà", "la meva germana", "els meus pares"],
+      "options": [
+        "el meu germà",
+        "la meva germana",
+        "els meus pares"
+      ],
       "answer": "el meu germà",
       "explanation": "el meu + masculine noun."
     },
@@ -80,7 +191,11 @@
       "id": "fam-p03",
       "kind": "multiple_choice",
       "question": "‘Parents’ is usually…",
-      "options": ["els pares", "les mares", "els fills"],
+      "options": [
+        "els pares",
+        "les mares",
+        "els fills"
+      ],
       "answer": "els pares",
       "explanation": "els pares covers both parents."
     },
@@ -88,7 +203,11 @@
       "id": "fam-p04",
       "kind": "multiple_choice",
       "question": "‘My sister’ is…",
-      "options": ["la meva germana", "el meu germà", "la meva mare"],
+      "options": [
+        "la meva germana",
+        "el meu germà",
+        "la meva mare"
+      ],
       "answer": "la meva germana",
       "explanation": "la meva + feminine."
     },
@@ -120,21 +239,30 @@
       "id": "fam-p08",
       "kind": "type_in",
       "prompt": "my mother",
-      "answers": ["la meva mare", "La meva mare"],
+      "answers": [
+        "la meva mare",
+        "La meva mare"
+      ],
       "explanation": "la meva mare."
     },
     {
       "id": "fam-p09",
       "kind": "type_in",
       "prompt": "my father",
-      "answers": ["el meu pare", "El meu pare"],
+      "answers": [
+        "el meu pare",
+        "El meu pare"
+      ],
       "explanation": "el meu pare."
     },
     {
       "id": "fam-p10",
       "kind": "type_in",
       "prompt": "the parents",
-      "answers": ["els pares", "Els pares"],
+      "answers": [
+        "els pares",
+        "Els pares"
+      ],
       "explanation": "els pares."
     },
     {
@@ -142,7 +270,11 @@
       "kind": "listen_choice",
       "speak": "la meva mare",
       "question": "What did you hear?",
-      "options": ["my mother", "my father", "my sister"],
+      "options": [
+        "my mother",
+        "my father",
+        "my sister"
+      ],
       "answer": "my mother",
       "explanation": "la meva mare."
     },
@@ -151,7 +283,10 @@
       "kind": "listen_type",
       "speak": "el meu germà",
       "prompt": "Type the Catalan you hear",
-      "answers": ["el meu germà", "El meu germà"],
+      "answers": [
+        "el meu germà",
+        "El meu germà"
+      ],
       "explanation": "my brother."
     },
     {

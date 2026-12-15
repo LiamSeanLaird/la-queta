@@ -35,7 +35,7 @@ The positioning line is "Free Catalan for complete beginners", with "aprèn cata
 - One course: A1.
   A2 and B1 rows exist in the database but are hidden from the hub until content ships; the hub reads "Your A1 course".
 - Lessons with text, rules, examples and a Test (multiple choice, cloze, type-in, listening, speak self-check).
-  Each lesson opens with "Words in this lesson": every word its Test uses, so a learner is never tested on a word the lesson did not give them.
+  Each lesson has "Words in this lesson" (first in vocabulary lessons, last in grammar lessons, where the words only make sense once the idea is taught): every word its Test uses, so a learner is never tested on a word the lesson did not give them.
 - Vocab decks with self-graded flashcards on a spaced repetition schedule, plus browse and a daily vocab session with a streak.
 - A "You've finished A1" moment when every A1 lesson is done.
 - On-page SEO and crawl basics: unique titles and descriptions, canonical URLs, JSON-LD, `robots.txt`, `sitemap.xml`, and a `www` to apex redirect.

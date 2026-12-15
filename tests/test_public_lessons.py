@@ -264,9 +264,9 @@ def test_course_nav_only_on_learn_tab(migrated_app, migrated_client):
 def test_learn_tab_opens_with_the_lessons_words(migrated_app, migrated_client):
     _lessons(migrated_app)
     with migrated_app.app_context():
-        words = get_lesson(None, "noun-gender")["words"]
-    assert {"catalan": "la taula", "english": "the table"} in words
-    html = migrated_client.get("/lessons/noun-gender").data.decode()
+        words = get_lesson(None, "food-cafe")["words"]
+    assert {"catalan": "gràcies", "english": "thank you"} in words
+    html = migrated_client.get("/lessons/food-cafe").data.decode()
     block = re.search(r'<section class="lesson-words".*?</section>', html, re.S).group(0)
     # The list comes before the lesson's own sections.
     assert html.index(block) < html.index('id="lesson-sections"')
@@ -275,7 +275,15 @@ def test_learn_tab_opens_with_the_lessons_words(migrated_app, migrated_client):
     assert "The test uses these words. Learn them first." in text
     cells = re.findall(r'<td class="examples__ca" lang="ca">([^<]+)</td>', block)
     assert cells == [word["catalan"] for word in words]
-    assert "petit / petita" in cells
+    assert "un cafè amb llet" in cells
+
+
+def test_words_section_places_the_list_after_the_table(migrated_app, migrated_client):
+    _lessons(migrated_app)
+    html = migrated_client.get("/lessons/ser-vs-estar").data.decode()
+    assert html.count('class="lesson-words"') == 1
+    table = html.index('<td class="lesson-table__ca" lang="ca">nosaltres estem</td>')
+    assert table < html.index('class="lesson-words"') < html.index(">Take the test</a>")
 
 
 def test_lesson_without_words_has_no_words_block(migrated_app, migrated_client):

@@ -5,59 +5,119 @@
   "summary": "Say your job, where you work, and talk about a simple workday.",
   "deck": "work",
   "words": [
-    { "catalan": "la feina", "english": "the job / work" },
-    { "catalan": "Soc professor.", "english": "I'm a teacher." },
-    { "catalan": "Soc cambrer.", "english": "I'm a waiter." },
-    { "catalan": "Treballo en una oficina.", "english": "I work in an office." },
-    { "catalan": "Quina feina fas?", "english": "What job do you do?" },
-    { "catalan": "una entrevista", "english": "an interview" }
+    {
+      "catalan": "la feina",
+      "english": "the job / work"
+    },
+    {
+      "catalan": "Soc professor.",
+      "english": "I'm a teacher."
+    },
+    {
+      "catalan": "Soc cambrer.",
+      "english": "I'm a waiter."
+    },
+    {
+      "catalan": "Treballo en una oficina.",
+      "english": "I work in an office."
+    },
+    {
+      "catalan": "Quina feina fas?",
+      "english": "What job do you do?"
+    },
+    {
+      "catalan": "una entrevista",
+      "english": "an interview"
+    }
   ],
   "sections": [
     {
-      "type": "text",
-      "content": "Work at A1: professions, the workplace, and short lines about hours, interviews and holidays."
+      "type": "heading",
+      "content": "Say your job"
     },
     {
-      "type": "rule",
-      "content": "Soc + profession (Soc professor / Soc cambrera). Treballo a / en… Quina feina fas? Tinc vacances al…"
+      "type": "text",
+      "content": "English says 'I'm a teacher'. Catalan leaves out 'a': 'Soc professor' is literally 'I am teacher'. The job matches the person, so a woman uses the feminine form."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Soc professor.",
+          "english": "I'm a teacher.",
+          "note": "a man"
+        },
+        {
+          "catalan": "Soc professora.",
+          "english": "I'm a teacher.",
+          "note": "a woman"
+        },
+        {
+          "catalan": "Soc cambrer.",
+          "english": "I'm a waiter.",
+          "note": "a man"
+        },
+        {
+          "catalan": "Soc cambrera.",
+          "english": "I'm a waitress.",
+          "note": "a woman"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Ask about someone's job"
     },
     {
       "type": "examples",
       "items": [
         {
           "catalan": "la feina",
-          "english": "the job / work",
-          "note": ""
-        },
-        {
-          "catalan": "Soc professor.",
-          "english": "I'm a teacher.",
-          "note": "a woman says: Soc professora."
-        },
-        {
-          "catalan": "Soc cambrer.",
-          "english": "I'm a waiter.",
-          "note": "a woman says: Soc cambrera."
-        },
-        {
-          "catalan": "Treballo en una oficina.",
-          "english": "I work in an office.",
-          "note": ""
+          "english": "the job / work"
         },
         {
           "catalan": "Quina feina fas?",
           "english": "What job do you do?",
-          "note": ""
-        },
+          "note": "fas = you do"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Say where and when you work"
+    },
+    {
+      "type": "text",
+      "content": "'Treballo' means 'I work'. It comes from 'treballar', an -ar verb like parlar."
+    },
+    {
+      "type": "examples",
+      "items": [
         {
-          "catalan": "Tinc una entrevista demà.",
-          "english": "I have an interview tomorrow.",
-          "note": ""
+          "catalan": "Treballo en una oficina.",
+          "english": "I work in an office."
         },
         {
           "catalan": "Treballo de dilluns a divendres.",
           "english": "I work from Monday to Friday.",
-          "note": ""
+          "note": "de … a = from … to"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Interviews and holidays"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Tinc una entrevista demà.",
+          "english": "I have an interview tomorrow."
+        },
+        {
+          "catalan": "Tinc vacances a l'agost.",
+          "english": "I have holidays in August."
         }
       ]
     }
@@ -67,7 +127,11 @@
       "id": "wk-p01",
       "kind": "multiple_choice",
       "question": "‘Job / work’ is often…",
-      "options": ["la feina", "l'oficina", "l'entrevista"],
+      "options": [
+        "la feina",
+        "l'oficina",
+        "l'entrevista"
+      ],
       "answer": "la feina",
       "explanation": "la feina."
     },
@@ -75,7 +139,11 @@
       "id": "wk-p02",
       "kind": "multiple_choice",
       "question": "‘I work in an office’ is…",
-      "options": ["Treballo en una oficina.", "Soc a l'oficina.", "Vaig a l'oficina."],
+      "options": [
+        "Treballo en una oficina.",
+        "Soc a l'oficina.",
+        "Vaig a l'oficina."
+      ],
       "answer": "Treballo en una oficina.",
       "explanation": "Treballo en…"
     },
@@ -83,7 +151,11 @@
       "id": "wk-p03",
       "kind": "multiple_choice",
       "question": "‘What job do you do?’ is…",
-      "options": ["Quina feina fas?", "On treballes?", "Quina hora és?"],
+      "options": [
+        "Quina feina fas?",
+        "On treballes?",
+        "Quina hora és?"
+      ],
       "answer": "Quina feina fas?",
       "explanation": "Quina feina fas?"
     },
@@ -91,7 +163,11 @@
       "id": "wk-p04",
       "kind": "multiple_choice",
       "question": "‘I'm a waiter’ (m) is often…",
-      "options": ["Soc cambrer.", "Soc oficina.", "Faig cambrer."],
+      "options": [
+        "Soc cambrer.",
+        "Soc oficina.",
+        "Faig cambrer."
+      ],
       "answer": "Soc cambrer.",
       "explanation": "Soc + profession."
     },
@@ -123,21 +199,30 @@
       "id": "wk-p08",
       "kind": "type_in",
       "prompt": "What job do you do?",
-      "answers": ["Quina feina fas?", "Quina feina fas"],
+      "answers": [
+        "Quina feina fas?",
+        "Quina feina fas"
+      ],
       "explanation": "Quina feina fas?"
     },
     {
       "id": "wk-p09",
       "kind": "type_in",
       "prompt": "I work in an office",
-      "answers": ["Treballo en una oficina.", "Treballo en una oficina"],
+      "answers": [
+        "Treballo en una oficina.",
+        "Treballo en una oficina"
+      ],
       "explanation": "Treballo en una oficina."
     },
     {
       "id": "wk-p10",
       "kind": "type_in",
       "prompt": "the job",
-      "answers": ["la feina", "La feina"],
+      "answers": [
+        "la feina",
+        "La feina"
+      ],
       "explanation": "la feina."
     },
     {
@@ -145,7 +230,11 @@
       "kind": "listen_choice",
       "speak": "Soc professor",
       "question": "What did you hear?",
-      "options": ["I'm a teacher", "I work tomorrow", "I need help"],
+      "options": [
+        "I'm a teacher",
+        "I work tomorrow",
+        "I need help"
+      ],
       "answer": "I'm a teacher",
       "explanation": "Soc professor."
     },
@@ -154,7 +243,10 @@
       "kind": "listen_type",
       "speak": "Quina feina fas?",
       "prompt": "Type the Catalan you hear",
-      "answers": ["Quina feina fas?", "Quina feina fas"],
+      "answers": [
+        "Quina feina fas?",
+        "Quina feina fas"
+      ],
       "explanation": "job question."
     },
     {

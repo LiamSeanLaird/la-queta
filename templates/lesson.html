@@ -54,13 +54,16 @@
     {% include "_finished_level.html" %}
   </div>
   {% endif %}
-  {% if lesson.words %}
   {% set words_heading_id = "lesson-words-title" %}
+  {# The words come first, unless the lesson places them with a `words` section. #}
+  {% if lesson.words and not lesson.sections | selectattr('type', 'equalto', 'words') | list %}
   {% include "_lesson_words.html" %}
   {% endif %}
   <div class="stack-lg" id="lesson-sections">
     {% for section in lesson.sections %}
-      {% if section.type == 'text' %}
+      {% if section.type == 'heading' %}
+        <h2 class="heading-2 lesson-heading">{{ section.content | keep_affixes }}</h2>
+      {% elif section.type == 'text' %}
         <p class="text-body">{{ section.content | keep_affixes }}</p>
       {% elif section.type == 'rule' %}
         <p class="rule-callout">{{ section.content | keep_affixes }}</p>
@@ -80,6 +83,24 @@
             {% endfor %}
           </tbody>
         </table>
+      {% elif section.type == 'table' %}
+        {% set columns = section['columns'] %}
+        <table class="examples lesson-table">
+          <thead><tr>{% for column in columns %}<th{% if column.lang %} lang="{{ column.lang }}"{% endif %}>{{ column.label }}</th>{% endfor %}</tr></thead>
+          <tbody>
+            {% for row in section['rows'] %}
+            <tr>
+              {% for cell in row %}
+              {% set lang = columns[loop.index0].lang %}
+              <td{% if lang %} class="lesson-table__ca" lang="{{ lang }}"{% endif %}>{{ cell | keep_affixes }}</td>
+              {% endfor %}
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      {% elif section.type == 'words' and lesson.words %}
+        {% set words_heading_class = "heading-2" %}
+        {% include "_lesson_words.html" %}
       {% endif %}
     {% endfor %}
   </div>

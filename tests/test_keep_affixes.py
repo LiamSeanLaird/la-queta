@@ -59,7 +59,7 @@ def test_present_tense_lesson_wraps_endings(migrated_app, migrated_client):
     callouts = re.findall(r'<p class="rule-callout">(.*?)</p>', html, re.S)
     assert callouts
     ar_rule = next(
-        c for c in callouts if c.startswith('<span class="affix">-AR</span> verbs')
+        c for c in callouts if c.startswith('Endings for <span class="affix">-ar</span> verbs')
     )
     for ending in ("-o", "-es", "-a", "-em", "-eu", "-en"):
         assert f'<span class="affix">{ending}</span>' in ar_rule

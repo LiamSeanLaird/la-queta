@@ -60,8 +60,12 @@
   "summary": "Catalan numbers follow clear patterns, so learn the system, not just the words.",
   "sections": [
     {
+      "type": "heading",
+      "content": "One to ten"
+    },
+    {
       "type": "text",
-      "content": "The numbers 1–10 are the foundation and must simply be memorised. From 11 onwards, patterns kick in that let you build any number."
+      "content": "Learn these ten first, because bigger numbers are built from them. One and two match the noun's gender: 'un gat' (one cat), 'una porta' (one door)."
     },
     {
       "type": "examples",
@@ -78,83 +82,86 @@
         },
         {
           "catalan": "tres",
-          "english": "3",
-          "note": ""
+          "english": "3"
         },
         {
           "catalan": "quatre",
-          "english": "4",
-          "note": ""
+          "english": "4"
         },
         {
           "catalan": "cinc",
-          "english": "5",
-          "note": ""
+          "english": "5"
         },
         {
           "catalan": "sis",
-          "english": "6",
-          "note": ""
+          "english": "6"
         },
         {
           "catalan": "set",
-          "english": "7",
-          "note": ""
+          "english": "7"
         },
         {
           "catalan": "vuit",
-          "english": "8",
-          "note": ""
+          "english": "8"
         },
         {
           "catalan": "nou",
-          "english": "9",
-          "note": ""
+          "english": "9"
         },
         {
           "catalan": "deu",
-          "english": "10",
-          "note": ""
+          "english": "10"
         }
       ]
     },
     {
-      "type": "rule",
-      "content": "11–16 all end in -ze and must be learned: onze, dotze, tretze, catorze, quinze, setze. From 17 to 19 the pattern is 'ten + unit': disset (17), divuit (18), dinou (19)."
+      "type": "heading",
+      "content": "Eleven to sixteen"
+    },
+    {
+      "type": "text",
+      "content": "These six all end in -ze. Learn them by heart."
     },
     {
       "type": "examples",
       "items": [
         {
           "catalan": "onze",
-          "english": "11",
-          "note": "irregular"
+          "english": "11"
         },
         {
           "catalan": "dotze",
-          "english": "12",
-          "note": "irregular"
+          "english": "12"
         },
         {
           "catalan": "tretze",
-          "english": "13",
-          "note": "irregular"
+          "english": "13"
         },
         {
           "catalan": "catorze",
-          "english": "14",
-          "note": "irregular"
+          "english": "14"
         },
         {
           "catalan": "quinze",
-          "english": "15",
-          "note": "irregular"
+          "english": "15"
         },
         {
           "catalan": "setze",
-          "english": "16",
-          "note": "last of the -ze numbers"
-        },
+          "english": "16"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Seventeen to nineteen"
+    },
+    {
+      "type": "rule",
+      "content": "17, 18 and 19 are 'ten' plus a number from one to ten."
+    },
+    {
+      "type": "examples",
+      "items": [
         {
           "catalan": "disset",
           "english": "17",
@@ -173,17 +180,57 @@
       ]
     },
     {
-      "type": "rule",
-      "content": "The tens are: vint (20), trenta (30), quaranta (40), cinquanta (50), seixanta (60), setanta (70), vuitanta (80), noranta (90). To combine, use 'i' (and): vint-i-un (21), trenta-dos (32), etc. Note: only 21–29 use 'i'; from 30+ the hyphen is used without 'i'."
+      "type": "heading",
+      "content": "The tens"
     },
     {
       "type": "examples",
       "items": [
         {
           "catalan": "vint",
-          "english": "20",
-          "note": ""
+          "english": "20"
         },
+        {
+          "catalan": "trenta",
+          "english": "30"
+        },
+        {
+          "catalan": "quaranta",
+          "english": "40"
+        },
+        {
+          "catalan": "cinquanta",
+          "english": "50"
+        },
+        {
+          "catalan": "seixanta",
+          "english": "60"
+        },
+        {
+          "catalan": "setanta",
+          "english": "70"
+        },
+        {
+          "catalan": "vuitanta",
+          "english": "80"
+        },
+        {
+          "catalan": "noranta",
+          "english": "90"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "The numbers in between"
+    },
+    {
+      "type": "rule",
+      "content": "From 21 to 29, put -i- (and) in the middle. From 31 up, use only a hyphen."
+    },
+    {
+      "type": "examples",
+      "items": [
         {
           "catalan": "vint-i-un",
           "english": "21",
@@ -195,63 +242,52 @@
           "note": "vint + i + cinc"
         },
         {
-          "catalan": "trenta",
-          "english": "30",
-          "note": ""
-        },
-        {
           "catalan": "trenta-dos",
           "english": "32",
-          "note": "trenta + dos (no 'i')"
-        },
-        {
-          "catalan": "quaranta",
-          "english": "40",
-          "note": ""
-        },
-        {
-          "catalan": "cinquanta",
-          "english": "50",
-          "note": ""
-        },
-        {
-          "catalan": "seixanta",
-          "english": "60",
-          "note": ""
-        },
-        {
-          "catalan": "setanta",
-          "english": "70",
-          "note": ""
-        },
-        {
-          "catalan": "vuitanta",
-          "english": "80",
-          "note": ""
-        },
-        {
-          "catalan": "noranta",
-          "english": "90",
-          "note": ""
+          "note": "trenta + dos, no i"
         }
       ]
     },
     {
-      "type": "rule",
-      "content": "Hundreds: cent (100), dos-cents / dues-centes (200), tres-cents (300)... Note that 200+ agree in gender: dos-cents metres but dues-centes persones. Mil (1,000) and milió (1,000,000) do not change for gender."
+      "type": "heading",
+      "content": "Hundreds and thousands"
+    },
+    {
+      "type": "text",
+      "content": "'Cent' is 100. For 200, 300 and so on, put the number first: 'dos-cents' is 'two hundreds'."
     },
     {
       "type": "examples",
       "items": [
         {
           "catalan": "cent",
-          "english": "100",
-          "note": ""
+          "english": "100"
         },
+        {
+          "catalan": "cinc-cents",
+          "english": "500"
+        },
+        {
+          "catalan": "mil",
+          "english": "1,000"
+        },
+        {
+          "catalan": "un milió",
+          "english": "1,000,000"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "content": "From 200 up, hundreds match the noun's gender. The ending is -cents for masculine and -centes for feminine."
+    },
+    {
+      "type": "examples",
+      "items": [
         {
           "catalan": "dos-cents / dues-centes",
           "english": "200",
-          "note": "masc / fem"
+          "note": "masculine / feminine"
         },
         {
           "catalan": "el bitllet / els bitllets",
@@ -267,27 +303,45 @@
           "catalan": "dues-centes persones",
           "english": "200 people",
           "note": "feminine"
-        },
-        {
-          "catalan": "cinc-cents",
-          "english": "500",
-          "note": ""
-        },
-        {
-          "catalan": "mil",
-          "english": "1,000",
-          "note": ""
-        },
-        {
-          "catalan": "un milió",
-          "english": "1,000,000",
-          "note": ""
         }
       ]
     },
     {
+      "type": "heading",
+      "content": "First, second, third"
+    },
+    {
       "type": "text",
-      "content": "Ordinal numbers (first, second...) are used for dates, floors, and rankings. The most common ones: primer/primera (1st), segon/segona (2nd), tercer/tercera (3rd), quart/quarta (4th), cinquè/cinquena (5th)."
+      "content": "Use these for floors and rankings. They match the noun's gender too."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "primer / primera",
+          "english": "first",
+          "note": "masculine / feminine"
+        },
+        {
+          "catalan": "segon / segona",
+          "english": "second"
+        },
+        {
+          "catalan": "tercer / tercera",
+          "english": "third"
+        },
+        {
+          "catalan": "quart / quarta",
+          "english": "fourth"
+        },
+        {
+          "catalan": "cinquè / cinquena",
+          "english": "fifth"
+        }
+      ]
+    },
+    {
+      "type": "words"
     }
   ],
   "practice": [

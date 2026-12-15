@@ -93,7 +93,7 @@ lessons
   title
   summary
   sort_order     -- lesson JSON `order`; must follow the goal order in content/a1_can_dos.json (the Learn tab), and the file is named NN-<id>.json (tests/test_lesson_order.py)
-  sections_json  -- teach sections: text | rule | examples
+  sections_json  -- teach sections: heading | text | rule | examples | table (own `columns` and `rows`) | words (places the word list)
   words_json     -- lesson JSON `words`: [{catalan, english}], every word the test uses (nouns with their article); shown on the Learn tab and the Test intro
   practice_json  -- practice bank: multiple_choice | cloze | type_in | listen_choice | listen_type | speak
   deck_slug      -- matching vocab deck (lesson JSON `deck`), offered when practice ends
@@ -207,7 +207,8 @@ Only `/`, `/lessons`, `/faq` and `/lessons/<id>` are indexable.
   Both stay public when logged in.
   It still renders before content is seeded (no lesson list).
 - `/lessons/<id>` (Learn and Test tabs, `?tab=test`; the old `?tab=practice` 301-redirects there keeping other args) renders for logged-out visitors.
-  The Learn tab opens with "Words in this lesson" (`templates/_lesson_words.html`, from `words_json`), and the Test intro card shows the same list.
+  The Learn tab opens with "Words in this lesson" (`templates/_lesson_words.html`, from `words_json`), unless the lesson has a `words` section, which shows the list there instead (the grammar lessons put it last, before the test).
+  The Test intro card shows the same list.
   Internally the Test is still called practice: `practice_json`, the API's `practice` key, `practice.js` and the `practice-*` element ids.
   `practice.js` runs the Test as a queue of item indexes: a question answered right leaves it, a question answered wrong goes to the back, and the Test ends when the queue is empty.
   `first_try_correct` is the number of questions never missed; the done panel shows it with stars computed by the same thresholds as `lesson_stars`.

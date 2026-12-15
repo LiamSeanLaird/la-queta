@@ -5,63 +5,142 @@
   "summary": "Talk about classes, enrol on a course, and name common learning places.",
   "deck": "education",
   "words": [
-    { "catalan": "el curs", "english": "the course" },
-    { "catalan": "la classe", "english": "the class" },
-    { "catalan": "la inscripció", "english": "the enrolment" },
-    { "catalan": "l'escola d'adults", "english": "the adult school" },
-    { "catalan": "Faig un curs de català.", "english": "I'm doing a Catalan course." },
-    { "catalan": "Vull fer la inscripció.", "english": "I want to enrol." },
-    { "catalan": "Tinc classe demà al matí.", "english": "I have class tomorrow morning." },
-    { "catalan": "On és el CPNL?", "english": "Where is the CPNL?" }
+    {
+      "catalan": "el curs",
+      "english": "the course"
+    },
+    {
+      "catalan": "la classe",
+      "english": "the class"
+    },
+    {
+      "catalan": "la inscripció",
+      "english": "the enrolment"
+    },
+    {
+      "catalan": "l'escola d'adults",
+      "english": "the adult school"
+    },
+    {
+      "catalan": "Faig un curs de català.",
+      "english": "I'm doing a Catalan course."
+    },
+    {
+      "catalan": "Vull fer la inscripció.",
+      "english": "I want to enrol."
+    },
+    {
+      "catalan": "Tinc classe demà al matí.",
+      "english": "I have class tomorrow morning."
+    },
+    {
+      "catalan": "On és el CPNL?",
+      "english": "Where is the CPNL?"
+    }
   ],
   "sections": [
     {
-      "type": "text",
-      "content": "Education at A1: places to study, such as the adult school or the CPNL (the public Catalan language centres), and short phrases to enrol or ask about a course."
-    },
-    {
-      "type": "rule",
-      "content": "Faig un curs de… / Estic apuntat/apuntada a… On és l'escola d'adults / el CPNL? Vull fer la inscripció."
+      "type": "heading",
+      "content": "Places to study"
     },
     {
       "type": "examples",
       "items": [
-        { "catalan": "el curs", "english": "the course", "note": "" },
-        { "catalan": "la classe", "english": "the class", "note": "" },
-        { "catalan": "la inscripció", "english": "the enrolment", "note": "" },
-        { "catalan": "l'escola", "english": "the school", "note": "" },
-        { "catalan": "l'institut", "english": "the secondary school", "note": "" },
-        { "catalan": "la universitat", "english": "the university", "note": "" },
-        { "catalan": "l'escola d'adults", "english": "the adult school", "note": "" }
+        {
+          "catalan": "l'escola",
+          "english": "the school"
+        },
+        {
+          "catalan": "l'institut",
+          "english": "the secondary school"
+        },
+        {
+          "catalan": "la universitat",
+          "english": "the university"
+        },
+        {
+          "catalan": "l'escola d'adults",
+          "english": "the adult school"
+        },
+        {
+          "catalan": "el CPNL",
+          "english": "the CPNL",
+          "note": "the public centres that teach Catalan to adults"
+        }
       ]
     },
     {
+      "type": "heading",
+      "content": "Talk about your course"
+    },
+    {
+      "type": "text",
+      "content": "You know 'faig' (I do) and 'tinc' (I have). Use faig for a course and tinc for a class."
+    },
+    {
       "type": "examples",
       "items": [
         {
+          "catalan": "el curs",
+          "english": "the course"
+        },
+        {
+          "catalan": "la classe",
+          "english": "the class"
+        },
+        {
           "catalan": "Faig un curs de català.",
-          "english": "I'm doing a Catalan course.",
-          "note": ""
-        },
-        {
-          "catalan": "On és el CPNL?",
-          "english": "Where is the CPNL?",
-          "note": "language normalisation consortium"
-        },
-        {
-          "catalan": "Vull fer la inscripció.",
-          "english": "I want to enrol / register.",
-          "note": ""
-        },
-        {
-          "catalan": "Estic a l'escola d'adults.",
-          "english": "I'm at the adult school.",
-          "note": ""
+          "english": "I'm doing a Catalan course."
         },
         {
           "catalan": "Tinc classe demà al matí.",
           "english": "I have class tomorrow morning.",
-          "note": ""
+          "note": "al matí = in the morning"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Enrol"
+    },
+    {
+      "type": "text",
+      "content": "'Vull' means 'I want'. To enrol, Catalan says 'do the enrolment'."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "la inscripció",
+          "english": "the enrolment"
+        },
+        {
+          "catalan": "Vull fer la inscripció.",
+          "english": "I want to enrol.",
+          "note": "fer = to do"
+        },
+        {
+          "catalan": "Estic apuntat / apuntada a un curs.",
+          "english": "I'm enrolled on a course.",
+          "note": "man / woman"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Find the place"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "On és el CPNL?",
+          "english": "Where is the CPNL?"
+        },
+        {
+          "catalan": "Estic a l'escola d'adults.",
+          "english": "I'm at the adult school.",
+          "note": "soc a is also correct"
         }
       ]
     }
@@ -71,7 +150,11 @@
       "id": "ed-p01",
       "kind": "multiple_choice",
       "question": "‘Course’ is…",
-      "options": ["el curs", "la classe", "la inscripció"],
+      "options": [
+        "el curs",
+        "la classe",
+        "la inscripció"
+      ],
       "answer": "el curs",
       "explanation": "el curs."
     },
@@ -79,7 +162,11 @@
       "id": "ed-p02",
       "kind": "multiple_choice",
       "question": "‘I want to enrol’ is often…",
-      "options": ["Vull fer la inscripció.", "On és el CPNL?", "Tinc classe demà al matí."],
+      "options": [
+        "Vull fer la inscripció.",
+        "On és el CPNL?",
+        "Tinc classe demà al matí."
+      ],
       "answer": "Vull fer la inscripció.",
       "explanation": "inscripció = enrolment."
     },
@@ -87,7 +174,11 @@
       "id": "ed-p03",
       "kind": "multiple_choice",
       "question": "Adult school is…",
-      "options": ["l'escola d'adults", "l'institut", "la universitat"],
+      "options": [
+        "l'escola d'adults",
+        "l'institut",
+        "la universitat"
+      ],
       "answer": "l'escola d'adults",
       "explanation": "escola d'adults."
     },
@@ -95,7 +186,11 @@
       "id": "ed-p04",
       "kind": "multiple_choice",
       "question": "‘I'm doing a Catalan course’ is…",
-      "options": ["Faig un curs de català.", "Tinc classe demà al matí.", "Estic a l'escola d'adults."],
+      "options": [
+        "Faig un curs de català.",
+        "Tinc classe demà al matí.",
+        "Estic a l'escola d'adults."
+      ],
       "answer": "Faig un curs de català.",
       "explanation": "Faig un curs de…"
     },
@@ -127,21 +222,30 @@
       "id": "ed-p08",
       "kind": "type_in",
       "prompt": "I'm doing a Catalan course",
-      "answers": ["Faig un curs de català.", "Faig un curs de català"],
+      "answers": [
+        "Faig un curs de català.",
+        "Faig un curs de català"
+      ],
       "explanation": "Faig un curs de català."
     },
     {
       "id": "ed-p09",
       "kind": "type_in",
       "prompt": "the course",
-      "answers": ["el curs", "El curs"],
+      "answers": [
+        "el curs",
+        "El curs"
+      ],
       "explanation": "el curs."
     },
     {
       "id": "ed-p10",
       "kind": "type_in",
       "prompt": "Where is the CPNL?",
-      "answers": ["On és el CPNL?", "On és el CPNL"],
+      "answers": [
+        "On és el CPNL?",
+        "On és el CPNL"
+      ],
       "explanation": "On és el CPNL?"
     },
     {
@@ -149,7 +253,11 @@
       "kind": "listen_choice",
       "speak": "Faig un curs de català",
       "question": "What did you hear?",
-      "options": ["I'm doing a Catalan course", "I work in an office", "I need help"],
+      "options": [
+        "I'm doing a Catalan course",
+        "I work in an office",
+        "I need help"
+      ],
       "answer": "I'm doing a Catalan course",
       "explanation": "curs de català."
     },
@@ -158,7 +266,10 @@
       "kind": "listen_type",
       "speak": "Vull fer la inscripció",
       "prompt": "Type the Catalan you hear",
-      "answers": ["Vull fer la inscripció", "Vull fer la inscripció."],
+      "answers": [
+        "Vull fer la inscripció",
+        "Vull fer la inscripció."
+      ],
       "explanation": "enrolment."
     },
     {

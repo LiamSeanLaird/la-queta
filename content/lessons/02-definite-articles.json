@@ -56,83 +56,36 @@
   ],
   "sections": [
     {
-      "type": "text",
-      "content": "English has one definite article: 'the'. Catalan has four, depending on the gender and number of the noun. There is also a special contracted form used before nouns starting with a vowel or silent h."
-    },
-    {
-      "type": "examples",
-      "items": [
-        {
-          "catalan": "el gat",
-          "english": "the cat (masculine singular)",
-          "note": ""
-        },
-        {
-          "catalan": "la porta",
-          "english": "the door (feminine singular)",
-          "note": ""
-        },
-        {
-          "catalan": "els gats",
-          "english": "the cats (masculine plural)",
-          "note": ""
-        },
-        {
-          "catalan": "les portes",
-          "english": "the doors (feminine plural)",
-          "note": ""
-        }
-      ]
-    },
-    {
-      "type": "rule",
-      "content": "Before a noun starting with a vowel or silent h, 'el' and 'la' contract to 'l'': l'home (the man), l'aigua (the water). 'La' does not contract before an unstressed i- or u-: la universitat, la infermera. Els and les never contract."
-    },
-    {
-      "type": "examples",
-      "items": [
-        {
-          "catalan": "l'home",
-          "english": "the man",
-          "note": "el + home → l'home"
-        },
-        {
-          "catalan": "l'aigua",
-          "english": "the water",
-          "note": "la + aigua → l'aigua"
-        },
-        {
-          "catalan": "l'estació",
-          "english": "the station",
-          "note": "la + estació → l'estació"
-        },
-        {
-          "catalan": "l'aeroport",
-          "english": "the airport",
-          "note": "el + aeroport → l'aeroport"
-        },
-        {
-          "catalan": "els homes",
-          "english": "the men",
-          "note": "plural - no contraction"
-        }
-      ]
+      "type": "heading",
+      "content": "'The' for more than one thing"
     },
     {
       "type": "text",
-      "content": "Catalan also has a 'personal article' used before people's names in informal speech: en (masculine) and la/na (feminine). So a Catalan might say 'en Joan' or 'la Maria'. You'll hear this but don't need to worry about producing it yet."
+      "content": "You know that 'the' is 'el' before a masculine noun and 'la' before a feminine noun. When there is more than one thing, 'the' changes too."
     },
     {
       "type": "rule",
-      "content": "To make a noun plural: nouns ending in -a change it to -es (porta → portes). Most other nouns just add -s (gat → gats, cotxe → cotxes). A few masculine nouns ending in -s add -os (mes → mesos)."
+      "content": "Masculine: el becomes els. Feminine: la becomes les."
+    },
+    {
+      "type": "heading",
+      "content": "Making the noun plural"
+    },
+    {
+      "type": "text",
+      "content": "The noun changes as well. English usually adds -s (cat, cats), and so does Catalan."
+    },
+    {
+      "type": "rule",
+      "content": "Most nouns add -s. Nouns ending in -a change it to -es."
     },
     {
       "type": "examples",
       "items": [
         {
-          "catalan": "la taula → les taules",
-          "english": "the table → the tables",
-          "note": "-a becomes -es"
+          "catalan": "el gat → els gats",
+          "english": "the cat → the cats",
+          "note": "adds -s"
         },
         {
           "catalan": "el tren → els trens",
@@ -145,11 +98,138 @@
           "note": "adds -s"
         },
         {
+          "catalan": "la porta → les portes",
+          "english": "the door → the doors",
+          "note": "-a becomes -es"
+        },
+        {
+          "catalan": "la taula → les taules",
+          "english": "the table → the tables",
+          "note": "-a becomes -es"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "content": "A few masculine nouns ending in -s add -os."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
           "catalan": "el mes → els mesos",
           "english": "the month → the months",
           "note": "adds -os"
         }
       ]
+    },
+    {
+      "type": "heading",
+      "content": "Before a vowel, el and la become l'"
+    },
+    {
+      "type": "text",
+      "content": "English says 'an apple', not 'a apple', because two vowel sounds together are awkward. Catalan avoids the same thing by shortening 'the'. The letter h is silent in Catalan, so a noun starting with h counts too."
+    },
+    {
+      "type": "rule",
+      "content": "Before a noun starting with a vowel or h, el and la both become l'."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "l'home",
+          "english": "the man",
+          "note": "el + home"
+        },
+        {
+          "catalan": "l'aeroport",
+          "english": "the airport",
+          "note": "el + aeroport"
+        },
+        {
+          "catalan": "l'aigua",
+          "english": "the water",
+          "note": "la + aigua"
+        },
+        {
+          "catalan": "l'estació",
+          "english": "the station",
+          "note": "la + estació"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "content": "Els and les never shorten: l'home (the man), but els homes (the men)."
+    },
+    {
+      "type": "heading",
+      "content": "When la stays la"
+    },
+    {
+      "type": "text",
+      "content": "There is one exception. It depends on stress, the part of a word you say loudest. In 'universitat' that is the end: u-ni-ver-si-TAT."
+    },
+    {
+      "type": "rule",
+      "content": "La stays la before i- or u- when that part of the word is not stressed."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "la universitat",
+          "english": "the university",
+          "note": "stress on -tat"
+        },
+        {
+          "catalan": "la infermera",
+          "english": "the nurse (a woman)",
+          "note": "stress on -me-"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Every 'the' together"
+    },
+    {
+      "type": "table",
+      "columns": [
+        {
+          "label": "Noun"
+        },
+        {
+          "label": "One",
+          "lang": "ca"
+        },
+        {
+          "label": "More than one",
+          "lang": "ca"
+        }
+      ],
+      "rows": [
+        [
+          "masculine",
+          "el gat",
+          "els gats"
+        ],
+        [
+          "feminine",
+          "la porta",
+          "les portes"
+        ],
+        [
+          "starts with a vowel or h",
+          "l'home",
+          "els homes"
+        ]
+      ]
+    },
+    {
+      "type": "words"
     }
   ],
   "practice": [

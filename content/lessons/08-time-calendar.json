@@ -5,67 +5,196 @@
   "summary": "Say the day, ask the time, and place events on the calendar.",
   "deck": "days_months",
   "words": [
-    { "catalan": "dilluns", "english": "Monday" },
-    { "catalan": "dimarts", "english": "Tuesday" },
-    { "catalan": "dimecres", "english": "Wednesday" },
-    { "catalan": "dijous", "english": "Thursday" },
-    { "catalan": "divendres", "english": "Friday" },
-    { "catalan": "dissabte", "english": "Saturday" },
-    { "catalan": "diumenge", "english": "Sunday" },
-    { "catalan": "avui / demà / ahir", "english": "today / tomorrow / yesterday" },
-    { "catalan": "Avui és dilluns.", "english": "Today is Monday." },
-    { "catalan": "Quina hora és?", "english": "What time is it?" },
-    { "catalan": "Són les tres.", "english": "It's three o'clock." },
-    { "catalan": "Ens veiem demà.", "english": "See you tomorrow." }
+    {
+      "catalan": "dilluns",
+      "english": "Monday"
+    },
+    {
+      "catalan": "dimarts",
+      "english": "Tuesday"
+    },
+    {
+      "catalan": "dimecres",
+      "english": "Wednesday"
+    },
+    {
+      "catalan": "dijous",
+      "english": "Thursday"
+    },
+    {
+      "catalan": "divendres",
+      "english": "Friday"
+    },
+    {
+      "catalan": "dissabte",
+      "english": "Saturday"
+    },
+    {
+      "catalan": "diumenge",
+      "english": "Sunday"
+    },
+    {
+      "catalan": "avui / demà / ahir",
+      "english": "today / tomorrow / yesterday"
+    },
+    {
+      "catalan": "Avui és dilluns.",
+      "english": "Today is Monday."
+    },
+    {
+      "catalan": "Quina hora és?",
+      "english": "What time is it?"
+    },
+    {
+      "catalan": "Són les tres.",
+      "english": "It's three o'clock."
+    },
+    {
+      "catalan": "Ens veiem demà.",
+      "english": "See you tomorrow."
+    }
   ],
   "sections": [
     {
-      "type": "text",
-      "content": "Days, months, and clock time show up across A1 situations: appointments, transport, and daily plans."
+      "type": "heading",
+      "content": "The days of the week"
     },
     {
-      "type": "rule",
-      "content": "Days: dilluns… diumenge (no capital needed in Catalan). Quina hora és? → Són les tres / És la una. Avui, demà, ahir. El cap de setmana."
+      "type": "text",
+      "content": "English writes the days with a capital letter. Catalan uses a small one. All seven days start with 'di'."
     },
     {
       "type": "examples",
       "items": [
-        { "catalan": "dilluns", "english": "Monday", "note": "" },
-        { "catalan": "dimarts", "english": "Tuesday", "note": "" },
-        { "catalan": "dimecres", "english": "Wednesday", "note": "" },
-        { "catalan": "dijous", "english": "Thursday", "note": "" },
-        { "catalan": "divendres", "english": "Friday", "note": "" },
-        { "catalan": "dissabte", "english": "Saturday", "note": "" },
-        { "catalan": "diumenge", "english": "Sunday", "note": "" }
+        {
+          "catalan": "dilluns",
+          "english": "Monday"
+        },
+        {
+          "catalan": "dimarts",
+          "english": "Tuesday"
+        },
+        {
+          "catalan": "dimecres",
+          "english": "Wednesday"
+        },
+        {
+          "catalan": "dijous",
+          "english": "Thursday"
+        },
+        {
+          "catalan": "divendres",
+          "english": "Friday"
+        },
+        {
+          "catalan": "dissabte",
+          "english": "Saturday"
+        },
+        {
+          "catalan": "diumenge",
+          "english": "Sunday"
+        },
+        {
+          "catalan": "el cap de setmana",
+          "english": "the weekend"
+        }
       ]
     },
     {
+      "type": "heading",
+      "content": "Yesterday, today and tomorrow"
+    },
+    {
+      "type": "text",
+      "content": "To say what day it is, use 'és' (is), as in Ser vs Estar."
+    },
+    {
       "type": "examples",
       "items": [
         {
+          "catalan": "ahir",
+          "english": "yesterday"
+        },
+        {
+          "catalan": "avui",
+          "english": "today"
+        },
+        {
+          "catalan": "demà",
+          "english": "tomorrow"
+        },
+        {
           "catalan": "Avui és dilluns.",
-          "english": "Today is Monday.",
-          "note": ""
+          "english": "Today is Monday."
         },
         {
-          "catalan": "Quina hora és?",
-          "english": "What time is it?",
-          "note": ""
-        },
-        {
-          "catalan": "Són les tres.",
-          "english": "It's three o'clock.",
-          "note": ""
+          "catalan": "Demà és dimarts.",
+          "english": "Tomorrow is Tuesday."
         },
         {
           "catalan": "Ens veiem demà.",
           "english": "See you tomorrow.",
-          "note": ""
+          "note": "literally 'we see each other tomorrow'"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "What time is it?"
+    },
+    {
+      "type": "text",
+      "content": "To say the hour, Catalan counts hours: 'It's three o'clock' is literally 'They are the three'. 'Hora' (hour) is feminine, so the numbers take 'la' or 'les'."
+    },
+    {
+      "type": "rule",
+      "content": "One o'clock is a single hour: És la una. Every other hour is plural: Són les + number."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Quina hora és?",
+          "english": "What time is it?"
+        },
+        {
+          "catalan": "És la una.",
+          "english": "It's one o'clock.",
+          "note": "one hour: és la"
+        },
+        {
+          "catalan": "Són les dues.",
+          "english": "It's two o'clock.",
+          "note": "more than one: són les"
+        },
+        {
+          "catalan": "Són les tres.",
+          "english": "It's three o'clock."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Say which month"
+    },
+    {
+      "type": "text",
+      "content": "For 'in' a month, use 'al', or 'a l'' if the month starts with a vowel. Months take a small letter too."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "al maig",
+          "english": "in May"
+        },
+        {
+          "catalan": "a l'agost",
+          "english": "in August"
         },
         {
           "catalan": "El meu aniversari és al maig.",
-          "english": "My birthday is in May.",
-          "note": "al + month"
+          "english": "My birthday is in May."
         }
       ]
     }
@@ -75,7 +204,11 @@
       "id": "tc-p01",
       "kind": "multiple_choice",
       "question": "‘Monday’ is…",
-      "options": ["dilluns", "dimarts", "diumenge"],
+      "options": [
+        "dilluns",
+        "dimarts",
+        "diumenge"
+      ],
       "answer": "dilluns",
       "explanation": "dilluns = Monday."
     },
@@ -83,7 +216,11 @@
       "id": "tc-p02",
       "kind": "multiple_choice",
       "question": "‘What time is it?’ is…",
-      "options": ["Quina hora és?", "Quin dia és?", "Quant val?"],
+      "options": [
+        "Quina hora és?",
+        "Quin dia és?",
+        "Quant val?"
+      ],
       "answer": "Quina hora és?",
       "explanation": "Quina hora és?"
     },
@@ -91,7 +228,11 @@
       "id": "tc-p03",
       "kind": "multiple_choice",
       "question": "‘Tomorrow’ is…",
-      "options": ["demà", "avui", "ahir"],
+      "options": [
+        "demà",
+        "avui",
+        "ahir"
+      ],
       "answer": "demà",
       "explanation": "demà = tomorrow."
     },
@@ -99,7 +240,11 @@
       "id": "tc-p04",
       "kind": "multiple_choice",
       "question": "‘It's three o'clock’ is often…",
-      "options": ["Són les tres.", "És la tres.", "Són el tres."],
+      "options": [
+        "Són les tres.",
+        "És la tres.",
+        "Són el tres."
+      ],
       "answer": "Són les tres.",
       "explanation": "Són les + hour (plural hours)."
     },
@@ -131,21 +276,30 @@
       "id": "tc-p08",
       "kind": "type_in",
       "prompt": "What time is it?",
-      "answers": ["Quina hora és?", "Quina hora és"],
+      "answers": [
+        "Quina hora és?",
+        "Quina hora és"
+      ],
       "explanation": "Quina hora és?"
     },
     {
       "id": "tc-p09",
       "kind": "type_in",
       "prompt": "today",
-      "answers": ["avui", "Avui"],
+      "answers": [
+        "avui",
+        "Avui"
+      ],
       "explanation": "avui."
     },
     {
       "id": "tc-p10",
       "kind": "type_in",
       "prompt": "Saturday",
-      "answers": ["dissabte", "Dissabte"],
+      "answers": [
+        "dissabte",
+        "Dissabte"
+      ],
       "explanation": "dissabte."
     },
     {
@@ -153,7 +307,11 @@
       "kind": "listen_choice",
       "speak": "Quina hora és?",
       "question": "What did you hear?",
-      "options": ["What time is it?", "What day is it?", "See you tomorrow"],
+      "options": [
+        "What time is it?",
+        "What day is it?",
+        "See you tomorrow"
+      ],
       "answer": "What time is it?",
       "explanation": "time question."
     },
@@ -162,7 +320,10 @@
       "kind": "listen_type",
       "speak": "Són les tres",
       "prompt": "Type the Catalan you hear",
-      "answers": ["Són les tres", "Són les tres."],
+      "answers": [
+        "Són les tres",
+        "Són les tres."
+      ],
       "explanation": "It's three o'clock."
     },
     {

@@ -44,40 +44,101 @@
   ],
   "sections": [
     {
-      "type": "text",
-      "content": "Café and bar life is core A1: asking for things politely, naming drinks and food, and understanding prices or ‘here you are’."
-    },
-    {
-      "type": "rule",
-      "content": "Vull… / Em posa… / Un cafè, si us plau. Use si us plau for please; gràcies for thanks."
+      "type": "heading",
+      "content": "Please and thank you"
     },
     {
       "type": "examples",
       "items": [
         {
+          "catalan": "si us plau",
+          "english": "please"
+        },
+        {
+          "catalan": "gràcies",
+          "english": "thank you"
+        },
+        {
+          "catalan": "de res",
+          "english": "you're welcome"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Order something"
+    },
+    {
+      "type": "text",
+      "content": "The simplest way to order is to name the thing and add 'si us plau'. 'Amb' means 'with' and 'llet' means 'milk'."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Un cafè, si us plau.",
+          "english": "A coffee, please."
+        },
+        {
           "catalan": "Un cafè amb llet, si us plau.",
-          "english": "A coffee with milk, please.",
-          "note": ""
+          "english": "A coffee with milk, please."
         },
         {
           "catalan": "Una aigua, si us plau.",
           "english": "A water, please.",
           "note": "a glass or bottle"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "content": "You can also start with 'Vull…' (I want…) or 'Em posa…?' (Can I have…?)."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Vull un cafè.",
+          "english": "I want a coffee."
         },
         {
+          "catalan": "Em posa una aigua, si us plau?",
+          "english": "Can I have a water, please?"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Understand the waiter"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
           "catalan": "Què vol beure?",
-          "english": "What would you like to drink?",
-          "note": "waiter → customer"
+          "english": "What would you like to drink?"
+        },
+        {
+          "catalan": "Aquí té.",
+          "english": "Here you are."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Pay"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Quant val?",
+          "english": "How much is it?"
         },
         {
           "catalan": "El compte, si us plau.",
           "english": "The bill, please.",
-          "note": ""
-        },
-        {
-          "catalan": "Quant val?",
-          "english": "How much is it?",
-          "note": ""
+          "note": "el compte = the bill"
         }
       ]
     }

@@ -68,8 +68,12 @@
   ],
   "sections": [
     {
+      "type": "heading",
+      "content": "The question words"
+    },
+    {
       "type": "text",
-      "content": "Question words are your most powerful tool as a beginner. Even with limited vocabulary, you can point at things, ask what they're called, ask where things are, and ask someone to slow down. Master these and you can navigate almost any situation."
+      "content": "English questions often start with a word like 'who', 'where' or 'why'. Catalan has the same kind of words. The last column shows roughly how they sound."
     },
     {
       "type": "examples",
@@ -122,8 +126,16 @@
       ]
     },
     {
+      "type": "heading",
+      "content": "Ask a question with them"
+    },
+    {
       "type": "rule",
-      "content": "To form a question in Catalan, simply put the question word at the start. The verb order is usually: question word + verb + subject. For example: On és la cuina? (Where is the kitchen?) - on (where) + és (is) + la cuina (the kitchen)."
+      "content": "Put the question word first, then the verb."
+    },
+    {
+      "type": "text",
+      "content": "'On és la cuina?' (Where is the kitchen?) is on (where) + és (is) + la cuina (the kitchen)."
     },
     {
       "type": "examples",
@@ -157,12 +169,25 @@
           "catalan": "Quin és el teu nom?",
           "english": "What is your name?",
           "note": "literally 'which is your name'"
+        },
+        {
+          "catalan": "Què vol dir...?",
+          "english": "What does ... mean?",
+          "note": "vol dir = means / wants to say"
         }
       ]
     },
     {
+      "type": "heading",
+      "content": "Quant and quin match the noun"
+    },
+    {
+      "type": "text",
+      "content": "'Quant' (how much, how many) and 'quin' (which, what) change to match the noun after them, like an adjective."
+    },
+    {
       "type": "rule",
-      "content": "Quant (how much / how many) and quin (which / what) agree with the noun that follows, like an adjective: quant (masculine), quanta (feminine), quants (masculine plural), quantes (feminine plural). In the same way: quin, quina, quins, quines."
+      "content": "Quant has four forms: quant, quanta, quants, quantes. So does quin: quin, quina, quins, quines."
     },
     {
       "type": "examples",
@@ -190,8 +215,16 @@
       ]
     },
     {
+      "type": "heading",
+      "content": "Yes or no questions"
+    },
+    {
+      "type": "text",
+      "content": "English adds 'do': 'You speak English' becomes 'Do you speak English?'. Catalan adds nothing."
+    },
+    {
       "type": "rule",
-      "content": "A yes/no question has no question word and no extra word like English 'do'. Use the same words as the statement and let your voice rise at the end: Parles anglès. (You speak English.) → Parles anglès? (Do you speak English?)"
+      "content": "Use the same words as the statement and let your voice rise at the end: Parles anglès. (You speak English.) → Parles anglès? (Do you speak English?)"
     },
     {
       "type": "examples",
@@ -214,8 +247,16 @@
       ]
     },
     {
+      "type": "heading",
+      "content": "Ask politely"
+    },
+    {
+      "type": "text",
+      "content": "'Puc' means 'can I' and 'pots' means 'can you'. Both come from the verb 'poder' (to be able to)."
+    },
+    {
       "type": "rule",
-      "content": "Use 'puc' (can I) and 'pots' (can you) to make polite requests. These come from the verb 'poder' (to be able to). Puc fer servir el bany? (Can I use the bathroom?) - puc + fer servir + el bany. Pots repetir? (Can you repeat?) - pots + repetir."
+      "content": "After puc or pots, put a verb in its base form: Pots repetir? (Can you repeat?)"
     },
     {
       "type": "examples",
@@ -244,13 +285,11 @@
           "catalan": "Pots parlar més fort?",
           "english": "Can you speak louder?",
           "note": ""
-        },
-        {
-          "catalan": "Què vol dir...?",
-          "english": "What does ... mean?",
-          "note": "vol dir = means / wants to say"
         }
       ]
+    },
+    {
+      "type": "words"
     }
   ],
   "practice": [

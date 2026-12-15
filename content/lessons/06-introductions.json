@@ -33,40 +33,107 @@
   "sections": [
     {
       "type": "text",
-      "content": "At A1 you need a small set of ready-made phrases for meeting people: greeting, giving your name, saying where you live or come from, and asking the same of others."
+      "content": "These are the phrases you need when you meet someone. Learn each one whole, then put in your own details."
     },
     {
-      "type": "rule",
-      "content": "Use Em dic… for ‘My name is…’ and Soc de… for origin. Com et dius? asks someone's name (informal)."
+      "type": "heading",
+      "content": "Say your name"
+    },
+    {
+      "type": "text",
+      "content": "'Em dic…' means 'I am called…'. To ask someone else, say 'Com et dius?', which is 'How are you called?'. It is informal, for friends and people your own age."
     },
     {
       "type": "examples",
       "items": [
         {
           "catalan": "Hola, em dic Liam.",
-          "english": "Hi, my name is Liam.",
-          "note": ""
+          "english": "Hi, my name is Liam."
         },
         {
-          "catalan": "Soc d'Irlanda.",
-          "english": "I'm from Ireland.",
-          "note": "de + vowel → d'"
-        },
-        {
-          "catalan": "Visc a Barcelona.",
-          "english": "I live in Barcelona.",
-          "note": ""
-        },
-        {
-          "catalan": "Encantat / Encantada.",
-          "english": "Nice to meet you.",
-          "note": "m / f"
+          "catalan": "Com et dius?",
+          "english": "What's your name?",
+          "note": "informal"
         }
       ]
     },
     {
-      "type": "rule",
-      "content": "Keep answers short. At A1, clear stock phrases beat long sentences."
+      "type": "heading",
+      "content": "Say where you are from"
+    },
+    {
+      "type": "text",
+      "content": "You know 'soc' (I am) from Ser vs Estar. Add 'de' (from) and the place: 'Soc de…'."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Soc de Girona.",
+          "english": "I'm from Girona."
+        },
+        {
+          "catalan": "Soc d'Irlanda.",
+          "english": "I'm from Ireland.",
+          "note": "de becomes d' before a vowel"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Say where you live"
+    },
+    {
+      "type": "text",
+      "content": "'Visc' means 'I live'. Use 'a' (in) before a town or city."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Visc a Barcelona.",
+          "english": "I live in Barcelona."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Say 'nice to meet you'"
+    },
+    {
+      "type": "text",
+      "content": "This word matches the person who says it, like an adjective. A man says 'encantat' and a woman says 'encantada'."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Encantat / Encantada.",
+          "english": "Nice to meet you.",
+          "note": "man / woman speaking"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "A first conversation"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Hola, em dic Marta. Com et dius?",
+          "english": "Hi, my name is Marta. What's your name?"
+        },
+        {
+          "catalan": "Em dic Liam. Encantat.",
+          "english": "My name is Liam. Nice to meet you."
+        },
+        {
+          "catalan": "Soc d'Irlanda. Visc a Barcelona.",
+          "english": "I'm from Ireland. I live in Barcelona."
+        }
+      ]
     }
   ],
   "practice": [

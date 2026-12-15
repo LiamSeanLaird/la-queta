@@ -25,13 +25,19 @@ def test_every_lesson_example_is_marked_catalan(migrated_app, migrated_client):
         seed_all()
     for path in sorted((ROOT / "content" / "lessons").glob("*.json")):
         lesson = json.loads(path.read_text())
-        # The "Words in this lesson" list comes first, then the examples.
-        examples = [word["catalan"] for word in lesson.get("words", [])] + [
+        # The "Words in this lesson" list comes first, then the examples, unless
+        # the lesson ends with a `words` section.
+        words = [word["catalan"] for word in lesson.get("words", [])]
+        examples = [
             item["catalan"]
             for section in lesson["sections"]
             if section["type"] == "examples"
             for item in section.get("items", [])
         ]
+        if lesson["sections"][-1]["type"] == "words":
+            examples += words
+        else:
+            examples = words + examples
         if not examples:
             continue
         html = migrated_client.get(f"/lessons/{lesson['id']}").get_data(as_text=True)

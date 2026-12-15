@@ -32,40 +32,85 @@
   ],
   "sections": [
     {
-      "type": "text",
-      "content": "Getting around a Catalan-speaking city: asking ‘where is…?’, understanding left/right/straight, and recognising place names."
+      "type": "heading",
+      "content": "Ask where a place is"
     },
     {
       "type": "rule",
-      "content": "On és…? = Where is…? A la dreta / a l'esquerra / tot recte. Està a prop / lluny."
+      "content": "On és…? = Where is…? Put the place after it, with el, la or l'."
     },
     {
       "type": "examples",
       "items": [
         {
           "catalan": "On és l'estació?",
-          "english": "Where is the station?",
-          "note": ""
+          "english": "Where is the station?"
         },
         {
           "catalan": "On és el bany?",
-          "english": "Where is the bathroom?",
-          "note": ""
+          "english": "Where is the bathroom?"
         },
         {
+          "catalan": "On és el museu?",
+          "english": "Where is the museum?"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Understand which way"
+    },
+    {
+      "type": "text",
+      "content": "The answer is often one of these three."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
           "catalan": "A la dreta.",
-          "english": "On the right.",
-          "note": ""
+          "english": "On the right."
         },
         {
           "catalan": "A l'esquerra.",
           "english": "On the left.",
-          "note": ""
+          "note": "la becomes l' before a vowel"
         },
         {
           "catalan": "Tot recte.",
-          "english": "Straight ahead.",
-          "note": ""
+          "english": "Straight ahead."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "content": "In a full sentence, use 'és' (is), as you did for places in Ser vs Estar."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "El museu és a la dreta.",
+          "english": "The museum is on the right."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Understand how far"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "L'estació és a prop.",
+          "english": "The station is nearby.",
+          "note": "a prop = near"
+        },
+        {
+          "catalan": "El museu és lluny.",
+          "english": "The museum is far away.",
+          "note": "lluny = far"
         }
       ]
     }
