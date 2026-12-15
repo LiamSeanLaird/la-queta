@@ -14,3 +14,8 @@ dist/
 *.db-shm
 .DS_Store
 instance/
+
+# Local settings and keys
+.claude/settings.local.json
+*.key
+*.pem
