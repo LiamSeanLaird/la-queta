@@ -32,12 +32,8 @@
   ],
   "sections": [
     {
-      "type": "text",
-      "content": "Health care at A1: the CAP (local health centre), the pharmacy and the hospital, and short phrases for feeling unwell - survival Catalan for immediate needs."
-    },
-    {
-      "type": "rule",
-      "content": "Em trobo malament / Em fa mal… + body part. On és la farmàcia / el CAP? Necessito un metge. Tinc cita a les…"
+      "type": "heading",
+      "content": "Say you feel unwell"
     },
     {
       "type": "examples",
@@ -45,27 +41,85 @@
         {
           "catalan": "Em trobo malament.",
           "english": "I feel unwell.",
-          "note": ""
+          "note": "literally 'I find myself badly'"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Say what hurts"
+    },
+    {
+      "type": "text",
+      "content": "English says 'My hand hurts'. Catalan says 'The hand hurts me'. 'Em fa mal' is the 'hurts me' part."
+    },
+    {
+      "type": "rule",
+      "content": "Em fa mal + the part of the body, with el or la."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Em fa mal la mà.",
+          "english": "My hand hurts.",
+          "note": "la mà = the hand"
         },
         {
           "catalan": "Em fa mal el cap.",
           "english": "I have a headache.",
-          "note": ""
+          "note": "el cap = the head"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Get help"
+    },
+    {
+      "type": "text",
+      "content": "'Necessito' means 'I need'. The CAP is the local health centre, where you see a doctor."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Necessito un metge.",
+          "english": "I need a doctor."
         },
         {
           "catalan": "On és la farmàcia?",
-          "english": "Where is the pharmacy?",
-          "note": ""
+          "english": "Where is the pharmacy?"
         },
         {
-          "catalan": "Necessito un metge.",
-          "english": "I need a doctor.",
-          "note": ""
+          "catalan": "On és el CAP?",
+          "english": "Where is the health centre?"
         },
+        {
+          "catalan": "On és l'hospital?",
+          "english": "Where is the hospital?"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Say you have an appointment"
+    },
+    {
+      "type": "text",
+      "content": "You know 'tinc' (I have). 'Cita' means 'appointment'."
+    },
+    {
+      "type": "examples",
+      "items": [
         {
           "catalan": "Tinc cita al CAP.",
-          "english": "I have an appointment at the CAP (health centre).",
-          "note": ""
+          "english": "I have an appointment at the health centre."
+        },
+        {
+          "catalan": "Tinc cita a les tres.",
+          "english": "I have an appointment at three o'clock.",
+          "note": "a les = at"
         }
       ]
     }
@@ -75,7 +129,11 @@
       "id": "he-p01",
       "kind": "multiple_choice",
       "question": "‘Pharmacy’ is…",
-      "options": ["la farmàcia", "l'hospital", "el metge"],
+      "options": [
+        "la farmàcia",
+        "l'hospital",
+        "el metge"
+      ],
       "answer": "la farmàcia",
       "explanation": "la farmàcia."
     },
@@ -83,7 +141,11 @@
       "id": "he-p02",
       "kind": "multiple_choice",
       "question": "‘I feel unwell’ is…",
-      "options": ["Em trobo malament.", "Estic bé.", "Tinc gana."],
+      "options": [
+        "Em trobo malament.",
+        "Estic bé.",
+        "Tinc gana."
+      ],
       "answer": "Em trobo malament.",
       "explanation": "Em trobo malament."
     },
@@ -91,7 +153,11 @@
       "id": "he-p03",
       "kind": "multiple_choice",
       "question": "‘I need a doctor’ is…",
-      "options": ["Necessito un metge.", "On és el CAP?", "Em fa mal."],
+      "options": [
+        "Necessito un metge.",
+        "On és el CAP?",
+        "Em fa mal."
+      ],
       "answer": "Necessito un metge.",
       "explanation": "Necessito un metge."
     },
@@ -99,7 +165,11 @@
       "id": "he-p04",
       "kind": "multiple_choice",
       "question": "Primary care centre is often called…",
-      "options": ["el CAP", "el metro", "la botiga"],
+      "options": [
+        "el CAP",
+        "el metro",
+        "la botiga"
+      ],
       "answer": "el CAP",
       "explanation": "CAP = centre d'atenció primària."
     },
@@ -131,21 +201,30 @@
       "id": "he-p08",
       "kind": "type_in",
       "prompt": "Where is the pharmacy?",
-      "answers": ["On és la farmàcia?", "On és la farmàcia"],
+      "answers": [
+        "On és la farmàcia?",
+        "On és la farmàcia"
+      ],
       "explanation": "On és la farmàcia?"
     },
     {
       "id": "he-p09",
       "kind": "type_in",
       "prompt": "I need a doctor",
-      "answers": ["Necessito un metge.", "Necessito un metge"],
+      "answers": [
+        "Necessito un metge.",
+        "Necessito un metge"
+      ],
       "explanation": "Necessito un metge."
     },
     {
       "id": "he-p10",
       "kind": "type_in",
       "prompt": "I feel unwell",
-      "answers": ["Em trobo malament.", "Em trobo malament"],
+      "answers": [
+        "Em trobo malament.",
+        "Em trobo malament"
+      ],
       "explanation": "Em trobo malament."
     },
     {
@@ -153,7 +232,11 @@
       "kind": "listen_choice",
       "speak": "Em fa mal el cap",
       "question": "What did you hear?",
-      "options": ["I have a headache", "I need a doctor", "Where is the hospital"],
+      "options": [
+        "I have a headache",
+        "I need a doctor",
+        "Where is the hospital"
+      ],
       "answer": "I have a headache",
       "explanation": "Em fa mal el cap."
     },
@@ -162,7 +245,10 @@
       "kind": "listen_type",
       "speak": "On és la farmàcia?",
       "prompt": "Type the Catalan you hear",
-      "answers": ["On és la farmàcia?", "On és la farmàcia"],
+      "answers": [
+        "On és la farmàcia?",
+        "On és la farmàcia"
+      ],
       "explanation": "pharmacy question."
     },
     {

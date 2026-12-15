@@ -28,45 +28,86 @@
   ],
   "sections": [
     {
-      "type": "text",
-      "content": "Shopping at A1 means buying things, asking about price, size and colour, and polite shop talk. Keep exchanges short and clear."
+      "type": "heading",
+      "content": "Ask the price"
     },
     {
-      "type": "rule",
-      "content": "Quant costa? / Quant val? for price. Ho porto = I'll take it. Em pot ensenyar…? to ask to see something. Use si us plau and gràcies."
+      "type": "text",
+      "content": "These two questions mean the same. Use either one."
     },
     {
       "type": "examples",
       "items": [
         {
           "catalan": "Quant costa?",
-          "english": "How much does it cost?",
-          "note": ""
+          "english": "How much does it cost?"
+        },
+        {
+          "catalan": "Quant val?",
+          "english": "How much is it?"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Ask about what you see"
+    },
+    {
+      "type": "text",
+      "content": "'Això' means 'this', so you can point at something without knowing its name."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Em pot ensenyar això, si us plau?",
+          "english": "Can you show me this, please?"
         },
         {
           "catalan": "Quina mida fa?",
           "english": "What size is it?",
-          "note": ""
-        },
+          "note": "mida = size"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Say yes or no"
+    },
+    {
+      "type": "text",
+      "content": "'Massa' means 'too' and 'car' means 'expensive'."
+    },
+    {
+      "type": "examples",
+      "items": [
         {
           "catalan": "Ho porto.",
           "english": "I'll take it.",
-          "note": ""
+          "note": "ho = it"
         },
         {
           "catalan": "És massa car.",
-          "english": "It's too expensive.",
-          "note": ""
-        },
-        {
-          "catalan": "El tiquet, si us plau.",
-          "english": "The receipt, please.",
-          "note": ""
-        },
+          "english": "It's too expensive."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "In the shop"
+    },
+    {
+      "type": "examples",
+      "items": [
         {
           "catalan": "la botiga",
           "english": "the shop",
           "note": "feminine"
+        },
+        {
+          "catalan": "El tiquet, si us plau.",
+          "english": "The receipt, please.",
+          "note": "el tiquet = the receipt"
         }
       ]
     }
@@ -76,7 +117,11 @@
       "id": "sh-p01",
       "kind": "multiple_choice",
       "question": "How do you ask the price?",
-      "options": ["Quant costa?", "On és?", "Qui és?"],
+      "options": [
+        "Quant costa?",
+        "On és?",
+        "Qui és?"
+      ],
       "answer": "Quant costa?",
       "explanation": "Quant costa? / Quant val? = how much."
     },
@@ -84,7 +129,11 @@
       "id": "sh-p02",
       "kind": "multiple_choice",
       "question": "‘I'll take it’ is…",
-      "options": ["Ho porto.", "És massa car.", "Hi ha descompte?"],
+      "options": [
+        "Ho porto.",
+        "És massa car.",
+        "Hi ha descompte?"
+      ],
       "answer": "Ho porto.",
       "explanation": "Ho porto = I'll take it."
     },
@@ -92,7 +141,11 @@
       "id": "sh-p03",
       "kind": "multiple_choice",
       "question": "‘It's too expensive’ is…",
-      "options": ["És massa car.", "Ho porto.", "La botiga."],
+      "options": [
+        "És massa car.",
+        "Ho porto.",
+        "La botiga."
+      ],
       "answer": "És massa car.",
       "explanation": "massa car = too expensive."
     },
@@ -100,7 +153,11 @@
       "id": "sh-p04",
       "kind": "multiple_choice",
       "question": "Shop / store is…",
-      "options": ["la botiga", "el mercat", "el tiquet"],
+      "options": [
+        "la botiga",
+        "el mercat",
+        "el tiquet"
+      ],
       "answer": "la botiga",
       "explanation": "la botiga = the shop."
     },
@@ -132,21 +189,32 @@
       "id": "sh-p08",
       "kind": "type_in",
       "prompt": "How much does it cost?",
-      "answers": ["Quant costa?", "Quant costa", "Quant val?", "Quant val"],
+      "answers": [
+        "Quant costa?",
+        "Quant costa",
+        "Quant val?",
+        "Quant val"
+      ],
       "explanation": "Quant costa? or Quant val?"
     },
     {
       "id": "sh-p09",
       "kind": "type_in",
       "prompt": "I'll take it.",
-      "answers": ["Ho porto.", "Ho porto"],
+      "answers": [
+        "Ho porto.",
+        "Ho porto"
+      ],
       "explanation": "Ho porto."
     },
     {
       "id": "sh-p10",
       "kind": "type_in",
       "prompt": "the shop",
-      "answers": ["la botiga", "La botiga"],
+      "answers": [
+        "la botiga",
+        "La botiga"
+      ],
       "explanation": "la botiga."
     },
     {
@@ -154,7 +222,11 @@
       "kind": "listen_choice",
       "speak": "Quant costa?",
       "question": "What did you hear?",
-      "options": ["How much does it cost?", "Where is it?", "I'll take it"],
+      "options": [
+        "How much does it cost?",
+        "Where is it?",
+        "I'll take it"
+      ],
       "answer": "How much does it cost?",
       "explanation": "price question."
     },
@@ -163,7 +235,10 @@
       "kind": "listen_type",
       "speak": "Ho porto",
       "prompt": "Type the Catalan you hear",
-      "answers": ["Ho porto", "Ho porto."],
+      "answers": [
+        "Ho porto",
+        "Ho porto."
+      ],
       "explanation": "I'll take it."
     },
     {

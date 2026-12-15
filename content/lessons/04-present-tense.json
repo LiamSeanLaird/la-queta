@@ -2,7 +2,7 @@
   "id": "present-tense",
   "title": "Present Tense Verbs",
   "order": 4,
-  "summary": "Most Catalan verbs follow predictable conjugation patterns in the present tense.",
+  "summary": "The ending of a Catalan verb tells you who is doing it, and most verbs follow a few patterns.",
   "deck": "core_verbs",
   "words": [
     {
@@ -60,12 +60,20 @@
   ],
   "sections": [
     {
-      "type": "text",
-      "content": "Catalan verbs are grouped into three conjugation classes based on their infinitive ending: -ar (most common), -er/-re, and -ir. The good news: within each group the pattern is consistent, so once you learn the pattern you can conjugate hundreds of verbs."
+      "type": "heading",
+      "content": "The ending tells you who"
     },
     {
       "type": "text",
-      "content": "Unlike English, Catalan verb endings carry the subject - so the pronoun is often dropped. 'Parlo' means 'I speak' by itself; you don't need 'jo' unless you're emphasising."
+      "content": "In English you say 'I speak', 'you speak', 'we speak'. The verb stays almost the same, so you need 'I', 'you' or 'we'. In Catalan, the end of the verb changes for each person."
+    },
+    {
+      "type": "text",
+      "content": "'Parlo' already means 'I speak', so you can leave out 'jo' (I). Use it when you want to stress who you mean."
+    },
+    {
+      "type": "heading",
+      "content": "The words for each person"
     },
     {
       "type": "examples",
@@ -77,7 +85,7 @@
         {
           "catalan": "tu",
           "english": "you",
-          "note": "informal"
+          "note": "one person, informal"
         },
         {
           "catalan": "ell / ella",
@@ -90,7 +98,7 @@
         {
           "catalan": "vosaltres",
           "english": "you all",
-          "note": "informal plural"
+          "note": "more than one person, informal"
         },
         {
           "catalan": "ells / elles",
@@ -100,8 +108,16 @@
       ]
     },
     {
+      "type": "heading",
+      "content": "Verbs ending in -ar"
+    },
+    {
+      "type": "text",
+      "content": "In a dictionary you find the base form, such as 'parlar' (to speak). To use it, take off -ar and add the ending for the person. Most Catalan verbs are in this group."
+    },
+    {
       "type": "rule",
-      "content": "-AR verbs (e.g. parlar = to speak): drop -ar, add endings: -o, -es, -a, -em, -eu, -en"
+      "content": "Endings for -ar verbs, from 'I' to 'they': -o, -es, -a, -em, -eu, -en."
     },
     {
       "type": "examples",
@@ -109,134 +125,133 @@
         {
           "catalan": "parlo",
           "english": "I speak",
-          "note": ""
+          "note": "jo"
         },
         {
           "catalan": "parles",
           "english": "you speak",
-          "note": "tu - informal"
+          "note": "tu"
         },
         {
           "catalan": "parla",
-          "english": "he/she speaks, you speak",
-          "note": "you = formal vostè"
+          "english": "he/she speaks",
+          "note": "ell / ella, vostè"
         },
         {
           "catalan": "parlem",
           "english": "we speak",
-          "note": ""
+          "note": "nosaltres"
         },
         {
           "catalan": "parleu",
           "english": "you all speak",
-          "note": "vosaltres - informal plural"
+          "note": "vosaltres"
         },
         {
           "catalan": "parlen",
-          "english": "they speak, you all speak",
-          "note": "you all = formal vostès"
+          "english": "they speak",
+          "note": "ells / elles, vostès"
         }
       ]
     },
     {
-      "type": "rule",
-      "content": "-ER/-RE verbs (e.g. perdre = to lose): drop -er/-re, add: -o, -s, (nothing), -em, -eu, -en. A few verbs, like córrer (to run), add -e in the 'you' and 'he/she' forms: corres, corre."
+      "type": "text",
+      "content": "'Vostè' is the polite 'you' for one person, and 'vostès' for several. Vostè uses the he/she form and vostès uses the 'they' form."
     },
     {
-      "type": "examples",
-      "items": [
+      "type": "heading",
+      "content": "Verbs ending in -er/-re and -ir"
+    },
+    {
+      "type": "text",
+      "content": "These work the same way with slightly different endings. 'Perdre' means 'to lose' and 'dormir' means 'to sleep'."
+    },
+    {
+      "type": "rule",
+      "content": "In these verbs, the 'you' form ends in -s and the he/she form has no ending."
+    },
+    {
+      "type": "table",
+      "columns": [
         {
-          "catalan": "perdo",
-          "english": "I lose",
-          "note": ""
+          "label": "Who"
         },
         {
-          "catalan": "perds",
-          "english": "you lose",
-          "note": ""
+          "label": "perdre",
+          "lang": "ca"
         },
         {
-          "catalan": "perd",
-          "english": "he/she loses",
-          "note": "3rd person singular: no ending"
-        },
-        {
-          "catalan": "perdem",
-          "english": "we lose",
-          "note": ""
-        },
-        {
-          "catalan": "perdeu",
-          "english": "you all lose",
-          "note": ""
-        },
-        {
-          "catalan": "perden",
-          "english": "they lose",
-          "note": ""
+          "label": "dormir",
+          "lang": "ca"
         }
+      ],
+      "rows": [
+        [
+          "I",
+          "perdo",
+          "dormo"
+        ],
+        [
+          "you",
+          "perds",
+          "dorms"
+        ],
+        [
+          "he/she",
+          "perd",
+          "dorm"
+        ],
+        [
+          "we",
+          "perdem",
+          "dormim"
+        ],
+        [
+          "you all",
+          "perdeu",
+          "dormiu"
+        ],
+        [
+          "they",
+          "perden",
+          "dormen"
+        ]
       ]
     },
     {
-      "type": "rule",
-      "content": "-IR verbs (e.g. dormir = to sleep): drop -ir, add: -o, -s, (nothing), -im, -iu, -en."
+      "type": "text",
+      "content": "The two verbs differ only for 'we' and 'you all': -em and -eu for perdre, -im and -iu for dormir."
     },
     {
-      "type": "examples",
-      "items": [
-        {
-          "catalan": "dormo",
-          "english": "I sleep",
-          "note": ""
-        },
-        {
-          "catalan": "dorms",
-          "english": "you sleep",
-          "note": ""
-        },
-        {
-          "catalan": "dorm",
-          "english": "he/she sleeps",
-          "note": ""
-        },
-        {
-          "catalan": "dormim",
-          "english": "we sleep",
-          "note": ""
-        },
-        {
-          "catalan": "dormiu",
-          "english": "you all sleep",
-          "note": ""
-        },
-        {
-          "catalan": "dormen",
-          "english": "they sleep",
-          "note": ""
-        }
-      ]
+      "type": "text",
+      "content": "A few verbs, such as córrer (to run), add -e in two forms: corres (you run) and corre (he/she runs)."
+    },
+    {
+      "type": "heading",
+      "content": "Verbs like llegir"
+    },
+    {
+      "type": "text",
+      "content": "Most -ir verbs do one more thing. 'Llegir' (to read) is one of them."
     },
     {
       "type": "rule",
-      "content": "Most -ir verbs, like llegir (to read), add -eix- before the ending in every form except 'we' and 'you all': llegeixo, llegeixes, llegeix, llegim, llegiu, llegeixen."
+      "content": "Add -eix- before the ending in every form except 'we' and 'you all'."
     },
     {
       "type": "examples",
       "items": [
         {
           "catalan": "llegeixo",
-          "english": "I read",
-          "note": ""
+          "english": "I read"
         },
         {
           "catalan": "llegeixes",
-          "english": "you read",
-          "note": ""
+          "english": "you read"
         },
         {
           "catalan": "llegeix",
-          "english": "he/she reads",
-          "note": ""
+          "english": "he/she reads"
         },
         {
           "catalan": "llegim",
@@ -250,34 +265,78 @@
         },
         {
           "catalan": "llegeixen",
-          "english": "they read",
-          "note": ""
+          "english": "they read"
         }
       ]
+    },
+    {
+      "type": "heading",
+      "content": "Verbs with their own forms"
     },
     {
       "type": "text",
-      "content": "Some very common verbs are irregular and must be memorised individually: ser (to be), estar (to be), tenir (to have), anar (to go), fer (to do/make), poder (to be able to), voler (to want). You've already seen ser and estar."
+      "content": "Some of the most common verbs do not follow these patterns, so learn them by heart. You already know two, ser and estar. Here are three more: tenir (to have), anar (to go) and fer (to do, to make)."
     },
     {
-      "type": "examples",
-      "items": [
+      "type": "table",
+      "columns": [
         {
-          "catalan": "tinc / tens / té / tenim / teniu / tenen",
-          "english": "I have / you have / he has...",
-          "note": "tenir - irregular"
+          "label": "Who"
         },
         {
-          "catalan": "vaig / vas / va / anem / aneu / van",
-          "english": "I go / you go / he goes...",
-          "note": "anar - highly irregular"
+          "label": "tenir",
+          "lang": "ca"
         },
         {
-          "catalan": "faig / fas / fa / fem / feu / fan",
-          "english": "I do / you do / he does...",
-          "note": "fer - irregular"
+          "label": "anar",
+          "lang": "ca"
+        },
+        {
+          "label": "fer",
+          "lang": "ca"
         }
+      ],
+      "rows": [
+        [
+          "I",
+          "tinc",
+          "vaig",
+          "faig"
+        ],
+        [
+          "you",
+          "tens",
+          "vas",
+          "fas"
+        ],
+        [
+          "he/she",
+          "té",
+          "va",
+          "fa"
+        ],
+        [
+          "we",
+          "tenim",
+          "anem",
+          "fem"
+        ],
+        [
+          "you all",
+          "teniu",
+          "aneu",
+          "feu"
+        ],
+        [
+          "they",
+          "tenen",
+          "van",
+          "fan"
+        ]
       ]
+    },
+    {
+      "type": "words"
     }
   ],
   "practice": [
@@ -292,7 +351,7 @@
         "parlen"
       ],
       "answer": "parla",
-      "explanation": "-ar 3sg → -a."
+      "explanation": "For -ar verbs, the he/she form ends in -a: parla."
     },
     {
       "id": "pt-p02",
@@ -305,7 +364,7 @@
         "dormen"
       ],
       "answer": "dormim",
-      "explanation": "-ir 1pl → -im."
+      "explanation": "For -ir verbs, the 'we' form ends in -im: dormim."
     },
     {
       "id": "pt-p03",
@@ -316,7 +375,7 @@
         "Yes - you must say 'jo parlo'"
       ],
       "answer": "No - 'parlo' already means 'I speak'",
-      "explanation": "Ending encodes subject."
+      "explanation": "The ending -o already says 'I'."
     },
     {
       "id": "pt-p04",
@@ -329,7 +388,7 @@
         "tenim"
       ],
       "answer": "tinc",
-      "explanation": "tenir 1sg irregular: tinc."
+      "explanation": "Tenir has its own forms. 'I have' is tinc."
     },
     {
       "id": "pt-p05",
@@ -337,7 +396,7 @@
       "prompt": "Nosaltres ___ català. (parlar)",
       "hint": "we speak",
       "answer": "parlem",
-      "explanation": "-ar 1pl → -em."
+      "explanation": "For -ar verbs, the 'we' form ends in -em: parlem."
     },
     {
       "id": "pt-p06",
@@ -345,7 +404,7 @@
       "prompt": "Ell sempre ___ les claus. (perdre)",
       "hint": "he always loses",
       "answer": "perd",
-      "explanation": "-re 3sg → just the stem: perd."
+      "explanation": "For -re verbs, the he/she form has no ending: perd."
     },
     {
       "id": "pt-p07",
@@ -353,7 +412,7 @@
       "prompt": "Jo ___ a casa. (anar)",
       "hint": "I go",
       "answer": "vaig",
-      "explanation": "anar irregular: vaig."
+      "explanation": "Anar has its own forms. 'I go' is vaig."
     },
     {
       "id": "pt-p08",
@@ -363,7 +422,7 @@
         "parlo",
         "jo parlo"
       ],
-      "explanation": "-ar 1sg → -o."
+      "explanation": "The 'I' form ends in -o: parlo."
     },
     {
       "id": "pt-p09",
@@ -373,7 +432,7 @@
         "dormen",
         "ells dormen"
       ],
-      "explanation": "-ir 3pl → -en."
+      "explanation": "For -ir verbs, the 'they' form ends in -en: dormen."
     },
     {
       "id": "pt-p10",
@@ -383,7 +442,7 @@
         "té",
         "ell té"
       ],
-      "explanation": "Irregular 3sg: té (accent)."
+      "explanation": "Tenir has its own forms. 'He has' is té, with an accent."
     },
     {
       "id": "pt-p11",
@@ -414,7 +473,7 @@
         "parleu",
         "vosaltres parleu"
       ],
-      "explanation": "-ar 'you all' → -eu."
+      "explanation": "For -ar verbs, the 'you all' form ends in -eu: parleu."
     },
     {
       "id": "pt-l01",
@@ -445,7 +504,7 @@
       "speak": "tinc",
       "prompt": "Say this aloud",
       "hint": "I have",
-      "explanation": "tenir → tinc."
+      "explanation": "Tinc comes from tenir (to have)."
     }
   ]
 }

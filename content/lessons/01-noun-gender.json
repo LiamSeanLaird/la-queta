@@ -52,12 +52,16 @@
   ],
   "sections": [
     {
-      "type": "text",
-      "content": "Unlike English, every Catalan noun has a grammatical gender: masculine or feminine. This affects the articles (the/a) you use before it, and the endings of any adjectives that describe it. There is no neutral 'it'."
+      "type": "heading",
+      "content": "Every noun has a gender"
     },
     {
-      "type": "rule",
-      "content": "Most nouns ending in -a are feminine. Most nouns ending in a consonant or in another vowel (-e, -o) are masculine. These are patterns, not absolute rules - there are exceptions both ways, like el pa and la nit."
+      "type": "text",
+      "content": "A noun is a word for a person, place or thing, such as 'cat' or 'door'. In Catalan, every noun belongs to one of two groups, called masculine and feminine. There is no third group for things."
+    },
+    {
+      "type": "text",
+      "content": "The word for 'the' shows you the group: 'el' before a masculine noun, 'la' before a feminine noun."
     },
     {
       "type": "examples",
@@ -70,38 +74,73 @@
         {
           "catalan": "la porta",
           "english": "the door",
-          "note": "feminine - ends in -a"
-        },
-        {
-          "catalan": "el cotxe",
-          "english": "the car",
-          "note": "masculine - ends in -e"
-        },
+          "note": "feminine"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "How to guess the gender"
+    },
+    {
+      "type": "rule",
+      "content": "Most nouns ending in -a are feminine. Most nouns ending in a consonant, -e or -o are masculine."
+    },
+    {
+      "type": "examples",
+      "items": [
         {
           "catalan": "la taula",
           "english": "the table",
           "note": "feminine - ends in -a"
         },
         {
-          "catalan": "el pa",
-          "english": "the bread",
-          "note": "masculine despite ending in -a - exception"
-        },
-        {
-          "catalan": "la nit",
-          "english": "the night",
-          "note": "feminine despite ending in a consonant - exception"
-        },
-        {
           "catalan": "la mà",
           "english": "the hand",
           "note": "feminine - ends in accented -à"
+        },
+        {
+          "catalan": "el gat",
+          "english": "the cat",
+          "note": "masculine - ends in a consonant"
+        },
+        {
+          "catalan": "el cotxe",
+          "english": "the car",
+          "note": "masculine - ends in -e"
         }
       ]
     },
     {
       "type": "text",
-      "content": "The word for 'a' / 'an' shows gender too: un before a masculine noun, una before a feminine noun."
+      "content": "Some nouns break the pattern."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "el pa",
+          "english": "the bread",
+          "note": "masculine, but ends in -a"
+        },
+        {
+          "catalan": "la nit",
+          "english": "the night",
+          "note": "feminine, but ends in a consonant"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "content": "Learn each noun together with el or la. Learn 'la taula' (the table), not just 'taula', and you learn the gender with the word."
+    },
+    {
+      "type": "heading",
+      "content": "How to say 'a' and 'an'"
+    },
+    {
+      "type": "text",
+      "content": "The word for 'a' or 'an' shows gender too: un before a masculine noun, una before a feminine noun."
     },
     {
       "type": "examples",
@@ -112,14 +151,14 @@
           "note": "masculine"
         },
         {
-          "catalan": "una porta",
-          "english": "a door",
-          "note": "feminine"
-        },
-        {
           "catalan": "un cotxe",
           "english": "a car",
           "note": "masculine"
+        },
+        {
+          "catalan": "una porta",
+          "english": "a door",
+          "note": "feminine"
         },
         {
           "catalan": "una taula",
@@ -129,32 +168,39 @@
       ]
     },
     {
+      "type": "heading",
+      "content": "Adjectives match the noun"
+    },
+    {
       "type": "text",
-      "content": "Adjectives change their ending to agree with the noun they describe. A masculine adjective often ends in a consonant or -o; the feminine form typically adds or changes to -a."
+      "content": "An adjective is a word that describes a noun, such as 'black' or 'small'. In Catalan it usually comes after the noun, and its ending changes to match the noun's gender."
+    },
+    {
+      "type": "rule",
+      "content": "The feminine form usually ends in -a: petit becomes petita (small)."
     },
     {
       "type": "examples",
       "items": [
         {
+          "catalan": "un gat petit / una taula petita",
+          "english": "a small cat / a small table",
+          "note": "petit + a"
+        },
+        {
           "catalan": "un gat negre / una porta negra",
           "english": "a black cat / a black door",
-          "note": "adjective agrees with gender"
+          "note": "-e becomes -a"
         },
         {
           "catalan": "un cotxe vell / una taula vella",
           "english": "an old car / an old table",
-          "note": ""
-        },
-        {
-          "catalan": "un gat petit / una taula petita",
-          "english": "a small cat / a small table",
-          "note": ""
+          "note": "vell + a"
         }
       ]
     },
     {
-      "type": "rule",
-      "content": "Tip: always learn a noun together with its article (el / la). Don't memorise 'taula', memorise 'la taula'. The article encodes the gender."
+      "type": "words"
     }
   ],
   "practice": [

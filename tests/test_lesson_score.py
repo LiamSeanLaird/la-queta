@@ -2,8 +2,12 @@
 
 from __future__ import annotations
 
+import json
 import re
+import shutil
+import subprocess
 from datetime import datetime
+from pathlib import Path
 
 import pytest
 import sqlalchemy as sa
@@ -45,31 +49,48 @@ def _complete(client, total, **extra):
     )
 
 
-@pytest.mark.parametrize(
-    ("completed", "best", "total", "stars"),
-    [
-        (False, None, 14, 0),
-        (False, 14, 14, 0),
-        (True, None, 14, 1),
-        (True, 14, 14, 3),
-        (True, 13, 14, 2),
-        (True, 11, 14, 2),  # 78.6%
-        (True, 10, 14, 1),  # 71.4%
-        (True, 3, 4, 2),  # exactly 75%
-        (True, 2, 4, 1),
-        (True, 0, 14, 1),
-    ],
-)
+STAR_CASES = [
+    (False, None, 14, 0),
+    (False, 14, 14, 0),
+    (True, None, 14, 1),
+    (True, 14, 14, 3),
+    (True, 14, 15, 3),  # 93.3%
+    (True, 12, 13, 3),  # 92.3%
+    (True, 9, 10, 2),  # exactly 90%
+    (True, 14, 16, 2),  # 87.5%
+    (True, 8, 14, 2),  # 57.1%
+    (True, 7, 14, 1),  # exactly 50%
+    (True, 6, 14, 1),
+    (True, 0, 14, 1),
+]
+
+
+@pytest.mark.parametrize(("completed", "best", "total", "stars"), STAR_CASES)
 def test_star_thresholds(completed, best, total, stars):
     assert lesson_stars(completed, best, total) == stars
+
+
+def test_practice_js_stars_match_python():
+    node = shutil.which("node")
+    if node is None:
+        pytest.skip("node is not installed")
+    src = Path(__file__).parent.parent.joinpath("static/js/practice.js").read_text()
+    match = re.search(r"  function starsFor\(.*?\n  \}\n", src, re.S)
+    assert match, "starsFor not found in practice.js"
+    # The script only scores finished tests, so it always has a score.
+    cases = [(best, total, n) for done, best, total, n in STAR_CASES if done and best is not None]
+    pairs = json.dumps([[best, total] for best, total, _ in cases])
+    script = match.group(0) + f"console.log(JSON.stringify({pairs}.map((c) => starsFor(...c))));"
+    out = subprocess.run([node, "-e", script], capture_output=True, text=True, check=True)
+    assert json.loads(out.stdout) == [n for _, _, n in cases]
 
 
 def test_score_is_saved_and_shown_as_stars(seeded, migrated_client):
     total = seeded
     _register(migrated_client)
-    body = _complete(migrated_client, total, first_try_correct=total - 1).get_json()
+    body = _complete(migrated_client, total, first_try_correct=total - 2).get_json()
     assert body["completed"] is True
-    assert body["best_first_try"] == total - 1
+    assert body["best_first_try"] == total - 2
     assert body["stars"] == 2
 
     listed = migrated_client.get("/api/levels/a1/lessons").get_json()["lessons"]
@@ -207,7 +228,7 @@ def _row_status(html: str, lesson_id: str) -> str:
 def test_best_stars_show_on_level_lessons_and_lesson_pages(seeded, migrated_client):
     total = seeded
     _register(migrated_client)
-    assert _complete(migrated_client, total, first_try_correct=total - 1).status_code == 200
+    assert _complete(migrated_client, total, first_try_correct=total - 2).status_code == 200
     # A worse retake keeps the best score everywhere it is shown.
     assert _complete(migrated_client, total, first_try_correct=0).status_code == 200
 
@@ -222,7 +243,7 @@ def test_best_stars_show_on_level_lessons_and_lesson_pages(seeded, migrated_clie
     page = migrated_client.get(f"/lessons/{LESSON_ID}").get_data(as_text=True)
     assert 'id="lesson-best"' in page
     assert 'aria-label="Done, 2 of 3 stars"' in page
-    assert f"{total - 1} of {total} right first time" in page
+    assert f"{total - 2} of {total} right first time" in page
 
     other = migrated_client.get("/lessons/definite-articles").get_data(as_text=True)
     assert 'id="lesson-best"' not in other
@@ -258,7 +279,7 @@ def test_stars_render_as_three_icons_earned_ones_first(seeded, migrated_client):
     # gold) or its absence (a hollow outline), so a row always shows three.
     total = seeded
     _register(migrated_client)
-    assert _complete(migrated_client, total, first_try_correct=total - 1).status_code == 200
+    assert _complete(migrated_client, total, first_try_correct=total - 2).status_code == 200
     page = migrated_client.get(f"/lessons/{LESSON_ID}").get_data(as_text=True)
     assert _star_icons(page, "Done, 2 of 3 stars") == [True, True, False]
 

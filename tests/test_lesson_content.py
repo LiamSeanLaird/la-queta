@@ -19,6 +19,8 @@ def _text(lesson: dict) -> str:
         parts.append(section.get("content", ""))
         for item in section.get("items", []):
             parts.append(item["catalan"])
+        for row in section.get("rows", []):
+            parts.extend(row)
     return "\n".join(parts)
 
 
@@ -69,6 +71,36 @@ def test_ser_vs_estar_uses_ser_for_where_places_are():
     for item in lesson["practice"]:
         if item["kind"] == "multiple_choice":
             assert item["answer"] in item["options"]
+
+
+def test_ser_vs_estar_teaches_the_idea_then_the_forms_then_the_words():
+    sections = _lesson("03-ser-vs-estar.json")["sections"]
+    headings = [s["content"] for s in sections if s["type"] == "heading"]
+    assert headings == [
+        "One English verb, two Catalan verbs",
+        "Meet ser and estar",
+        "Each verb changes with the person",
+        "Saying where something is",
+        "Ser and estar side by side",
+    ]
+    # No conjugated form is shown before the lesson says that the verbs change.
+    start = next(i for i, s in enumerate(sections) if s.get("content") == headings[2])
+    before = set(re.findall(r"\w+", _text({"sections": sections[:start]}).lower()))
+    assert not before & {"soc", "ets", "és", "som", "estic", "estàs", "està", "estem"}
+    # The last two things are the full table and the words.
+    table, words = sections[-2:]
+    assert words == {"type": "words"}
+    assert [column["label"] for column in table["columns"]] == ["English", "Ser", "Estar"]
+    assert table["rows"][0] == ["to be", "ser", "estar"]
+    assert len(table["rows"]) == 7
+
+
+def test_lesson_table_rows_fill_every_column():
+    for path in _lesson_files():
+        for section in _lesson(path.name)["sections"]:
+            if section["type"] == "table":
+                for row in section["rows"]:
+                    assert len(row) == len(section["columns"]), f"{path.name}: {row}"
 
 
 def test_present_tense_rules_match_their_examples():

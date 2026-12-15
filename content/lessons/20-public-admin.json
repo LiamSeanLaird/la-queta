@@ -5,60 +5,135 @@
   "summary": "Ask for help at the town hall, book an appointment, and give ID details.",
   "deck": "admin",
   "words": [
-    { "catalan": "l'Ajuntament", "english": "the town hall" },
-    { "catalan": "l'Oficina del Padró", "english": "the residents' register office" },
-    { "catalan": "la cita", "english": "the appointment" },
-    { "catalan": "el meu cognom", "english": "my surname" },
-    { "catalan": "On és l'Ajuntament?", "english": "Where is the town hall?" },
-    { "catalan": "Vull demanar una cita.", "english": "I want to book an appointment." },
-    { "catalan": "Necessito ajuda.", "english": "I need help." }
+    {
+      "catalan": "l'Ajuntament",
+      "english": "the town hall"
+    },
+    {
+      "catalan": "l'Oficina del Padró",
+      "english": "the residents' register office"
+    },
+    {
+      "catalan": "la cita",
+      "english": "the appointment"
+    },
+    {
+      "catalan": "el meu cognom",
+      "english": "my surname"
+    },
+    {
+      "catalan": "On és l'Ajuntament?",
+      "english": "Where is the town hall?"
+    },
+    {
+      "catalan": "Vull demanar una cita.",
+      "english": "I want to book an appointment."
+    },
+    {
+      "catalan": "Necessito ajuda.",
+      "english": "I need help."
+    }
   ],
   "sections": [
     {
+      "type": "heading",
+      "content": "Where to go"
+    },
+    {
       "type": "text",
-      "content": "Public services at A1: the town hall, the office where you register your address, and short exchanges to get information or an appointment."
-    },
-    {
-      "type": "rule",
-      "content": "Vull informació / Necessito ajuda. Tinc cita a les… Em dic… / El meu NIE és… On és l'Ajuntament / l'Oficina del Padró?"
-    },
-    {
-      "type": "examples",
-      "items": [
-        { "catalan": "l'Ajuntament", "english": "the town hall", "note": "" },
-        { "catalan": "l'Oficina del Padró", "english": "the residents' register office", "note": "where you register your address" },
-        { "catalan": "la cita", "english": "the appointment", "note": "" },
-        { "catalan": "el formulari", "english": "the form", "note": "" },
-        { "catalan": "el cognom", "english": "the surname", "note": "" }
-      ]
+      "content": "The Padró is the list of everyone who lives in a town. You go to its office to register your address."
     },
     {
       "type": "examples",
       "items": [
         {
+          "catalan": "l'Ajuntament",
+          "english": "the town hall"
+        },
+        {
+          "catalan": "l'Oficina del Padró",
+          "english": "the residents' register office"
+        },
+        {
           "catalan": "On és l'Ajuntament?",
-          "english": "Where is the town hall?",
-          "note": ""
+          "english": "Where is the town hall?"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Say what you need"
+    },
+    {
+      "type": "text",
+      "content": "You know 'necessito' (I need) and 'vull' (I want)."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Necessito ajuda.",
+          "english": "I need help."
+        },
+        {
+          "catalan": "Vull informació.",
+          "english": "I want some information."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Book an appointment"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "la cita",
+          "english": "the appointment"
         },
         {
           "catalan": "Vull demanar una cita.",
           "english": "I want to book an appointment.",
-          "note": ""
+          "note": "demanar = to ask for"
         },
         {
-          "catalan": "Necessito ajuda, si us plau.",
-          "english": "I need help, please.",
-          "note": ""
+          "catalan": "Tinc cita a les deu.",
+          "english": "I have an appointment at ten o'clock."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Give your details"
+    },
+    {
+      "type": "text",
+      "content": "The NIE is the identity number that Spain gives to foreign residents."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "el cognom",
+          "english": "the surname"
         },
         {
           "catalan": "El meu cognom és García.",
-          "english": "My surname is García.",
-          "note": ""
+          "english": "My surname is García."
+        },
+        {
+          "catalan": "El meu NIE és…",
+          "english": "My NIE is…"
+        },
+        {
+          "catalan": "el formulari",
+          "english": "the form"
         },
         {
           "catalan": "He d'omplir un formulari.",
           "english": "I have to fill in a form.",
-          "note": ""
+          "note": "he de = I have to"
         }
       ]
     }
@@ -68,7 +143,11 @@
       "id": "pa-p01",
       "kind": "multiple_choice",
       "question": "‘Town hall’ is…",
-      "options": ["l'Ajuntament", "el CAP", "la farmàcia"],
+      "options": [
+        "l'Ajuntament",
+        "el CAP",
+        "la farmàcia"
+      ],
       "answer": "l'Ajuntament",
       "explanation": "l'Ajuntament."
     },
@@ -76,7 +155,11 @@
       "id": "pa-p02",
       "kind": "multiple_choice",
       "question": "‘I need help’ is…",
-      "options": ["Necessito ajuda.", "Tinc cita.", "Em dic…"],
+      "options": [
+        "Necessito ajuda.",
+        "Tinc cita.",
+        "Em dic…"
+      ],
       "answer": "Necessito ajuda.",
       "explanation": "Necessito ajuda."
     },
@@ -84,7 +167,11 @@
       "id": "pa-p03",
       "kind": "multiple_choice",
       "question": "‘Appointment’ is…",
-      "options": ["la cita", "el formulari", "el cognom"],
+      "options": [
+        "la cita",
+        "el formulari",
+        "el cognom"
+      ],
       "answer": "la cita",
       "explanation": "la cita."
     },
@@ -92,7 +179,11 @@
       "id": "pa-p04",
       "kind": "multiple_choice",
       "question": "Padró office is…",
-      "options": ["l'Oficina del Padró", "l'Oficina de Treball", "el metro"],
+      "options": [
+        "l'Oficina del Padró",
+        "l'Oficina de Treball",
+        "el metro"
+      ],
       "answer": "l'Oficina del Padró",
       "explanation": "residence registration office."
     },
@@ -124,21 +215,30 @@
       "id": "pa-p08",
       "kind": "type_in",
       "prompt": "I need help",
-      "answers": ["Necessito ajuda.", "Necessito ajuda"],
+      "answers": [
+        "Necessito ajuda.",
+        "Necessito ajuda"
+      ],
       "explanation": "Necessito ajuda."
     },
     {
       "id": "pa-p09",
       "kind": "type_in",
       "prompt": "Where is the town hall?",
-      "answers": ["On és l'Ajuntament?", "On és l'Ajuntament"],
+      "answers": [
+        "On és l'Ajuntament?",
+        "On és l'Ajuntament"
+      ],
       "explanation": "On és l'Ajuntament?"
     },
     {
       "id": "pa-p10",
       "kind": "type_in",
       "prompt": "my surname",
-      "answers": ["el meu cognom", "El meu cognom"],
+      "answers": [
+        "el meu cognom",
+        "El meu cognom"
+      ],
       "explanation": "el meu cognom."
     },
     {
@@ -146,7 +246,11 @@
       "kind": "listen_choice",
       "speak": "Vull demanar una cita",
       "question": "What did you hear?",
-      "options": ["I want to book an appointment", "I need a doctor", "Where is the station"],
+      "options": [
+        "I want to book an appointment",
+        "I need a doctor",
+        "Where is the station"
+      ],
       "answer": "I want to book an appointment",
       "explanation": "demanar una cita."
     },
@@ -155,7 +259,10 @@
       "kind": "listen_type",
       "speak": "Necessito ajuda",
       "prompt": "Type the Catalan you hear",
-      "answers": ["Necessito ajuda", "Necessito ajuda."],
+      "answers": [
+        "Necessito ajuda",
+        "Necessito ajuda."
+      ],
       "explanation": "I need help."
     },
     {

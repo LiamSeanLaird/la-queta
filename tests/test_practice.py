@@ -6,6 +6,8 @@ from app.services.practice_match import (
     answers_for_item,
     normalize_answer,
     answers_match,
+    check_answer,
+    fold_special,
 )
 from app.services.seed import seed_all
 
@@ -36,7 +38,8 @@ def test_normalize_ignores_punctuation_and_case():
     assert normalize_answer("«Gràcies!»") == "gràcies"
     assert normalize_answer("l'estació.") == "l'estació"
     assert answers_match("com estàs", ["Com estàs?"])
-    assert answers_match("Com estas?", ["Com estàs?"]) is False  # accent required
+    # answers_match is the exact check; check_answer is the one that forgives accents.
+    assert answers_match("Com estas?", ["Com estàs?"]) is False
 
 
 def test_answers_match_list():
@@ -150,4 +153,69 @@ def test_practice_js_treats_curly_apostrophe_as_straight(migrated_app):
         "l'estació",
         "d'acord",
         "m'agrada llegir",
+    ]
+
+
+# (typed, accepted answers, expected result, the accepted answer it matched)
+CHECK_CASES = [
+    ("l'estació", ["l'estació"], "exact_special", "l'estació"),
+    ("l'estacio", ["l'estació"], "missed_special", "l'estació"),
+    ("L’ESTACIO", ["l'estació"], "missed_special", "l'estació"),
+    # The wrong accent is forgiven like a missing one.
+    ("l'estaciò", ["l'estació"], "missed_special", "l'estació"),
+    # An accent typed as a separate combining mark is still the right letter.
+    ("l'estacio\u0301", ["l'estació"], "exact_special", "l'estació"),
+    ("gratuita", ["gratuïta"], "missed_special", "gratuïta"),
+    ("placa", ["plaça"], "missed_special", "plaça"),
+    ("colleccio", ["col·lecció"], "missed_special", "col·lecció"),
+    ("col.lecció", ["col·lecció"], "missed_special", "col·lecció"),
+    ("col·lecció", ["col·lecció"], "exact_special", "col·lecció"),
+    ("la taula", ["la taula"], "exact", "la taula"),
+    ("la taulà", ["la taula"], "extra_special", "la taula"),
+    # An exact match on a later answer beats a forgiving match on an earlier one.
+    ("ell te", ["té", "ell té"], "missed_special", "ell té"),
+    ("es", ["és", "es"], "exact", "es"),
+    ("la tabla", ["la taula"], "wrong", None),
+    ("lestacio", ["l'estació"], "wrong", None),
+    ("", ["l'estació"], "wrong", None),
+]
+
+
+def test_check_answer_forgives_special_characters():
+    for typed, accepted, result, matched in CHECK_CASES:
+        assert check_answer(typed, accepted) == (result, matched), typed
+
+
+def test_fold_special():
+    assert fold_special("àèéíïòóúüç l·l") == "aeeiioouuc ll"
+
+
+def test_practice_js_check_answer_matches_python():
+    import json
+    import re
+    import shutil
+    import subprocess
+    from pathlib import Path
+
+    import pytest
+
+    node = shutil.which("node")
+    if node is None:
+        pytest.skip("node is not installed")
+    src = Path(__file__).parent.parent.joinpath("static/js/practice.js").read_text()
+    functions = []
+    for name in ("normalizeAnswer", "foldSpecial", "checkAnswer"):
+        match = re.search(rf"  function {name}\(.*?\n  \}}\n", src, re.S)
+        assert match, f"{name} not found in practice.js"
+        functions.append(match.group(0))
+    cases = [[typed, accepted] for typed, accepted, _, _ in CHECK_CASES]
+    script = "".join(functions) + (
+        f"console.log(JSON.stringify({json.dumps(cases)}"
+        ".map(([typed, accepted]) => checkAnswer(typed, accepted))));"
+    )
+    out = subprocess.run(
+        [node, "-e", script], capture_output=True, text=True, check=True
+    )
+    assert json.loads(out.stdout) == [
+        {"result": result, "matched": matched} for _, _, result, matched in CHECK_CASES
     ]

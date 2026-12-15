@@ -35,7 +35,7 @@ The positioning line is "Free Catalan for complete beginners", with "aprèn cata
 - One course: A1.
   A2 and B1 rows exist in the database but are hidden from the hub until content ships; the hub reads "Your A1 course".
 - Lessons with text, rules, examples and a Test (multiple choice, cloze, type-in, listening, speak self-check).
-  Each lesson opens with "Words in this lesson": every word its Test uses, so a learner is never tested on a word the lesson did not give them.
+  Each lesson has "Words in this lesson" (first in vocabulary lessons, last in grammar lessons, where the words only make sense once the idea is taught): every word its Test uses, so a learner is never tested on a word the lesson did not give them.
 - Vocab decks with self-graded flashcards on a spaced repetition schedule, plus browse and a daily vocab session with a streak.
 - A "You've finished A1" moment when every A1 lesson is done.
 - On-page SEO and crawl basics: unique titles and descriptions, canonical URLs, JSON-LD, `robots.txt`, `sitemap.xml`, and a `www` to apex redirect.
@@ -153,7 +153,7 @@ Do not invent a third progress system.
 ### Phase F - A1 Test
 - [x] "Words in this lesson" on the Learn tab and the Test intro, covering every word the Test uses
 - [x] Learn | Test tabs; multiple choice, cloze and type-in; a missed question comes back at the end, and the lesson completes once every question is answered right.
-- [x] Test score: "X of N right first time" and 1 to 3 stars (3 for every question right first time, 2 for at least 75%, 1 for finishing); the best score is saved per lesson, and a worse retake never lowers it.
+- [x] Test score: "X of N right first time" and 1 to 3 stars (3 for more than 90% right first time, 2 for more than 50%, 1 for finishing); the best score is saved per lesson, and a worse retake never lowers it.
 
 ### Phase G - A1 path
 - [x] Programme theme coverage filled (**20** A1 lessons; see `content/a1_coverage.md`)

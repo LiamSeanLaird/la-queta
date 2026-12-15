@@ -9,11 +9,10 @@ Product and tech intent stay in `PRODUCT.md` / `TECHNICAL_PLAN.md`; **this file 
 |------|--------|
 | Cloud | Oracle Cloud Infrastructure (OCI), region **eu-frankfurt-1** |
 | Instance | `catala` (Ubuntu 24.04) |
-| Public IPv4 | `92.5.65.192` (ephemeral - changes if you detach/recreate the public IP) |
-| Private IPv4 | `10.0.0.137` |
+| Public IPv4 | Not listed here; see the OCI console or your `~/.ssh/config` (ephemeral - changes if you detach/recreate the public IP) |
 | VCN / subnet | `vcn-catala` / `subnet-catala` |
 | NSG | `catalaNSG` |
-| SSH user | `ubuntu` |
+| SSH | `ssh la-queta` (user `ubuntu`; the Host alias, IP and key live in your own `~/.ssh/config`, never in this repo) |
 | App path | `/home/ubuntu/la-queta` |
 | Python venv | `/home/ubuntu/la-queta/.venv` |
 | Env file | `/etc/la-queta/env` (`SECRET_KEY`, `DATABASE_URL`; optional `FEEDBACK_EMAIL`, `PUBLIC_BASE_URL`) |
@@ -223,7 +222,7 @@ Then visit `https://la-queta.com/`, and check that `http://la-queta.com/` and `h
 On the production VM:
 
 ```bash
-ssh ubuntu@PUBLIC_IP
+ssh la-queta
 cd ~/la-queta
 git pull                  # once, to get scripts/deploy.sh if missing
 ./scripts/deploy.sh       # or: make deploy
@@ -334,8 +333,8 @@ curl -sS http://127.0.0.1:8000/api/health
 
 ```bash
 mkdir -p ~/Backups/la-queta
-scp ubuntu@PUBLIC_IP:/var/lib/la-queta/backups/app-*.db ~/Backups/la-queta/
-# or rsync -avz ubuntu@PUBLIC_IP:/var/lib/la-queta/backups/ ~/Backups/la-queta/
+scp la-queta:/var/lib/la-queta/backups/app-*.db ~/Backups/la-queta/
+# or rsync -avz la-queta:/var/lib/la-queta/backups/ ~/Backups/la-queta/
 ```
 
 ---

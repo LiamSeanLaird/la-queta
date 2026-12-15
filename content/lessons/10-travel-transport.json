@@ -5,24 +5,90 @@
   "summary": "Buy tickets, ask about trains and buses, and find the station.",
   "deck": "travel",
   "words": [
-    { "catalan": "el bitllet", "english": "the ticket" },
-    { "catalan": "Un bitllet a…", "english": "A ticket to…" },
-    { "catalan": "l'estació", "english": "the station" },
-    { "catalan": "On és l'estació?", "english": "Where is the station?" },
-    { "catalan": "Quan surt el tren?", "english": "When does the train leave?" },
-    { "catalan": "Quan arriba…?", "english": "When does it arrive?" },
-    { "catalan": "el tren", "english": "the train" },
-    { "catalan": "el metro", "english": "the metro" },
-    { "catalan": "l'autobús", "english": "the bus" }
+    {
+      "catalan": "el bitllet",
+      "english": "the ticket"
+    },
+    {
+      "catalan": "Un bitllet a…",
+      "english": "A ticket to…"
+    },
+    {
+      "catalan": "l'estació",
+      "english": "the station"
+    },
+    {
+      "catalan": "On és l'estació?",
+      "english": "Where is the station?"
+    },
+    {
+      "catalan": "Quan surt el tren?",
+      "english": "When does the train leave?"
+    },
+    {
+      "catalan": "Quan arriba…?",
+      "english": "When does it arrive?"
+    },
+    {
+      "catalan": "el tren",
+      "english": "the train"
+    },
+    {
+      "catalan": "el metro",
+      "english": "the metro"
+    },
+    {
+      "catalan": "l'autobús",
+      "english": "the bus"
+    }
   ],
   "sections": [
     {
+      "type": "heading",
+      "content": "Ways to travel"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "el tren",
+          "english": "the train"
+        },
+        {
+          "catalan": "el metro",
+          "english": "the metro"
+        },
+        {
+          "catalan": "l'autobús",
+          "english": "the bus"
+        },
+        {
+          "catalan": "el taxi",
+          "english": "the taxi"
+        }
+      ]
+    },
+    {
       "type": "text",
-      "content": "Getting around by public transport: metro, bus, train, tickets, stations, and simple questions about departures."
+      "content": "To say how you are travelling, use 'vaig' (I go) and 'amb' (with)."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "catalan": "Vaig amb metro.",
+          "english": "I'm going by metro.",
+          "note": "literally 'I go with metro'"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Buy a ticket"
     },
     {
       "type": "rule",
-      "content": "Un bitllet a… + place. Quan surt / Quan arriba…? On és l'estació / la parada? Modes: el tren, el metro, l'autobús, el taxi."
+      "content": "Un bitllet a… = A ticket to… Put the place after it."
     },
     {
       "type": "examples",
@@ -35,22 +101,49 @@
         {
           "catalan": "Un bitllet a Girona, si us plau.",
           "english": "A ticket to Girona, please.",
-          "note": ""
-        },
+          "note": "si us plau = please"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Find where it leaves from"
+    },
+    {
+      "type": "examples",
+      "items": [
         {
           "catalan": "On és l'estació?",
-          "english": "Where is the station?",
-          "note": ""
+          "english": "Where is the station?"
         },
+        {
+          "catalan": "On és la parada?",
+          "english": "Where is the stop?"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Ask about times"
+    },
+    {
+      "type": "text",
+      "content": "'Quan' means 'when', 'surt' means 'leaves' and 'arriba' means 'arrives'."
+    },
+    {
+      "type": "rule",
+      "content": "Quan surt…? = When does … leave? Quan arriba…? = When does … arrive?"
+    },
+    {
+      "type": "examples",
+      "items": [
         {
           "catalan": "Quan surt el tren?",
-          "english": "When does the train leave?",
-          "note": ""
+          "english": "When does the train leave?"
         },
         {
-          "catalan": "Vaig amb metro.",
-          "english": "I'm going by metro.",
-          "note": ""
+          "catalan": "Quan arriba l'autobús?",
+          "english": "When does the bus arrive?"
         }
       ]
     }
@@ -60,7 +153,11 @@
       "id": "tt-p01",
       "kind": "multiple_choice",
       "question": "‘Ticket’ is…",
-      "options": ["el bitllet", "l'estació", "la maleta"],
+      "options": [
+        "el bitllet",
+        "l'estació",
+        "la maleta"
+      ],
       "answer": "el bitllet",
       "explanation": "el bitllet = ticket."
     },
@@ -68,7 +165,11 @@
       "id": "tt-p02",
       "kind": "multiple_choice",
       "question": "‘Where is the station?’ is…",
-      "options": ["On és l'estació?", "Quan surt el tren?", "Un bitllet, si us plau."],
+      "options": [
+        "On és l'estació?",
+        "Quan surt el tren?",
+        "Un bitllet, si us plau."
+      ],
       "answer": "On és l'estació?",
       "explanation": "On és…?"
     },
@@ -76,7 +177,11 @@
       "id": "tt-p03",
       "kind": "multiple_choice",
       "question": "‘When does it leave?’ often starts…",
-      "options": ["Quan surt…?", "Quan arriba…?", "On és…?"],
+      "options": [
+        "Quan surt…?",
+        "Quan arriba…?",
+        "On és…?"
+      ],
       "answer": "Quan surt…?",
       "explanation": "surt = leaves."
     },
@@ -84,7 +189,11 @@
       "id": "tt-p04",
       "kind": "multiple_choice",
       "question": "‘Bus’ is…",
-      "options": ["l'autobús", "el tren", "el metro"],
+      "options": [
+        "l'autobús",
+        "el tren",
+        "el metro"
+      ],
       "answer": "l'autobús",
       "explanation": "l'autobús."
     },
@@ -116,21 +225,30 @@
       "id": "tt-p08",
       "kind": "type_in",
       "prompt": "the train",
-      "answers": ["el tren", "El tren"],
+      "answers": [
+        "el tren",
+        "El tren"
+      ],
       "explanation": "el tren."
     },
     {
       "id": "tt-p09",
       "kind": "type_in",
       "prompt": "Where is the station?",
-      "answers": ["On és l'estació?", "On és l'estació"],
+      "answers": [
+        "On és l'estació?",
+        "On és l'estació"
+      ],
       "explanation": "On és l'estació?"
     },
     {
       "id": "tt-p10",
       "kind": "type_in",
       "prompt": "the ticket",
-      "answers": ["el bitllet", "El bitllet"],
+      "answers": [
+        "el bitllet",
+        "El bitllet"
+      ],
       "explanation": "el bitllet."
     },
     {
@@ -138,7 +256,11 @@
       "kind": "listen_choice",
       "speak": "Un bitllet a Girona",
       "question": "What did you hear?",
-      "options": ["A ticket to Girona", "Where is Girona?", "The train to Girona"],
+      "options": [
+        "A ticket to Girona",
+        "Where is Girona?",
+        "The train to Girona"
+      ],
       "answer": "A ticket to Girona",
       "explanation": "bitllet a…"
     },
@@ -147,7 +269,10 @@
       "kind": "listen_type",
       "speak": "Quan surt el tren?",
       "prompt": "Type the Catalan you hear",
-      "answers": ["Quan surt el tren?", "Quan surt el tren"],
+      "answers": [
+        "Quan surt el tren?",
+        "Quan surt el tren"
+      ],
       "explanation": "When does the train leave?"
     },
     {

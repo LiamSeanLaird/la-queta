@@ -51,7 +51,7 @@
     },
     {
       "catalan": "el bany",
-      "english": "the toilet"
+      "english": "the bathroom"
     },
     {
       "catalan": "el restaurant",
@@ -68,12 +68,86 @@
   ],
   "sections": [
     {
+      "type": "heading",
+      "content": "One English verb, two Catalan verbs"
+    },
+    {
       "type": "text",
-      "content": "One of the trickiest things for English speakers learning Catalan (and Spanish) is that there are two separate verbs that both translate as 'to be': 'ser' and 'estar'. The choice between them is not random - it follows clear rules."
+      "content": "In English, 'I am English' and 'I am tired' use the same verb: 'to be'. Catalan has two verbs for 'to be'. One says what something is. The other says how it is right now."
+    },
+    {
+      "type": "heading",
+      "content": "Meet ser and estar"
     },
     {
       "type": "rule",
-      "content": "Use SER for permanent or defining characteristics: identity, origin, material, time, and inherent qualities."
+      "content": "SER is for what something is: who someone is, where they are from, their job, what a thing is made of, the day or the time."
+    },
+    {
+      "type": "rule",
+      "content": "ESTAR is for how someone or something is right now: how they feel, or a state that can change."
+    },
+    {
+      "type": "text",
+      "content": "Before you learn any more Catalan, see which verb each of these English sentences needs."
+    },
+    {
+      "type": "table",
+      "columns": [
+        {
+          "label": "English"
+        },
+        {
+          "label": "Verb",
+          "lang": "ca"
+        },
+        {
+          "label": "Why"
+        }
+      ],
+      "rows": [
+        [
+          "I am English",
+          "ser",
+          "who you are"
+        ],
+        [
+          "She is a teacher",
+          "ser",
+          "her job"
+        ],
+        [
+          "Today is Monday",
+          "ser",
+          "the day"
+        ],
+        [
+          "I am tired",
+          "estar",
+          "how you feel now"
+        ],
+        [
+          "The restaurant is closed",
+          "estar",
+          "it will open again"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Each verb changes with the person"
+    },
+    {
+      "type": "text",
+      "content": "'Ser' and 'estar' are the base forms, like 'to be' in English. In a sentence, 'to be' turns into 'am', 'are' or 'is', depending on who you are talking about. Ser and estar change in the same way."
+    },
+    {
+      "type": "text",
+      "content": "So 'I am' is 'soc' when you need ser, and 'estic' when you need estar. You can leave out 'jo' (I), because 'soc' and 'estic' already say who it is."
+    },
+    {
+      "type": "text",
+      "content": "These words all come from ser:"
     },
     {
       "type": "examples",
@@ -81,43 +155,43 @@
         {
           "catalan": "Soc anglès",
           "english": "I am English",
-          "note": "origin/identity - ser"
+          "note": "soc = I am"
         },
         {
           "catalan": "Soc de Londres",
           "english": "I am from London",
-          "note": "origin - ser"
-        },
-        {
-          "catalan": "És metge",
-          "english": "He/she is a doctor",
-          "note": "profession - ser"
-        },
-        {
-          "catalan": "És professora",
-          "english": "She is a teacher",
-          "note": "profession - ser"
-        },
-        {
-          "catalan": "Avui és dilluns",
-          "english": "Today is Monday",
-          "note": "time - ser"
-        },
-        {
-          "catalan": "La taula és de fusta",
-          "english": "The table is made of wood",
-          "note": "material - ser"
+          "note": "soc = I am"
         },
         {
           "catalan": "Ets molt alt",
           "english": "You are very tall",
-          "note": "inherent physical quality - ser"
+          "note": "ets = you are"
+        },
+        {
+          "catalan": "És metge",
+          "english": "He/she is a doctor",
+          "note": "és = he/she is"
+        },
+        {
+          "catalan": "És professora",
+          "english": "She is a teacher",
+          "note": "és = he/she is"
+        },
+        {
+          "catalan": "Avui és dilluns",
+          "english": "Today is Monday",
+          "note": "és = it is"
+        },
+        {
+          "catalan": "La taula és de fusta",
+          "english": "The table is made of wood",
+          "note": "és = it is"
         }
       ]
     },
     {
-      "type": "rule",
-      "content": "Use ESTAR for temporary states and conditions that can change: how someone feels, how something is right now."
+      "type": "text",
+      "content": "These words all come from estar:"
     },
     {
       "type": "examples",
@@ -125,28 +199,32 @@
         {
           "catalan": "Estic cansat",
           "english": "I am tired",
-          "note": "temporary state - estar"
+          "note": "estic = I am"
         },
         {
           "catalan": "Estic bé, gràcies",
           "english": "I'm fine, thanks",
-          "note": "how you feel - estar"
-        },
-        {
-          "catalan": "El restaurant està tancat",
-          "english": "The restaurant is closed",
-          "note": "temporary state - estar"
+          "note": "estic = I am"
         },
         {
           "catalan": "Com estàs?",
           "english": "How are you?",
-          "note": "current state - estar (you know this from the starter deck!)"
+          "note": "estàs = you are"
+        },
+        {
+          "catalan": "El restaurant està tancat",
+          "english": "The restaurant is closed",
+          "note": "està = it is"
         }
       ]
     },
     {
+      "type": "heading",
+      "content": "Saying where something is"
+    },
+    {
       "type": "rule",
-      "content": "For WHERE something or someone is, Catalan normally uses SER + a: L'estació és a prop. With people, estar is also common: Estem a Barcelona."
+      "content": "For WHERE something or someone is, Catalan normally uses SER + a: L'estació és a prop (The station is nearby). With people, estar is also common: Estem a Barcelona (We are in Barcelona)."
     },
     {
       "type": "examples",
@@ -158,7 +236,7 @@
         },
         {
           "catalan": "El bany és al fons",
-          "english": "The toilet is at the back",
+          "english": "The bathroom is at the back",
           "note": "location of a place - ser"
         },
         {
@@ -169,48 +247,73 @@
         {
           "catalan": "Som a Barcelona / Estem a Barcelona",
           "english": "We are in Barcelona",
-          "note": "people: both are fine"
+          "note": "som / estem = we are; with people, both are fine"
         }
       ]
+    },
+    {
+      "type": "heading",
+      "content": "Ser and estar side by side"
     },
     {
       "type": "text",
-      "content": "Here are the present tense conjugations of both verbs - you'll need them constantly."
+      "content": "Here is every form together. Read down a column to see one verb change with the person. Read across a row to compare the two verbs."
     },
     {
-      "type": "examples",
-      "items": [
+      "type": "table",
+      "columns": [
         {
-          "catalan": "jo soc / jo estic",
-          "english": "I am",
-          "note": "ser / estar"
+          "label": "English"
         },
         {
-          "catalan": "tu ets / tu estàs",
-          "english": "you are (informal)",
-          "note": "ser / estar"
+          "label": "Ser",
+          "lang": "ca"
         },
         {
-          "catalan": "ell/ella és / ell/ella està",
-          "english": "he/she is",
-          "note": "ser / estar"
-        },
-        {
-          "catalan": "nosaltres som / nosaltres estem",
-          "english": "we are",
-          "note": "ser / estar"
-        },
-        {
-          "catalan": "vosaltres sou / vosaltres esteu",
-          "english": "you are (plural)",
-          "note": "ser / estar"
-        },
-        {
-          "catalan": "ells/elles són / ells/elles estan",
-          "english": "they are",
-          "note": "ser / estar"
+          "label": "Estar",
+          "lang": "ca"
         }
+      ],
+      "rows": [
+        [
+          "to be",
+          "ser",
+          "estar"
+        ],
+        [
+          "I am",
+          "jo soc",
+          "jo estic"
+        ],
+        [
+          "you are (informal)",
+          "tu ets",
+          "tu estàs"
+        ],
+        [
+          "he/she is",
+          "ell/ella és",
+          "ell/ella està"
+        ],
+        [
+          "we are",
+          "nosaltres som",
+          "nosaltres estem"
+        ],
+        [
+          "you are (plural)",
+          "vosaltres sou",
+          "vosaltres esteu"
+        ],
+        [
+          "they are",
+          "ells/elles són",
+          "ells/elles estan"
+        ]
       ]
+    },
+    {
+      "type": "words"
     }
   ],
   "practice": [
@@ -315,7 +418,7 @@
       "id": "se-p11",
       "kind": "cloze",
       "prompt": "On ___ el bany?",
-      "hint": "Where is the toilet?",
+      "hint": "Where is the bathroom?",
       "answer": "és",
       "explanation": "Where a place is → ser: és."
     },
