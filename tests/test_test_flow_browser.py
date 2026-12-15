@@ -142,10 +142,10 @@ def test_missed_questions_come_back_and_score_first_tries(live_app, browser):
     assert page.locator("#test-score-text").inner_text() == (
         f"{first_try} of {total} right first time"
     )
-    # 10 of 14 is under 75%, so 1 star, and the retry link shows.
+    # 10 of 14 is over 50% but not over 90%, so 2 stars, and the retry link shows.
     stars = page.locator("#test-score-stars")
-    assert stars.get_attribute("aria-label") == "1 of 3 stars"
-    assert stars.locator(".is-earned").count() == 1
+    assert stars.get_attribute("aria-label") == "2 of 3 stars"
+    assert stars.locator(".is-earned").count() == 2
     assert page.locator("#test-retry").is_visible()
     # Logged out: the score waits in sessionStorage for sign-up.
     pending = json.loads(
@@ -199,10 +199,10 @@ def test_logged_in_score_is_saved_and_a_worse_retake_keeps_the_best(live_app, br
     # A retake with misses shows its own score, but the saved best stays.
     page.goto(f"{base}/lessons/{LESSON_ID}?tab=test")
     with page.expect_response(lambda r: r.url.endswith("/complete")) as retake:
-        _take_test(page, items, miss={1})
+        _take_test(page, items, miss={0, 4})
     assert retake.value.ok
     assert page.locator("#test-score-text").inner_text() == (
-        f"{total - 1} of {total} right first time"
+        f"{total - 2} of {total} right first time"
     )
     assert page.locator("#test-score-stars").get_attribute("aria-label") == "2 of 3 stars"
     assert page.locator("#test-retry").is_visible()
@@ -220,7 +220,7 @@ def test_logged_out_score_is_saved_on_sign_up(live_app, browser):
     context = browser.new_context()
     page = context.new_page()
     page.goto(f"{base}/lessons/{LESSON_ID}?tab=test")
-    _take_test(page, items, miss={2})
+    _take_test(page, items, miss={0, 4})
 
     page.locator("#practice-done").get_by_role("link", name="Create a free account").click()
     handle = f"t{uuid.uuid4().hex[:8]}"
@@ -232,6 +232,6 @@ def test_logged_out_score_is_saved_on_sign_up(live_app, browser):
     page.wait_for_url(f"**/lessons/{LESSON_ID}?saved=1&finished=1")
     body = page.evaluate(f"fetch('/api/lessons/{LESSON_ID}').then((r) => r.json())")
     assert body["completed"] is True
-    assert body["best_first_try"] == total - 1
+    assert body["best_first_try"] == total - 2
     assert body["stars"] == 2
     context.close()

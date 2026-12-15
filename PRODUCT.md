@@ -153,7 +153,7 @@ Do not invent a third progress system.
 ### Phase F - A1 Test
 - [x] "Words in this lesson" on the Learn tab and the Test intro, covering every word the Test uses
 - [x] Learn | Test tabs; multiple choice, cloze and type-in; a missed question comes back at the end, and the lesson completes once every question is answered right.
-- [x] Test score: "X of N right first time" and 1 to 3 stars (3 for every question right first time, 2 for at least 75%, 1 for finishing); the best score is saved per lesson, and a worse retake never lowers it.
+- [x] Test score: "X of N right first time" and 1 to 3 stars (3 for more than 90% right first time, 2 for more than 50%, 1 for finishing); the best score is saved per lesson, and a worse retake never lowers it.
 
 ### Phase G - A1 path
 - [x] Programme theme coverage filled (**20** A1 lessons; see `content/a1_coverage.md`)

@@ -72,8 +72,8 @@
   // Stars from the first-try score; app/services/lessons.py lesson_stars uses
   // the same thresholds for the best score it stores.
   function starsFor(firstTry, total) {
-    if (firstTry >= total) return 3;
-    if (firstTry * 4 >= total * 3) return 2;
+    if (firstTry * 10 > total * 9) return 3;
+    if (firstTry * 2 > total) return 2;
     return 1;
   }
 

@@ -26,17 +26,17 @@ def _progress_map(user_id: int, lesson_ids: list[str]) -> dict[str, UserLessonPr
 def lesson_stars(completed: bool, best_first_try: int | None, total: int) -> int:
     """Stars for a lesson: 0 until completed, then 1 to 3 from the best score.
 
-    3 stars: every question right first time. 2 stars: at least 75% right first
-    time. 1 star: finished. A completion with no recorded score (before scoring
-    existed, or from an older client) is 1 star.
+    3 stars: more than 90% right first time. 2 stars: more than 50%. 1 star:
+    finished. A completion with no recorded score (before scoring existed, or
+    from an older client) is 1 star. static/js/practice.js starsFor mirrors this.
     """
     if not completed:
         return 0
     if best_first_try is None or total <= 0:
         return 1
-    if best_first_try >= total:
+    if best_first_try * 10 > total * 9:
         return 3
-    if best_first_try * 4 >= total * 3:
+    if best_first_try * 2 > total:
         return 2
     return 1
 
