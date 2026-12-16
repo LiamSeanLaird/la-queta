@@ -1,6 +1,6 @@
 ---
 name: write-lesson
-description: Write, restructure or review a La Queta lesson (content/lessons/*.json) so that each step builds on the one before it - map the building blocks first, order them by what depends on what, then write the sections, words and test. Use whenever creating a lesson, rewriting or reordering one, adding to its Learn tab, words or test, or when asked to review, check or improve a lesson or say why it is confusing, even if the skill is not named.
+description: Write, restructure or review a La Queta lesson (content/lessons/*.json) so that each step builds on the one before it - map the building blocks first, order them by what depends on what, then write the sections, words and test, and link it only to the lessons it really builds on. Use whenever creating a lesson, rewriting or reordering one, adding to its Learn tab, words, test or `builds_on` links, or when asked to review, check or improve a lesson or say why it is confusing, even if the skill is not named.
 ---
 
 # Write a lesson
@@ -17,16 +17,16 @@ So decide the order before writing any lesson text: list the building blocks, th
 
 ## 1. Find what the reader already knows
 
-Lessons are read in `order`.
-Read the target lesson and the earlier lessons it relies on.
-The reader knows English and what the earlier lessons teach, and nothing else.
-Vocab decks do not count, because a learner can skip them.
+A learner can open any lesson, in any order.
+So the reader knows English, what the lessons in this lesson's `builds_on` teach (and the lessons those build on), and nothing else.
+A lower `order` is not enough, and vocab decks do not count.
+Read the target lesson and every lesson in that chain.
 
 ## 2. Map the building blocks
 
 Write down, in one sentence, what the reader can do after the lesson.
 Then work backwards: what must they know to do that, and what must they know before that?
-Stop when a block needs only English or an earlier lesson.
+Stop when a block needs only English or a lesson this one builds on.
 
 Put the blocks in a table, in teaching order:
 
@@ -41,7 +41,7 @@ Put the blocks in a table, in teaching order:
 
 Check the map:
 
-- A block's "Needs" holds only English, earlier lessons, or blocks above it.
+- A block's "Needs" holds only English, lessons in `builds_on`, or blocks above it.
 - A block with "and" in it is usually two blocks. Split it.
 - A block that no later block and no test question needs is cut.
 
@@ -49,7 +49,53 @@ Check the map:
 If the rest of the lesson is built from the words, they go first: in a shopping lesson, 'Quant costa?' is what everything else uses.
 If the words only make sense once an idea is taught, they go after it: 'soc' and 'estic' mean nothing before ser and estar.
 
-Show the user the map and wait for their agreement before writing.
+### Decide which lessons it builds on
+
+A link tells learners "do that one first", so a false link sends them the wrong way.
+Start from no links and make each one earn its place.
+Never add a link because two lessons share a topic, some words or a kind of grammar, because one comes first in the course, or so that the course map looks connected.
+A lesson that builds on nothing is a good result, and most topic lessons should.
+
+**The skip test.** Suppose the learner skipped lesson A.
+Find the exact rule, step or test question in this lesson that they could not follow or answer from this lesson alone.
+
+- You cannot point to one: there is no link.
+- One short gloss would fix it, such as "'tinc' means 'I have'": write the gloss. There is no link.
+- It needs an idea that takes its own lesson to teach, such as noun gender: that is a link.
+
+Write each link in the lesson's JSON:
+
+```json
+"builds_on": [
+  {
+    "lesson": "numbers",
+    "uses": ["dues", "tres"],
+    "why": "saying the hour is Són les + a number"
+  }
+]
+```
+
+- `uses`: words or terms that A teaches and this lesson relies on. They must appear on both Learn tabs, but appearing in both does not prove a link. The skip test does.
+- `why`: what the learner does in this lesson that needs A. If all you can write is "both are about verbs" or "it helps", delete the link.
+- List direct links only. If Articles builds on Noun gender, a lesson that builds on Articles does not list Noun gender.
+- Link only to lessons with `"foundation": true`. If a topic seems to need another topic, explain the shared words again.
+
+**Then check each link a second time, trying to remove it.**
+Open both lessons, reread the line you pointed to, and argue that the learner could manage without A.
+Keep the link only if that argument fails.
+Also check the other way: does any line use an idea that neither this lesson nor its links teach?
+
+Examples from this course:
+
+| Link | Verdict | Reason |
+|---|---|---|
+| Time builds on Numbers | keep | 'Són les' + a number cannot be used without the numbers |
+| Question words builds on Noun gender | keep | 'Quants' or 'Quina' depends on the noun's gender, and the test asks for both |
+| Present tense builds on Ser vs Estar | remove | both are about verbs, but Present tense explains changing endings from the start |
+| Introductions builds on Ser vs Estar | remove | it uses only 'soc', and "'soc' means 'I am'" is enough |
+| Public services builds on Health | remove | both use 'necessito', which one gloss explains |
+
+Show the user the map, with each link, its reason and the links you rejected, and wait for their agreement before writing.
 Moving a row is quick; moving finished sections is not.
 
 ## 3. Write the sections
@@ -97,7 +143,7 @@ Run:
 python3 .claude/skills/write-lesson/scripts/first_seen.py content/lessons/NN-name.json
 ```
 
-It prints each section with the Catalan words that appear there for the first time in the course.
+It prints the lesson's links, then each section with the Catalan words that neither an earlier section nor a linked lesson has shown.
 Then read the lesson from the top, section by section, and answer for each:
 
 1. Is every new Catalan word explained or translated right there?
@@ -107,7 +153,8 @@ Then read the lesson from the top, section by section, and answer for each:
 
 Then check the whole lesson:
 
-- **Against earlier lessons:** search `content/lessons/` for the same phrases and rules. The same thing is said the same way everywhere, and nothing contradicts an earlier rule.
+- **Links:** run the skip test again on every `builds_on` link, and look for lines that need a lesson it does not link to.
+- **Against the other lessons:** search `content/lessons/` for the same phrases and rules. The same thing is said the same way everywhere, and nothing contradicts another lesson's rule.
 - **Against the test:** answer each question using only the Learn tab.
 - **Catalan:** check every phrase is correct, standard Central Catalan at A1 level. List any you are not sure of for the user, rather than guessing.
 
@@ -121,7 +168,7 @@ Fix the findings in a lesson you wrote, then read it again from the top, because
 
 ## 5. Check it in the app
 
-1. `poetry run python -m pytest -q tests/test_lesson_content.py tests/test_lang_ca.py tests/test_lesson_order.py`
+1. `poetry run python -m pytest -q tests/test_lesson_content.py tests/test_lang_ca.py tests/test_lesson_order.py tests/test_builds_on.py`
 2. `make seed`, then open the lesson at desktop and phone width.
 3. Tell the user what changed, and list any Catalan to verify.
 

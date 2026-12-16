@@ -4,6 +4,8 @@
   "order": 12,
   "summary": "Ask for prices, sizes, and take or refuse items in a shop.",
   "deck": "shopping",
+  "foundation": false,
+  "builds_on": [],
   "words": [
     {
       "catalan": "Quant costa?",
@@ -101,8 +103,7 @@
       "items": [
         {
           "catalan": "la botiga",
-          "english": "the shop",
-          "note": "feminine"
+          "english": "the shop"
         },
         {
           "catalan": "El tiquet, si us plau.",

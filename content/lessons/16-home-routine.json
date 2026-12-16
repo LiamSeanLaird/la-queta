@@ -4,6 +4,17 @@
   "order": 16,
   "summary": "Name rooms at home and say simple daily actions.",
   "deck": "home_daily",
+  "foundation": false,
+  "builds_on": [
+    {
+      "lesson": "numbers",
+      "uses": [
+        "set",
+        "onze"
+      ],
+      "why": "the learner adds a number to say what time they do something"
+    }
+  ],
   "words": [
     {
       "catalan": "la cuina",
@@ -96,7 +107,7 @@
     },
     {
       "type": "text",
-      "content": "As in Ser vs Estar, use 'soc a' (I am in). You will also hear 'estic a'."
+      "content": "Use 'soc a' (I am in). You will also hear 'estic a'."
     },
     {
       "type": "rule",

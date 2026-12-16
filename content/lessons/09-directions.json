@@ -4,6 +4,16 @@
   "order": 9,
   "summary": "Ask where something is and understand basic street directions.",
   "deck": "directions",
+  "foundation": false,
+  "builds_on": [
+    {
+      "lesson": "definite-articles",
+      "uses": [
+        "l'"
+      ],
+      "why": "the learner puts el, la or l' before any place they ask for"
+    }
+  ],
   "words": [
     {
       "catalan": "On és…?",
@@ -84,7 +94,7 @@
     },
     {
       "type": "text",
-      "content": "In a full sentence, use 'és' (is), as you did for places in Ser vs Estar."
+      "content": "In a full sentence, use 'és' (is)."
     },
     {
       "type": "examples",

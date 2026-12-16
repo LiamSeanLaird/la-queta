@@ -4,6 +4,17 @@
   "order": 13,
   "summary": "Say you feel ill, ask for a pharmacy, and book a simple appointment.",
   "deck": "health",
+  "foundation": false,
+  "builds_on": [
+    {
+      "lesson": "noun-gender",
+      "uses": [
+        "el",
+        "la"
+      ],
+      "why": "the learner puts el or la before the part of the body that hurts"
+    }
+  ],
   "words": [
     {
       "catalan": "Em trobo malament.",
@@ -107,7 +118,7 @@
     },
     {
       "type": "text",
-      "content": "You know 'tinc' (I have). 'Cita' means 'appointment'."
+      "content": "'Tinc' means 'I have' and 'cita' means 'appointment'."
     },
     {
       "type": "examples",

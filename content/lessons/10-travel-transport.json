@@ -4,6 +4,8 @@
   "order": 10,
   "summary": "Buy tickets, ask about trains and buses, and find the station.",
   "deck": "travel",
+  "foundation": false,
+  "builds_on": [],
   "words": [
     {
       "catalan": "el bitllet",
@@ -95,8 +97,7 @@
       "items": [
         {
           "catalan": "el bitllet",
-          "english": "the ticket",
-          "note": "masculine"
+          "english": "the ticket"
         },
         {
           "catalan": "Un bitllet a Girona, si us plau.",

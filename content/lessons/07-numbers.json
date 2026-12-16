@@ -3,6 +3,18 @@
   "title": "Numbers",
   "order": 7,
   "deck": "numbers",
+  "foundation": true,
+  "builds_on": [
+    {
+      "lesson": "noun-gender",
+      "uses": [
+        "gender",
+        "masculine",
+        "feminine"
+      ],
+      "why": "one, two, the hundreds and first to fifth change with the noun's gender"
+    }
+  ],
   "words": [
     {
       "catalan": "un / una",

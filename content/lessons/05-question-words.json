@@ -4,6 +4,17 @@
   "order": 5,
   "summary": "The question words that let you ask your way through any conversation.",
   "deck": "social_phrases",
+  "foundation": true,
+  "builds_on": [
+    {
+      "lesson": "noun-gender",
+      "uses": [
+        "masculine",
+        "feminine"
+      ],
+      "why": "quant and quin change with the noun's gender, and the test asks for Quants and Quina"
+    }
+  ],
   "words": [
     {
       "catalan": "qui?",
@@ -256,7 +267,7 @@
     },
     {
       "type": "rule",
-      "content": "After puc or pots, put a verb in its base form: Pots repetir? (Can you repeat?)"
+      "content": "After puc or pots, put a verb in its base form, the one you find in a dictionary: Pots repetir? (Can you repeat?)"
     },
     {
       "type": "examples",

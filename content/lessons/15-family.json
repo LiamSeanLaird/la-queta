@@ -4,6 +4,17 @@
   "order": 15,
   "summary": "Name close family and say who people are with meu / meva.",
   "deck": "family",
+  "foundation": false,
+  "builds_on": [
+    {
+      "lesson": "definite-articles",
+      "uses": [
+        "els",
+        "les"
+      ],
+      "why": "'my' keeps 'the' in front, so it has the same four forms: el meu, la meva, els meus, les meves"
+    }
+  ],
   "words": [
     {
       "catalan": "la mare",

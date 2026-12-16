@@ -4,6 +4,8 @@
   "order": 17,
   "summary": "Say your job, where you work, and talk about a simple workday.",
   "deck": "work",
+  "foundation": false,
+  "builds_on": [],
   "words": [
     {
       "catalan": "la feina",
@@ -37,7 +39,7 @@
     },
     {
       "type": "text",
-      "content": "English says 'I'm a teacher'. Catalan leaves out 'a': 'Soc professor' is literally 'I am teacher'. The job matches the person, so a woman uses the feminine form."
+      "content": "English says 'I'm a teacher'. Catalan leaves out 'a': 'Soc professor' is literally 'I am teacher'. The job matches the person, so a woman uses a different ending."
     },
     {
       "type": "examples",
@@ -88,7 +90,7 @@
     },
     {
       "type": "text",
-      "content": "'Treballo' means 'I work'. It comes from 'treballar', an -ar verb like parlar."
+      "content": "'Treballo' means 'I work'. It comes from 'treballar' (to work)."
     },
     {
       "type": "examples",

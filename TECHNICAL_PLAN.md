@@ -97,6 +97,7 @@ lessons
   words_json     -- lesson JSON `words`: [{catalan, english}], every word the test uses (nouns with their article); shown on the Learn tab and the Test intro
   practice_json  -- practice bank: multiple_choice | cloze | type_in | listen_choice | listen_type | speak
   deck_slug      -- matching vocab deck (lesson JSON `deck`), offered when practice ends
+  -- lesson JSON also has `foundation` and `builds_on` (checked by tests/test_builds_on.py); they are not stored yet, until the course map uses them
 
 decks
   id PK
