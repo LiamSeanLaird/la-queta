@@ -43,6 +43,8 @@ make test
 11. Every lesson has `foundation` (`true` for the grammar and number lessons that others can build on) and `builds_on`: the lessons a learner needs before it, each with `lesson`, `uses` and `why`.
    Add a link only if the lesson has a rule or test question that a learner who skipped the other one could not follow; most topic lessons build on nothing.
    `tests/test_builds_on.py` checks that the links hold together, and `.claude/skills/write-lesson/SKILL.md` explains how to judge one.
+12. A lesson may have `more_practice`: extra questions after the test, with ids like `se-m01`, that never change progress or stars.
+   What the learner picks or types must already be shown in this lesson or an earlier one; see the More practice section of the write-lesson skill.
 
 ## Review
 

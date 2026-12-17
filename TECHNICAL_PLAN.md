@@ -96,6 +96,7 @@ lessons
   sections_json  -- teach sections: heading | text | rule | examples | table (own `columns` and `rows`) | words (places the word list)
   words_json     -- lesson JSON `words`: [{catalan, english}], every word the test uses (nouns with their article); shown on the Learn tab and the Test intro
   practice_json  -- practice bank: multiple_choice | cloze | type_in | listen_choice | listen_type | speak
+  more_practice_json -- optional extra questions (lesson JSON `more_practice`), same kinds; never saved
   deck_slug      -- matching vocab deck (lesson JSON `deck`), offered when practice ends
   builds_on_json -- ids of the lessons it builds on, from lesson JSON `builds_on` (checked by tests/test_builds_on.py); shown on the Learn tab instead of the summary
   -- lesson JSON also has `foundation`, which is not stored
@@ -216,6 +217,8 @@ Only `/`, `/lessons`, `/faq` and `/lessons/<id>` are indexable.
   `first_try_correct` is the number of questions never missed; the done panel shows it with stars computed by the same thresholds as `lesson_stars`.
   Logged in, every finish posts, retakes included, because the server keeps the best score and the first `completed_at`; `goals_unlocked` is only non-empty on a first completion, so the goal-unlock dialog never repeats on a retake.
   `tests/test_test_flow_browser.py` drives this in headless Chromium (skipped when no Chromium can launch).
+  More practice (`?tab=more`, only for a lesson with `more_practice`; otherwise it falls back to the Test) runs the same screen on the extra questions, keeps the Test tab highlighted and posts nothing, so progress and stars never change.
+  The Test's done panel links to it, and so does the Test intro once the lesson is complete.
   Services take `user=None` for this path (`get_lesson`, `list_lessons_for_level`, `lesson_next_steps`): no progress, nothing completed, no vocab deck, no wrap-round to earlier lessons.
   Logged out, the Test never posts the completion; its last step asks the visitor to create an account or sign in instead.
   Carry-over: when a logged-out visitor finishes the Test, `practice.js` stores `{lesson_id, exercises_correct, exercises_total, first_try_correct}` in `sessionStorage` (`laqueta.pendingCompletion`, this tab only).

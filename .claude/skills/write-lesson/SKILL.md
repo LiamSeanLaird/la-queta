@@ -140,6 +140,14 @@ The content rules (word lists, apostrophes, ids that must never change) are in `
 - Typed answers forgive missing accents, so test a difference like `es` / `és` with a multiple choice question.
 - When restructuring, keep the questions unless one asks for something the lesson no longer teaches.
 
+### More practice
+
+A lesson can have an optional `more_practice` list: extra questions shown after the test, which never change progress or stars.
+Give them ids like `se-m01`.
+They follow the test's rules, with new sentences, not the lesson's own examples.
+A sentence may use a word the reader has not met if its hint translates the whole sentence; what the reader picks or types must already be shown in this lesson or an earlier one.
+`tests/test_lesson_content.py` checks this.
+
 ## 4. Read it as a beginner
 
 Run:

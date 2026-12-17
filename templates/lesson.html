@@ -43,7 +43,7 @@
       >Learn</a
     >
     <a
-      class="tab-btn{% if tab == 'test' %} is-active{% endif %}"
+      class="tab-btn{% if tab in ('test', 'more') %} is-active{% endif %}"
       href="{{ url_for('pages.lesson', lesson_id=lesson.id, tab='test') }}"
       >Test</a
     >
@@ -146,7 +146,16 @@
   </nav>
   {% else %}
   <div class="stack-lg" id="practice-panel">
-    {% if lesson.practice %}
+    {% if tab == 'more' %}
+    {# Extra questions after the test: new sentences, nothing saved. #}
+    <div class="stack-lg test-intro" id="test-intro">
+      <div class="test-intro__head">
+        <h2 class="heading-2" id="test-intro-title">More practice: {{ lesson.more_practice|length }} questions</h2>
+        <p class="text-body">New sentences that use the same ideas. Questions you miss come back at the end. Your stars stay the same.</p>
+      </div>
+      <button type="button" class="btn btn--primary btn--block" id="test-start">Start</button>
+    </div>
+    {% elif lesson.practice %}
     {# Shown until the learner starts: what the test asks and the words it uses. #}
     <div class="stack-lg test-intro" id="test-intro">
       <div class="test-intro__head">
@@ -158,6 +167,9 @@
       {% include "_lesson_words.html" %}
       {% endif %}
       <button type="button" class="btn btn--primary btn--block" id="test-start">Start the test</button>
+      {% if lesson.completed and lesson.more_practice %}
+      <a class="btn btn--ghost btn--block" href="{{ url_for('pages.lesson', lesson_id=lesson.id, tab='more') }}">More practice: {{ lesson.more_practice|length }} new questions</a>
+      {% endif %}
     </div>
     {% endif %}
     <div class="progress-group" id="practice-progress" hidden>
@@ -173,7 +185,17 @@
     </div>
     <div class="stack" id="practice-item" hidden></div>
     <p class="text-muted" id="practice-empty" hidden>No test questions for this lesson yet.</p>
-    {% if not current_user %}
+    {% if tab == 'more' %}
+    <div class="stack" id="practice-done" hidden>
+      <h2 class="heading-3">Practice done.</h2>
+      <p class="text-body" id="test-score-text"></p>
+      <a class="btn btn--primary btn--block" href="{{ url_for('pages.lesson', lesson_id=lesson.id, tab='more') }}">Practise again</a>
+      {% if next_lesson %}
+      <a class="btn btn--secondary btn--block" href="{{ url_for('pages.lesson', lesson_id=next_lesson.id) }}">Next lesson: {{ next_lesson.title }}</a>
+      {% endif %}
+      <a class="btn btn--ghost btn--block" href="{{ course_href }}">Back to lessons</a>
+    </div>
+    {% elif not current_user %}
     {# Logged out: nothing is saved, so ask for an account in place of the completion step. #}
     <div class="stack" id="practice-done" hidden>
       {% include "_test_score.html" %}
@@ -183,6 +205,9 @@
       <a class="btn btn--secondary btn--block" href="{{ url_for('pages.signin') }}">Sign in</a>
       {% if next_lesson %}
       <a class="btn btn--ghost btn--block" href="{{ url_for('pages.lesson', lesson_id=next_lesson.id) }}">Next lesson without saving: {{ next_lesson.title }}</a>
+      {% endif %}
+      {% if lesson.more_practice %}
+      <a class="btn btn--ghost btn--block" href="{{ url_for('pages.lesson', lesson_id=lesson.id, tab='more') }}">More practice: {{ lesson.more_practice|length }} new questions</a>
       {% endif %}
     </div>
     {% else %}
@@ -199,13 +224,16 @@
       {% if next_lesson %}
       <a class="btn {{ 'btn--secondary' if next_deck else 'btn--primary' }} btn--block" href="{{ url_for('pages.lesson', lesson_id=next_lesson.id) }}">Next lesson: {{ next_lesson.title }}</a>
       {% endif %}
+      {% if lesson.more_practice %}
+      <a class="btn btn--ghost btn--block" href="{{ url_for('pages.lesson', lesson_id=lesson.id, tab='more') }}">More practice: {{ lesson.more_practice|length }} new questions</a>
+      {% endif %}
       <a class="btn btn--ghost btn--block" href="{{ url_for('pages.level_home', level_id=lesson.level_id) }}">Back to lessons</a>
       {% endif %}
     </div>
     {% endif %}
     <p class="field__error" id="practice-error" hidden></p>
   </div>
-  <script type="application/json" id="practice-data">{{ lesson.practice|tojson }}</script>
+  <script type="application/json" id="practice-data">{{ (lesson.more_practice if tab == 'more' else lesson.practice)|tojson }}</script>
   <dialog class="dialog" id="goal-unlock-dialog" aria-labelledby="goal-unlock-title">
     <form method="dialog" class="dialog__panel stack">
       <h3 class="heading-3" id="goal-unlock-title">Goal complete</h3>
@@ -219,7 +247,7 @@
 </section>
 {% endblock %}
 {% block scripts %}
-{% if tab == 'test' %}
+{% if tab in ('test', 'more') %}
 <script src="{{ url_for('static', filename='js/api.js') }}"></script>
 <script src="{{ url_for('static', filename='js/speech.js') }}"></script>
 <script src="{{ url_for('static', filename='js/practice.js') }}"></script>

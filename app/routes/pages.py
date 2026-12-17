@@ -280,7 +280,9 @@ def lesson(lesson_id: str):
         args["tab"] = "test"
         query = urlencode(list(args.items(multi=True)))
         return redirect(f"{url_for('pages.lesson', lesson_id=lesson_id)}?{query}", 301)
-    if tab not in {"learn", "test"}:
+    if tab == "more" and not lesson_data["more_practice"]:
+        tab = "test"
+    if tab not in {"learn", "test", "more"}:
         tab = "learn"
 
     next_steps = lesson_next_steps(user, lesson_data["id"])
