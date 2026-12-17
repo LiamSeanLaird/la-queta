@@ -52,7 +52,8 @@ def test_practice_ids_are_unique_across_lessons():
     ids = [
         item["id"]
         for path in sorted(LESSONS.glob("*.json"))
-        for item in json.loads(path.read_text(encoding="utf-8"))["practice"]
+        for lesson in [json.loads(path.read_text(encoding="utf-8"))]
+        for item in lesson["practice"] + lesson.get("more_practice", [])
     ]
     assert len(ids) == len(set(ids))
 
@@ -225,10 +226,10 @@ def _tokens(phrase: str) -> list[str]:
     return tokens
 
 
-def _asked_phrases(lesson: dict) -> list[str]:
+def _asked_phrases(lesson: dict, key: str = "practice") -> list[str]:
     """Every Catalan phrase the lesson's test asks the learner to produce or recognise."""
     asked = []
-    for item in lesson["practice"]:
+    for item in lesson.get(key, []):
         asked += item.get("answers", [])
         if item.get("speak"):
             asked.append(item["speak"])
@@ -309,3 +310,57 @@ def test_lessons_write_apostrophes_straight():
         lesson = json.loads(path.read_text(encoding="utf-8"))
         for text in _strings(lesson):
             assert text.count("’") == text.count("‘"), f"{path.name}: {text}"
+
+
+def _shown_forms(lesson: dict) -> set[str]:
+    """Catalan forms a lesson shows: its words, its examples and its Catalan table cells."""
+    phrases = [word["catalan"] for word in lesson["words"]]
+    for section in lesson["sections"]:
+        phrases += [item["catalan"] for item in section.get("items", [])]
+        catalan_columns = [
+            i for i, column in enumerate(section.get("columns", [])) if column.get("lang") == "ca"
+        ]
+        for row in section.get("rows", []):
+            phrases += [row[i] for i in catalan_columns if i < len(row)]
+    forms = set()
+    for phrase in phrases:
+        for token in _tokens(phrase):
+            forms.add(token)
+            forms.update(part for part in re.split(r"(?<=')|-", token) if part)
+    return forms
+
+
+def test_more_practice_answers_only_use_forms_already_shown():
+    """More practice may put new words in a sentence, translated by its hint,
+    but what the learner picks or types was shown in this lesson or an earlier one."""
+    lessons = sorted(
+        (json.loads(path.read_text(encoding="utf-8")) for path in _lesson_files()),
+        key=lambda lesson: lesson["order"],
+    )
+    forms: set[str] = set()
+    for lesson in lessons:
+        forms |= _shown_forms(lesson)
+        missing = sorted(
+            {
+                token
+                for phrase in _asked_phrases(lesson, "more_practice")
+                for token in _tokens(phrase)
+                if not _is_taught(token, forms)
+            }
+        )
+        assert not missing, f"{lesson['id']}: {missing}"
+
+
+def test_more_practice_questions_are_complete():
+    for path in _lesson_files():
+        lesson = json.loads(path.read_text(encoding="utf-8"))
+        for item in lesson.get("more_practice", []):
+            assert item["kind"] in {
+                "multiple_choice", "cloze", "type_in", "listen_choice", "listen_type", "speak"
+            }, item
+            assert item.get("explanation"), item
+            if item["kind"] == "cloze":
+                # The hint translates the whole sentence, new words included.
+                assert "___" in item["prompt"] and item.get("hint"), item
+            if item.get("options"):
+                assert item["answer"] in item["options"], item

@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import re
+
 from app.services.practice_match import (
     answers_for_item,
     normalize_answer,
@@ -219,3 +221,42 @@ def test_practice_js_check_answer_matches_python():
     assert json.loads(out.stdout) == [
         {"result": result, "matched": matched} for _, _, result, matched in CHECK_CASES
     ]
+
+
+def test_more_practice_tab_serves_the_extra_questions(migrated_app, migrated_client):
+    with migrated_app.app_context():
+        seed_all()
+
+    page = migrated_client.get("/lessons/ser-vs-estar?tab=more")
+    assert page.status_code == 200
+    html = page.get_data(as_text=True)
+    assert 'data-tab="more"' in html
+    assert "More practice: 12 questions" in html
+    assert "se-m01" in html and "se-p01" not in html
+    assert "js/practice.js" in html
+    # The Test tab stays highlighted: more practice is part of it.
+    assert re.search(r'class="tab-btn is-active"\s+href="/lessons/ser-vs-estar\?tab=test"', html)
+
+
+def test_more_practice_tab_falls_back_to_the_test_without_extra_questions(
+    migrated_app, migrated_client
+):
+    with migrated_app.app_context():
+        seed_all()
+
+    html = migrated_client.get("/lessons/noun-gender?tab=more").get_data(as_text=True)
+    assert 'data-tab="test"' in html
+    assert 'href="/lessons/noun-gender?tab=more"' not in html
+
+
+def test_test_done_panel_offers_more_practice(migrated_app, migrated_client):
+    with migrated_app.app_context():
+        seed_all()
+
+    logged_out = migrated_client.get("/lessons/ser-vs-estar?tab=test").get_data(as_text=True)
+    assert "More practice: 12 new questions" in logged_out
+
+    _register(migrated_client, "practiser")
+    signed_in = migrated_client.get("/lessons/ser-vs-estar?tab=test").get_data(as_text=True)
+    # Once on the done panel; the start screen link waits until the lesson is done.
+    assert signed_in.count("More practice: 12 new questions") == 1

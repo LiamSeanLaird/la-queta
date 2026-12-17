@@ -291,3 +291,32 @@ def test_answer_with_special_character_is_praised(live_app, browser):
     )
     expect(page.locator("#practice-done")).to_be_visible()
     expect(page.locator("#test-score-text")).to_have_text("1 of 1 right first time")
+
+
+def test_more_practice_runs_and_saves_nothing(live_app, browser):
+    app, base, _items = live_app
+    with app.app_context():
+        lesson = db.session.scalar(select(Lesson).where(Lesson.id == "ser-vs-estar"))
+        items = list(lesson.more_practice_json)
+    page = browser.new_page()
+    errors, posts = [], []
+    page.on("pageerror", lambda exc: errors.append(str(exc)))
+    page.on("request", lambda req: posts.append(req.url) if req.method == "POST" else None)
+    page.goto(f"{base}/lessons/ser-vs-estar?tab=more")
+
+    page.get_by_role("button", name="Start", exact=True).click()
+    expect = playwright_api.expect
+    last = None
+    for index, item in enumerate(items):
+        if last:
+            expect(page.locator("#practice-progress-text")).not_to_have_text(last)
+        last = page.locator("#practice-progress-text").inner_text()
+        assert last == f"Question {index + 1} of {len(items)}"
+        _answer(page, item, right=True)
+
+    done = page.locator("#practice-done")
+    expect(done).to_be_visible()
+    expect(done.get_by_text(f"{len(items)} of {len(items)} right first time")).to_be_visible()
+    expect(done.get_by_role("link", name="Practise again")).to_be_visible()
+    assert not posts
+    assert not errors

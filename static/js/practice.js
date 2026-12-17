@@ -1,6 +1,8 @@
 (() => {
   const page = document.getElementById("lesson-page");
-  if (!page || page.dataset.tab !== "test") return;
+  if (!page || !["test", "more"].includes(page.dataset.tab)) return;
+  // "More practice" uses the same questions screen, but saves nothing.
+  const morePractice = page.dataset.tab === "more";
 
   const dataEl = document.getElementById("practice-data");
   const practiceItem = document.getElementById("practice-item");
@@ -523,6 +525,11 @@
     const total = items.length;
     const firstTry = total - missed.size;
     showScore(firstTry, total);
+
+    if (morePractice) {
+      showDonePanel();
+      return;
+    }
 
     // The done panel (rendered by the server) offers the matching vocab deck
     // and the next lesson, so the learner stays here instead of being redirected.

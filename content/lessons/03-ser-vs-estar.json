@@ -462,5 +462,119 @@
       "hint": "How are you?",
       "explanation": "Accent on estàs."
     }
+  ],
+  "more_practice": [
+    {
+      "id": "se-m01",
+      "kind": "multiple_choice",
+      "question": "We are tired. Which verb?",
+      "options": [
+        "Som (ser)",
+        "Estem (estar)"
+      ],
+      "answer": "Estem (estar)",
+      "explanation": "How you feel right now → estar: estem."
+    },
+    {
+      "id": "se-m02",
+      "kind": "multiple_choice",
+      "question": "They are from Girona. Which verb?",
+      "options": [
+        "Són (ser)",
+        "Estan (estar)"
+      ],
+      "answer": "Són (ser)",
+      "explanation": "Where someone is from → ser: són."
+    },
+    {
+      "id": "se-m03",
+      "kind": "multiple_choice",
+      "question": "Where is the airport? Which is correct?",
+      "options": [
+        "On és l'aeroport? (ser)",
+        "On està l'aeroport? (estar)"
+      ],
+      "answer": "On és l'aeroport? (ser)",
+      "explanation": "Where a place is → ser."
+    },
+    {
+      "id": "se-m04",
+      "kind": "cloze",
+      "prompt": "La porta ___ tancada.",
+      "hint": "The door is closed",
+      "answer": "està",
+      "explanation": "A state that can change → estar: està."
+    },
+    {
+      "id": "se-m05",
+      "kind": "cloze",
+      "prompt": "La taula ___ de fusta.",
+      "hint": "The table is made of wood",
+      "answer": "és",
+      "explanation": "What something is made of → ser: és."
+    },
+    {
+      "id": "se-m06",
+      "kind": "cloze",
+      "prompt": "___ de Londres?",
+      "hint": "Are you from London? (one person)",
+      "answer": "ets",
+      "explanation": "Where someone is from → ser: ets."
+    },
+    {
+      "id": "se-m07",
+      "kind": "cloze",
+      "prompt": "El bany ___ a prop.",
+      "hint": "The bathroom is nearby",
+      "answer": "és",
+      "explanation": "Where a place is → ser: és."
+    },
+    {
+      "id": "se-m08",
+      "kind": "cloze",
+      "prompt": "Avui ___ dimarts.",
+      "hint": "Today is Tuesday",
+      "answer": "és",
+      "explanation": "The day → ser: és."
+    },
+    {
+      "id": "se-m09",
+      "kind": "cloze",
+      "prompt": "___ cansats?",
+      "hint": "Are you all tired?",
+      "answer": "esteu",
+      "explanation": "How you feel right now → estar. 'You all' is esteu."
+    },
+    {
+      "id": "se-m10",
+      "kind": "cloze",
+      "prompt": "___ professora.",
+      "hint": "I'm a teacher (said by a woman)",
+      "answer": "soc",
+      "explanation": "A job → ser: soc."
+    },
+    {
+      "id": "se-m11",
+      "kind": "type_in",
+      "prompt": "Are you fine? (one person)",
+      "answers": [
+        "Estàs bé?",
+        "Estàs bé"
+      ],
+      "explanation": "How you are right now → estar: estàs."
+    },
+    {
+      "id": "se-m12",
+      "kind": "listen_choice",
+      "speak": "Estem bé",
+      "question": "What did you hear?",
+      "options": [
+        "We are fine",
+        "We are from here",
+        "They are fine"
+      ],
+      "answer": "We are fine",
+      "explanation": "Estem = we are (estar), estan = they are."
+    }
   ]
 }
