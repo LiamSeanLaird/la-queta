@@ -410,26 +410,26 @@
     {
       "id": "nu-p05",
       "kind": "cloze",
-      "prompt": "32 = trenta-___",
-      "hint": "two",
-      "answer": "dos",
-      "explanation": "30+ hyphen, no i: trenta-dos."
+      "prompt": "___ bitllets",
+      "hint": "32 tickets",
+      "answer": "trenta-dos",
+      "explanation": "From 31 up, join with only a hyphen: trenta-dos."
     },
     {
       "id": "nu-p06",
       "kind": "cloze",
-      "prompt": "21 = vint-i-___",
-      "hint": "one (masculine)",
-      "answer": "un",
-      "explanation": "21–29: vint-i- + unit."
+      "prompt": "___ bitllets",
+      "hint": "21 tickets",
+      "answer": "vint-i-un",
+      "explanation": "From 21 to 29, put -i- in the middle: vint-i-un."
     },
     {
       "id": "nu-p07",
       "kind": "cloze",
-      "prompt": "dues-___ persones",
-      "hint": "200 (feminine)",
-      "answer": "centes",
-      "explanation": "dues-centes with feminine noun."
+      "prompt": "___ persones",
+      "hint": "200 people",
+      "answer": "dues-centes",
+      "explanation": "Persona is feminine, so 200 is dues-centes."
     },
     {
       "id": "nu-p08",

@@ -373,10 +373,10 @@
     {
       "id": "se-p05",
       "kind": "cloze",
-      "prompt": "Jo ___ cansat.",
-      "hint": "I am tired (temporary)",
+      "prompt": "___ cansat.",
+      "hint": "I am tired (how I feel right now)",
       "answer": "estic",
-      "explanation": "Temporary state → estar: estic."
+      "explanation": "How you feel right now → estar: estic."
     },
     {
       "id": "se-p06",
@@ -389,10 +389,10 @@
     {
       "id": "se-p07",
       "kind": "cloze",
-      "prompt": "Som ___ Barcelona.",
-      "hint": "We are in Barcelona",
-      "answer": "a",
-      "explanation": "Location: ser/estar + a."
+      "prompt": "El restaurant ___ tancat.",
+      "hint": "The restaurant is closed",
+      "answer": "està",
+      "explanation": "A state that can change → estar: està, with an accent."
     },
     {
       "id": "se-p08",
@@ -421,7 +421,7 @@
       "answers": [
         "El restaurant està tancat"
       ],
-      "explanation": "Temporary → estar; està with accent."
+      "explanation": "A state that can change → estar; està with accent."
     },
     {
       "id": "se-p11",
@@ -452,7 +452,7 @@
       "answers": [
         "Estic cansat"
       ],
-      "explanation": "temporary state → estar."
+      "explanation": "How you feel right now → estar."
     },
     {
       "id": "se-s01",

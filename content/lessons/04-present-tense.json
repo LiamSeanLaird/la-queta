@@ -395,24 +395,24 @@
     {
       "id": "pt-p05",
       "kind": "cloze",
-      "prompt": "Nosaltres ___ català. (parlar)",
-      "hint": "we speak",
+      "prompt": "___ català. (parlar)",
+      "hint": "We speak Catalan",
       "answer": "parlem",
       "explanation": "For -ar verbs, the 'we' form ends in -em: parlem."
     },
     {
       "id": "pt-p06",
       "kind": "cloze",
-      "prompt": "Ell sempre ___ les claus. (perdre)",
-      "hint": "he always loses",
+      "prompt": "Sempre ___ les claus. (perdre)",
+      "hint": "He always loses the keys",
       "answer": "perd",
       "explanation": "For -re verbs, the he/she form has no ending: perd."
     },
     {
       "id": "pt-p07",
       "kind": "cloze",
-      "prompt": "Jo ___ a casa. (anar)",
-      "hint": "I go",
+      "prompt": "___ a casa. (anar)",
+      "hint": "I go home",
       "answer": "vaig",
       "explanation": "Anar has its own forms. 'I go' is vaig."
     },
@@ -449,8 +449,8 @@
     {
       "id": "pt-p11",
       "kind": "cloze",
-      "prompt": "Jo ___ un llibre. (llegir)",
-      "hint": "I read",
+      "prompt": "___ un llibre. (llegir)",
+      "hint": "I read a book",
       "answer": "llegeixo",
       "explanation": "llegir adds -eix-: llegeixo."
     },

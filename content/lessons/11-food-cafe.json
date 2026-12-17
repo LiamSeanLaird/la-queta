@@ -173,7 +173,7 @@
     {
       "id": "fc-p03",
       "kind": "multiple_choice",
-      "question": "‘I want…’ (neutral) is often…",
+      "question": "‘I want…’ is…",
       "options": [
         "Vull…",
         "Soc…",
@@ -205,18 +205,18 @@
     {
       "id": "fc-p06",
       "kind": "cloze",
-      "prompt": "___ compte, si us plau.",
+      "prompt": "El ___, si us plau.",
       "hint": "the bill",
-      "answer": "El",
-      "explanation": "El compte."
+      "answer": "compte",
+      "explanation": "El compte, si us plau = The bill, please."
     },
     {
       "id": "fc-p07",
       "kind": "cloze",
-      "prompt": "___ us plau.",
-      "hint": "please",
-      "answer": "Si",
-      "explanation": "Si us plau."
+      "prompt": "Un cafè, ___.",
+      "hint": "A coffee, please",
+      "answer": "si us plau",
+      "explanation": "Un cafè, si us plau."
     },
     {
       "id": "fc-p08",

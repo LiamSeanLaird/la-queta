@@ -226,17 +226,17 @@
       "id": "fam-p05",
       "kind": "cloze",
       "prompt": "La ___ mare.",
-      "hint": "my (f)",
+      "hint": "my mother",
       "answer": "meva",
-      "explanation": "la meva mare."
+      "explanation": "Mare is feminine, so 'my' is la meva: la meva mare."
     },
     {
       "id": "fam-p06",
       "kind": "cloze",
       "prompt": "El ___ germà.",
-      "hint": "my (m)",
+      "hint": "my brother",
       "answer": "meu",
-      "explanation": "el meu germà."
+      "explanation": "Germà is masculine, so 'my' is el meu: el meu germà."
     },
     {
       "id": "fam-p07",
