@@ -282,7 +282,7 @@ def test_words_section_places_the_list_after_the_table(migrated_app, migrated_cl
     _lessons(migrated_app)
     html = migrated_client.get("/lessons/ser-vs-estar").data.decode()
     assert html.count('class="lesson-words"') == 1
-    table = html.index('<td class="lesson-table__ca" lang="ca">nosaltres estem</td>')
+    table = html.index('<td class="lesson-table__ca" lang="ca">estem</td>')
     assert table < html.index('class="lesson-words"') < html.index(">Take the test</a>")
 
 

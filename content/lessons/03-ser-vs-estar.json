@@ -12,16 +12,20 @@
       "english": "to be (what something is / how it is now)"
     },
     {
-      "catalan": "jo soc / jo estic",
+      "catalan": "jo",
+      "english": "I (you can leave it out)"
+    },
+    {
+      "catalan": "soc / estic",
       "english": "I am"
     },
     {
-      "catalan": "tu ets / tu estàs",
-      "english": "you are (informal)"
+      "catalan": "ets / estàs",
+      "english": "you are"
     },
     {
-      "catalan": "ell/ella és / ell/ella està",
-      "english": "he/she is"
+      "catalan": "és / està",
+      "english": "he/she/it is"
     },
     {
       "catalan": "Com estàs?",
@@ -149,7 +153,71 @@
     },
     {
       "type": "text",
-      "content": "These words all come from ser:"
+      "content": "Here are both verbs with every person:"
+    },
+    {
+      "type": "table",
+      "columns": [
+        {
+          "label": "Verb",
+          "lang": "ca",
+          "label_lang": "en"
+        },
+        {
+          "label": "I am",
+          "lang": "ca",
+          "label_lang": "en"
+        },
+        {
+          "label": "you are",
+          "lang": "ca",
+          "label_lang": "en"
+        },
+        {
+          "label": "he/she is",
+          "lang": "ca",
+          "label_lang": "en"
+        },
+        {
+          "label": "we are",
+          "lang": "ca",
+          "label_lang": "en"
+        },
+        {
+          "label": "you all are",
+          "lang": "ca",
+          "label_lang": "en"
+        },
+        {
+          "label": "they are",
+          "lang": "ca",
+          "label_lang": "en"
+        }
+      ],
+      "rows": [
+        [
+          "ser",
+          "soc",
+          "ets",
+          "és",
+          "som",
+          "sou",
+          "són"
+        ],
+        [
+          "estar",
+          "estic",
+          "estàs",
+          "està",
+          "estem",
+          "esteu",
+          "estan"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "content": "Some sentences with ser:"
     },
     {
       "type": "examples",
@@ -193,7 +261,7 @@
     },
     {
       "type": "text",
-      "content": "These words all come from estar:"
+      "content": "Some sentences with estar:"
     },
     {
       "type": "examples",
@@ -251,67 +319,6 @@
           "english": "We are in Barcelona",
           "note": "som / estem = we are; with people, both are fine"
         }
-      ]
-    },
-    {
-      "type": "heading",
-      "content": "Ser and estar side by side"
-    },
-    {
-      "type": "text",
-      "content": "Here is every form together. Read down a column to see one verb change with the person. Read across a row to compare the two verbs."
-    },
-    {
-      "type": "table",
-      "columns": [
-        {
-          "label": "English"
-        },
-        {
-          "label": "Ser",
-          "lang": "ca"
-        },
-        {
-          "label": "Estar",
-          "lang": "ca"
-        }
-      ],
-      "rows": [
-        [
-          "to be",
-          "ser",
-          "estar"
-        ],
-        [
-          "I am",
-          "jo soc",
-          "jo estic"
-        ],
-        [
-          "you are (informal)",
-          "tu ets",
-          "tu estàs"
-        ],
-        [
-          "he/she is",
-          "ell/ella és",
-          "ell/ella està"
-        ],
-        [
-          "we are",
-          "nosaltres som",
-          "nosaltres estem"
-        ],
-        [
-          "you are (plural)",
-          "vosaltres sou",
-          "vosaltres esteu"
-        ],
-        [
-          "they are",
-          "ells/elles són",
-          "ells/elles estan"
-        ]
       ]
     },
     {

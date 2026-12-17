@@ -73,6 +73,7 @@ def list_lessons_for_level(user: User | None, level_id: str) -> list[dict]:
                 progress.get(lesson.id) and progress[lesson.id].completed
             ),
             "stars": _stars(lesson, progress.get(lesson.id)),
+            "builds_on": lesson.builds_on_json or [],
         }
         for lesson in lessons
     ]

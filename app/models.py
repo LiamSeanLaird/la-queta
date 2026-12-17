@@ -72,6 +72,8 @@ class Lesson(db.Model):
     words_json: Mapped[list] = mapped_column(JSON, nullable=False, default=list)
     # Slug of the vocab deck that matches this lesson's topic, offered after practice.
     deck_slug: Mapped[str | None] = mapped_column(String(64), nullable=True)
+    # Ids of the lessons this one builds on directly. Advice only: nothing is locked.
+    builds_on_json: Mapped[list] = mapped_column(JSON, nullable=False, default=list)
 
     level: Mapped[Level] = relationship(back_populates="lessons")
     progress: Mapped[list["UserLessonProgress"]] = relationship(back_populates="lesson")

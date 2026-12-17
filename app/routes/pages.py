@@ -55,6 +55,11 @@ def _continue_href(target: dict) -> str:
 COURSE_LEVEL_ID = "a1"
 
 
+def _course_href() -> str:
+    """Where a signed-in learner lands (gate.js uses the same page after sign-in)."""
+    return url_for("pages.level_home", level_id=COURSE_LEVEL_ID)
+
+
 def _course_overview(user=None) -> dict:
     """The A1 course at a glance, shared by /, /lessons and /faq."""
     try:
@@ -74,7 +79,7 @@ def _course_overview(user=None) -> dict:
 def index():
     """Public landing page: a short pitch that leads to sign-up."""
     if current_user() is not None:
-        return redirect(url_for("pages.levels"))
+        return redirect(_course_href())
     course = _course_overview()
     lessons = course["lessons"]
     description = (
@@ -132,7 +137,7 @@ def faq():
 
 def _auth_page(mode: str):
     if current_user() is not None:
-        return redirect(url_for("pages.levels"))
+        return redirect(_course_href())
     return render_template("auth.html", mode=mode, brand_href=url_for("pages.index"))
 
 

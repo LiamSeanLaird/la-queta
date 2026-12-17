@@ -59,7 +59,12 @@
           <a class="list-row" href="{{ url_for('pages.lesson', lesson_id=lesson.id) }}">
             <div>
               <p class="list-row__title">{{ lesson.title }}</p>
-              <p class="list-row__sub">{{ lesson.summary }}</p>
+              {% if lesson.builds_on_lessons %}
+              <p class="list-row__sub">Builds on
+                {%- for before in lesson.builds_on_lessons %}{% if not loop.first %} and{% endif %} {{ before.title }}
+                {%- if before.completed %} <span class="builds-on__done" aria-hidden="true">✓</span><span class="visually-hidden">(done)</span>{% endif %}
+                {%- endfor %}</p>
+              {% endif %}
             </div>
             {{ lesson_status(lesson) }}
           </a>

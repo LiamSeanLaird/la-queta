@@ -85,10 +85,16 @@ def can_dos_progress(user: User, level_id: str) -> dict:
 
 
 def learn_groups_for_level(user: User | None, level_id: str) -> list[dict]:
-    """Ordered Learn-tab sections: each goal + its lessons."""
+    """Ordered Learn-tab sections: each goal + its lessons, with what each builds on."""
     lessons = list_lessons_for_level(user, level_id)
     by_id = {row["id"]: row for row in lessons}
     completed = {row["id"] for row in lessons if row["completed"]}
+    for row in lessons:
+        row["builds_on_lessons"] = [
+            {"title": by_id[i]["title"], "completed": by_id[i]["completed"]}
+            for i in row["builds_on"]
+            if i in by_id
+        ]
     seen: set[str] = set()
     groups: list[dict] = []
 

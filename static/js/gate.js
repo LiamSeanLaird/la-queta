@@ -44,7 +44,8 @@
   // After sign-up or sign-in, save a lesson the visitor finished logged out
   // (stored by practice.js), then land on that lesson. The server validates the
   // score exactly as it does for a logged-in learner. With nothing to save, a
-  // new account goes to /continue (lesson 1) and a returning one to /levels.
+  // new account goes to /continue (lesson 1) and a returning one to
+  // /levels/a1 (their course).
   async function afterAuthHref(fallback) {
     let pending = null;
     try {
@@ -112,6 +113,6 @@
       window.LaQueta.showError(loginError, body.error || "Could not sign in");
       return;
     }
-    window.location.href = await afterAuthHref("/levels");
+    window.location.href = await afterAuthHref("/levels/a1");
   });
 })();
