@@ -45,6 +45,7 @@
     </label>
     <button type="submit" class="btn btn--primary btn--block">Sign in</button>
   </form>
+  {% import "_dev_tools.html" as dev with context %}{{ dev.sign_in_as() }}
 </section>
 {% endblock %}
 {% block scripts %}

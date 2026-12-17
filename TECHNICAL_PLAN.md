@@ -401,6 +401,7 @@ Practice kinds `listen_choice` / `listen_type` / `speak` via Web Speech API; LLM
 
 With `LA_QUETA_DEV_TOOLS=1` (`make run` sets it), every page has a Debug toggle in the bottom left, remembered per browser.
 When it is on, each lesson on the Learn tab and the lesson page has buttons to make it not done or done with 1 to 3 stars (`POST /dev/lessons/<id>/stars`, `app/services/dev_tools.py`).
+The sign-in and sign-up pages get "Sign in as" buttons for four test learners (New, Started, Half way, Finished: 0, 3, 10 and 20 lessons done); each click creates the learner if needed, resets their lessons to that stage and opens the course (`POST /dev/sign-in-as`).
 Without the variable, as in production, the `/dev/` routes are not registered and no toggle is rendered (`tests/test_dev_tools.py`).
 
 ## Running (target)

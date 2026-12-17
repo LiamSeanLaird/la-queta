@@ -14,6 +14,17 @@
 {% endif %}
 {% endmacro %}
 
+{% macro sign_in_as() %}
+{% if dev_tools %}
+<form class="dev-only dev-lesson dev-sign-in" method="post" action="{{ url_for('dev.sign_in_as') }}">
+  <span class="dev-lesson__label">Debug: sign in as</span>
+  {% for name, done in dev_test_learners.items() %}
+  <button type="submit" class="dev-lesson__btn" name="learner" value="{{ name }}" title="{{ done }} of 20 lessons done">{{ name }}</button>
+  {% endfor %}
+</form>
+{% endif %}
+{% endmacro %}
+
 {% macro toggle() %}
 {% if dev_tools %}
 <button type="button" class="dev-toggle" id="dev-toggle" aria-pressed="false">Debug</button>

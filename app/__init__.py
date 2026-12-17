@@ -67,11 +67,20 @@ def create_app(config_overrides: dict | None = None) -> Flask:
             "current_user": current_user(),
             "feedback_href": feedback_href,
             "dev_tools": bool(current_app.config.get("DEV_TOOLS")),
+            "dev_test_learners": _dev_test_learners(current_app),
         }
 
     register_not_found(application)
 
     return application
+
+
+def _dev_test_learners(application: Flask) -> dict:
+    if not application.config.get("DEV_TOOLS"):
+        return {}
+    from app.services.dev_tools import TEST_LEARNERS
+
+    return TEST_LEARNERS
 
 
 def register_not_found(application: Flask) -> None:

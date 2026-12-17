@@ -34,6 +34,9 @@ def test_off_means_no_routes_and_no_toggle(migrated_app, migrated_client):
     )
     response = migrated_client.post(f"/dev/lessons/{LESSON}/stars", json={"stars": 3})
     assert response.status_code == 404
+    assert migrated_client.post("/dev/sign-in-as", data={"learner": "New"}).status_code == 404
+    migrated_client.post("/api/auth/logout")
+    assert "dev-sign-in" not in migrated_client.get("/signin").get_data(as_text=True)
     for path in ("/levels/a1", f"/lessons/{LESSON}", "/"):
         page = migrated_client.get(path, follow_redirects=True).get_data(as_text=True)
         assert "dev-toggle" not in page and "data-dev-lesson" not in page, path
@@ -78,3 +81,30 @@ def test_on_sets_any_lesson_to_any_star_count(dev_client):
         response = client.post(f"/dev/lessons/{LESSON}/stars", json={"stars": bad})
         assert response.status_code == 400, bad
     assert client.post("/dev/lessons/nope/stars", json={"stars": 1}).status_code == 404
+
+
+def test_sign_in_as_a_test_learner_resets_them_to_their_stage(dev_client):
+    _, client = dev_client
+    page = client.get("/signin").get_data(as_text=True)
+    assert 'name="learner" value="Half way"' in page
+
+    response = client.post("/dev/sign-in-as", data={"learner": "Half way"})
+    assert response.status_code == 302
+    assert response.headers["Location"].endswith("/levels/a1")
+    lessons = client.get("/api/levels/a1/lessons").get_json()["lessons"]
+    assert [row["completed"] for row in lessons] == [True] * 10 + [False] * 10
+    assert {row["stars"] for row in lessons[:10]} == {2, 3}
+
+    # Progress made since is undone by signing in as them again.
+    client.post(f"/dev/lessons/{lessons[15]['id']}/stars", json={"stars": 3})
+    client.post("/dev/sign-in-as", data={"learner": "Half way"})
+    lessons = client.get("/api/levels/a1/lessons").get_json()["lessons"]
+    assert sum(row["completed"] for row in lessons) == 10
+
+    # The normal sign-in form works for them too.
+    client.post("/api/auth/logout")
+    response = client.post(
+        "/api/auth/login", json={"email": "half-way@example.com", "password": "password1"}
+    )
+    assert response.status_code == 200
+    assert client.post("/dev/sign-in-as", data={"learner": "Nobody"}).status_code == 404
