@@ -14,9 +14,13 @@ class Config:
     # Canonical public origin for Open Graph / share previews (WhatsApp, etc.).
     # Empty → url_for(..., _external=True) from the request host.
     PUBLIC_BASE_URL = os.environ.get("PUBLIC_BASE_URL", "https://la-queta.com")
+    # Local testing tools (app/routes/dev.py and the Debug toggle). Off unless
+    # LA_QUETA_DEV_TOOLS=1, which `make run` sets; production never sets it.
+    DEV_TOOLS = os.environ.get("LA_QUETA_DEV_TOOLS") == "1"
 
 
 class TestConfig(Config):
     TESTING = True
+    DEV_TOOLS = False
     SQLALCHEMY_DATABASE_URI = "sqlite:///:memory:"
     PUBLIC_BASE_URL = ""

@@ -5,8 +5,9 @@
 
 PORT ?= 5001
 
+# LA_QUETA_DEV_TOOLS=1 adds the Debug toggle (app/routes/dev.py); never set it in production.
 run:
-	poetry run python -m flask --app wsgi run -p $(PORT)
+	LA_QUETA_DEV_TOOLS=1 poetry run python -m flask --app wsgi run -p $(PORT)
 
 test:
 	poetry run python -m pytest -q

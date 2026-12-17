@@ -1559,3 +1559,82 @@ a.btn.btn--primary {
 .test-intro__head .text-body {
   margin: 0;
 }
+
+/* ── Local testing tools (DEV_TOOLS only) ────────────── */
+
+.dev-only {
+  display: none !important;
+}
+
+.dev-on .dev-only {
+  display: flex !important;
+}
+
+/* Room under the last item, so the toggle never covers it. */
+body:has(.dev-toggle) {
+  padding-bottom: 2.5rem;
+}
+
+.dev-toggle {
+  position: fixed;
+  bottom: 0.5rem;
+  left: 0.5rem;
+  z-index: 50;
+  min-height: 1.75rem;
+  padding: 0 0.6rem;
+  opacity: 0.8;
+  border: 1px dashed var(--muted);
+  border-radius: 999px;
+  background: var(--bg-elevated);
+  color: var(--muted);
+  font: 700 0.68rem / 1 var(--font-ui);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.dev-toggle:hover {
+  opacity: 1;
+}
+
+.dev-toggle[aria-pressed="true"] {
+  border-style: solid;
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.dev-lesson {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.5rem;
+  border: 1px dashed var(--danger);
+  border-radius: var(--radius);
+  font-size: 0.8rem;
+}
+
+.dev-lesson__label {
+  margin-right: 0.25rem;
+  color: var(--danger);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.dev-lesson__btn {
+  min-height: 2rem;
+  padding: 0 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--bg-elevated);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+.dev-lesson__btn.is-current {
+  border-color: var(--danger);
+  color: var(--danger);
+  font-weight: 700;
+}
+

@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  {% if dev_tools %}
+  {#- Set before the page paints, so debug controls never flash. #}
+  <script>if (localStorage.getItem("laqueta.devTools") === "1") document.documentElement.classList.add("dev-on");</script>
+  {% endif %}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {# Phone browser bar colour; keep in sync with --bg in static/app.css. #}
@@ -150,5 +154,6 @@
   {% endif %}
 
   {% block scripts %}{% endblock %}
+  {% from "_dev_tools.html" import toggle with context %}{{ toggle() }}
 </body>
 </html>

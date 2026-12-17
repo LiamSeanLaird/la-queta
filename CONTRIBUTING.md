@@ -18,7 +18,7 @@ conda activate la-queta
 poetry install
 make upgrade
 make seed
-make run    # http://127.0.0.1:5001
+make run    # http://127.0.0.1:5001, with the Debug toggle (bottom left)
 make test
 ```
 
