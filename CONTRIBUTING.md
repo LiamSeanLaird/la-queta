@@ -40,6 +40,9 @@ make test
 9. Never change a lesson `id` or a card `id`, and never delete a card: learners' progress is keyed by them, and lesson ids are public URLs.
 10. Lesson content writes apostrophes straight (`l'estació`, `I'm`), like the decks; a curly ’ only closes a ‘quoted’ phrase.
    `tests/test_lesson_content.py` checks this.
+11. Every lesson has `foundation` (`true` for the grammar and number lessons that others can build on) and `builds_on`: the lessons a learner needs before it, each with `lesson`, `uses` and `why`.
+   Add a link only if the lesson has a rule or test question that a learner who skipped the other one could not follow; most topic lessons build on nothing.
+   `tests/test_builds_on.py` checks that the links hold together, and `.claude/skills/write-lesson/SKILL.md` explains how to judge one.
 
 ## Review
 

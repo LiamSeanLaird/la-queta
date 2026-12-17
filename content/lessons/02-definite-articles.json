@@ -4,6 +4,17 @@
   "order": 2,
   "summary": "Catalan has four words for 'the', plus a contraction before vowels.",
   "deck": "food_drink",
+  "foundation": true,
+  "builds_on": [
+    {
+      "lesson": "noun-gender",
+      "uses": [
+        "masculine noun",
+        "feminine noun"
+      ],
+      "why": "els and les are the plurals of el and la, so you must know which one a noun takes"
+    }
+  ],
   "words": [
     {
       "catalan": "el / la",

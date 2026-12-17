@@ -4,6 +4,25 @@
   "order": 8,
   "summary": "Say the day, ask the time, and place events on the calendar.",
   "deck": "days_months",
+  "foundation": true,
+  "builds_on": [
+    {
+      "lesson": "definite-articles",
+      "uses": [
+        "la",
+        "les"
+      ],
+      "why": "'hora' is feminine, so hours take la or les: És la una, Són les tres"
+    },
+    {
+      "lesson": "numbers",
+      "uses": [
+        "dues",
+        "tres"
+      ],
+      "why": "saying the hour is Són les + a number"
+    }
+  ],
   "words": [
     {
       "catalan": "dilluns",
@@ -106,7 +125,7 @@
     },
     {
       "type": "text",
-      "content": "To say what day it is, use 'és' (is), as in Ser vs Estar."
+      "content": "To say what day it is, use 'és' (is)."
     },
     {
       "type": "examples",
@@ -144,7 +163,7 @@
     },
     {
       "type": "text",
-      "content": "To say the hour, Catalan counts hours: 'It's three o'clock' is literally 'They are the three'. 'Hora' (hour) is feminine, so the numbers take 'la' or 'les'."
+      "content": "To say the hour, Catalan counts hours: 'Són les tres' (It's three o'clock) is literally 'They are the three'. 'Hora' (hour) is feminine, so the numbers take 'la' or 'les'."
     },
     {
       "type": "rule",

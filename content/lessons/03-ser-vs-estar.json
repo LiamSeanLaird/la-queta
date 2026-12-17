@@ -4,6 +4,8 @@
   "order": 3,
   "summary": "Catalan has two verbs meaning 'to be'. Which you use depends on what you're describing.",
   "deck": "core_verbs",
+  "foundation": true,
+  "builds_on": [],
   "words": [
     {
       "catalan": "ser / estar",

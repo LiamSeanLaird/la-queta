@@ -4,6 +4,8 @@
   "order": 18,
   "summary": "Talk about classes, enrol on a course, and name common learning places.",
   "deck": "education",
+  "foundation": false,
+  "builds_on": [],
   "words": [
     {
       "catalan": "el curs",
@@ -75,7 +77,7 @@
     },
     {
       "type": "text",
-      "content": "You know 'faig' (I do) and 'tinc' (I have). Use faig for a course and tinc for a class."
+      "content": "'Faig' means 'I do' and 'tinc' means 'I have'. Use faig for a course and tinc for a class."
     },
     {
       "type": "examples",

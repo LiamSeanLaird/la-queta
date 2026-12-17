@@ -4,6 +4,8 @@
   "order": 6,
   "summary": "Say who you are, where you're from, and exchange basic personal details.",
   "deck": "starter",
+  "foundation": false,
+  "builds_on": [],
   "words": [
     {
       "catalan": "Hola",
@@ -63,7 +65,7 @@
     },
     {
       "type": "text",
-      "content": "You know 'soc' (I am) from Ser vs Estar. Add 'de' (from) and the place: 'Soc de…'."
+      "content": "'Soc' means 'I am' and 'de' means 'from'. Put the place after them: 'Soc de…'."
     },
     {
       "type": "examples",
@@ -102,7 +104,7 @@
     },
     {
       "type": "text",
-      "content": "This word matches the person who says it, like an adjective. A man says 'encantat' and a woman says 'encantada'."
+      "content": "This word matches the person who says it. A man says 'encantat' and a woman says 'encantada'."
     },
     {
       "type": "examples",

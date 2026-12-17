@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""List the Catalan words each section of a lesson shows for the first time.
+"""Show a lesson's links, and the Catalan words each section shows for the first time.
 
 Usage: python3 first_seen.py content/lessons/03-ser-vs-estar.json
 
-A word is new if no earlier lesson and no earlier section shows it. Catalan is
+A word is new unless an earlier section shows it, or a lesson this one builds on
+(directly or through another). Other lessons do not count, whatever their order,
+because a learner can open any lesson. Catalan is
 read from examples, table columns marked "ca" and the words list. Catalan inside
 text and rule sections is not marked, so those are printed in full to check by eye.
 """
@@ -42,17 +44,35 @@ def tokens(phrases: list[str]) -> list[str]:
     return list(dict.fromkeys(found))
 
 
+def chain(lesson: dict, lessons: dict[str, dict]) -> list[str]:
+    """Every lesson this one builds on, directly or through another."""
+    found: list[str] = []
+    todo = [link["lesson"] for link in lesson["builds_on"]]
+    while todo:
+        current = todo.pop()
+        if current not in found:
+            found.append(current)
+            todo += [link["lesson"] for link in lessons[current]["builds_on"]]
+    return found
+
+
 def main() -> None:
     if len(sys.argv) != 2:
         sys.exit(__doc__)
     path = Path(sys.argv[1])
     lesson = json.loads(path.read_text(encoding="utf-8"))
+    rows = [json.loads(p.read_text(encoding="utf-8")) for p in path.parent.glob("*.json")]
+    lessons = {row["id"]: row for row in rows}
+
+    print("Builds on:" if lesson["builds_on"] else "Builds on: nothing")
+    for link in lesson["builds_on"]:
+        print(f"   {link['lesson']}: {link['why']} (uses: {', '.join(link['uses'])})")
     known: set[str] = set()
-    for other in path.parent.glob("*.json"):
-        earlier = json.loads(other.read_text(encoding="utf-8"))
-        if earlier["order"] < lesson["order"]:
-            for section in ordered_sections(earlier):
-                known.update(tokens(section_catalan(section, earlier)))
+    for lesson_id in chain(lesson, lessons):
+        earlier = lessons[lesson_id]
+        for section in ordered_sections(earlier):
+            known.update(tokens(section_catalan(section, earlier)))
+    print()
 
     for number, section in enumerate(ordered_sections(lesson), start=1):
         print(f"{number}. {section['type']}")

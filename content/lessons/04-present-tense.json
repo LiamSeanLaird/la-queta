@@ -4,6 +4,8 @@
   "order": 4,
   "summary": "The ending of a Catalan verb tells you who is doing it, and most verbs follow a few patterns.",
   "deck": "core_verbs",
+  "foundation": true,
+  "builds_on": [],
   "words": [
     {
       "catalan": "jo",
@@ -103,7 +105,7 @@
         {
           "catalan": "ells / elles",
           "english": "they",
-          "note": "masculine / feminine"
+          "note": "men or a mixed group / women only"
         }
       ]
     },
@@ -275,7 +277,7 @@
     },
     {
       "type": "text",
-      "content": "Some of the most common verbs do not follow these patterns, so learn them by heart. You already know two, ser and estar. Here are three more: tenir (to have), anar (to go) and fer (to do, to make)."
+      "content": "Some of the most common verbs do not follow these patterns, so learn them by heart. Ser and estar (both 'to be') are two of them. Here are three more: tenir (to have), anar (to go) and fer (to do, to make)."
     },
     {
       "type": "table",

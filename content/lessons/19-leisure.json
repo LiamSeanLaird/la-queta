@@ -4,6 +4,16 @@
   "order": 19,
   "summary": "Talk about free time, hobbies, and simple plans with friends.",
   "deck": "leisure",
+  "foundation": false,
+  "builds_on": [
+    {
+      "lesson": "definite-articles",
+      "uses": [
+        "l'"
+      ],
+      "why": "the learner puts el, la or l' before a thing they like"
+    }
+  ],
   "words": [
     {
       "catalan": "M'agrada llegir.",
@@ -37,7 +47,7 @@
     },
     {
       "type": "rule",
-      "content": "After m'agrada, put a verb in its base form, or a noun with el, la or l'."
+      "content": "After m'agrada, put a verb in its base form (the one in a dictionary), or a noun with el, la or l'."
     },
     {
       "type": "examples",
@@ -103,7 +113,7 @@
     },
     {
       "type": "text",
-      "content": "You know 'anem' (we go). It also means 'let's go'."
+      "content": "'Anem' means 'we go'. It also means 'let's go'."
     },
     {
       "type": "examples",
