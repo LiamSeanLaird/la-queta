@@ -1,0 +1,22 @@
+{# Local testing tools, shown only when DEV_TOOLS is on and the Debug toggle is set.
+   static/js/dev_tools.js runs the toggle and the buttons. #}
+
+{% macro lesson_controls(lesson) %}
+{% if dev_tools and current_user %}
+<div class="dev-only dev-lesson" role="group" aria-label="Debug: set {{ lesson.title }}">
+  <span class="dev-lesson__label">Debug</span>
+  {% for stars in range(4) %}
+  <button type="button" class="dev-lesson__btn{% if lesson.stars == stars %} is-current{% endif %}" data-dev-lesson="{{ lesson.id }}" data-dev-stars="{{ stars }}">
+    {{- 'Not done' if stars == 0 else stars ~ '★' -}}
+  </button>
+  {% endfor %}
+</div>
+{% endif %}
+{% endmacro %}
+
+{% macro toggle() %}
+{% if dev_tools %}
+<button type="button" class="dev-toggle" id="dev-toggle" aria-pressed="false">Debug</button>
+<script src="{{ url_for('static', filename='js/dev_tools.js') }}"></script>
+{% endif %}
+{% endmacro %}

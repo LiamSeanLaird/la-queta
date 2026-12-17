@@ -38,6 +38,11 @@ def create_app(config_overrides: dict | None = None) -> Flask:
     application.register_blueprint(api_levels_bp)
     application.register_blueprint(api_lessons_bp)
     application.register_blueprint(api_vocab_bp)
+    # Debug tools exist only when switched on: otherwise the routes are not registered.
+    if application.config.get("DEV_TOOLS"):
+        from app.routes.dev import bp as dev_bp
+
+        application.register_blueprint(dev_bp)
 
     from app.www_redirect import register_www_redirect
 
@@ -61,6 +66,7 @@ def create_app(config_overrides: dict | None = None) -> Flask:
         return {
             "current_user": current_user(),
             "feedback_href": feedback_href,
+            "dev_tools": bool(current_app.config.get("DEV_TOOLS")),
         }
 
     register_not_found(application)

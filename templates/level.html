@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% from "_stars.html" import lesson_status %}
+{% import "_dev_tools.html" as dev with context %}
 {% block title %}La Queta - {{ level.code }} course{% endblock %}
 {% set brand_href = url_for('pages.levels') %}
 {% block top_back %}
@@ -68,6 +69,7 @@
             </div>
             {{ lesson_status(lesson) }}
           </a>
+          {{ dev.lesson_controls(lesson) }}
           {% endfor %}
         </div>
       </div>

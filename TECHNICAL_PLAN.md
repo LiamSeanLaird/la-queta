@@ -397,6 +397,12 @@ Practice kinds `listen_choice` / `listen_type` / `speak` via Web Speech API; LLM
 - [x] Missed questions come back at the end; "X of N right first time" and 1 to 3 stars; best score in `user_lesson_progress.best_first_try`, stars on lesson lists and the lesson header
 - [x] Short landing page that leads to `/signup`; lesson list moved to `/lessons`, FAQ to `/faq`; sign-up with no pending lesson goes to `/continue`
 
+## Local testing tools
+
+With `LA_QUETA_DEV_TOOLS=1` (`make run` sets it), every page has a Debug toggle in the bottom left, remembered per browser.
+When it is on, each lesson on the Learn tab and the lesson page has buttons to make it not done or done with 1 to 3 stars (`POST /dev/lessons/<id>/stars`, `app/services/dev_tools.py`).
+Without the variable, as in production, the `/dev/` routes are not registered and no toggle is rendered (`tests/test_dev_tools.py`).
+
 ## Running (target)
 ```bash
 # Conda env provides Python; Poetry installs app deps into it (virtualenvs.create = false).
@@ -404,14 +410,14 @@ conda env update -f environment.yml --prune   # once / when env spec changes
 conda activate la-queta
 poetry install
 
-make run          # http://127.0.0.1:5001
+make run          # http://127.0.0.1:5001, with local testing tools (LA_QUETA_DEV_TOOLS=1)
 make test
 make seed         # after migrate
 make migrate
 
 # Equivalent long forms:
 poetry run python -m pytest
-poetry run python -m flask --app wsgi run -p 5001
+LA_QUETA_DEV_TOOLS=1 poetry run python -m flask --app wsgi run -p 5001
 poetry run python -m flask --app wsgi db upgrade
 poetry run python scripts/seed.py
 ```
