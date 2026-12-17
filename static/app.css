@@ -915,6 +915,12 @@ a.btn.btn--primary {
   color: var(--muted);
 }
 
+/* Learn tab: a tick after a lesson the card builds on, once it is done. */
+.builds-on__done {
+  color: var(--ok);
+  font-weight: 700;
+}
+
 /* Browse cards are not links: top-align the progress column, no hover cue. */
 .list-row--vocab {
   align-items: flex-start;
@@ -1259,6 +1265,24 @@ a.btn.btn--primary {
 }
 
 /* Lesson table with its own columns, such as the ser / estar forms. */
+.lesson-table__scroll {
+  overflow-x: auto;
+}
+
+.lesson-table--wide {
+  font-size: 0.875rem;
+}
+
+.lesson-table--wide th,
+.lesson-table--wide td {
+  padding-inline: 0.25rem;
+}
+
+.lesson-table--wide th {
+  font-size: 0.68rem;
+  letter-spacing: 0.02em;
+}
+
 .lesson-table__ca {
   font-weight: 600;
 }

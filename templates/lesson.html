@@ -85,8 +85,10 @@
         </table>
       {% elif section.type == 'table' %}
         {% set columns = section['columns'] %}
-        <table class="examples lesson-table">
-          <thead><tr>{% for column in columns %}<th{% if column.lang %} lang="{{ column.lang }}"{% endif %}>{{ column.label }}</th>{% endfor %}</tr></thead>
+        {# Wide tables get tighter cells, and scroll on screens too narrow for them. #}
+        <div class="lesson-table__scroll">
+        <table class="examples lesson-table{% if columns|length > 4 %} lesson-table--wide{% endif %}">
+          <thead><tr>{% for column in columns %}{% set label_lang = column.label_lang or column.lang %}<th{% if label_lang %} lang="{{ label_lang }}"{% endif %}>{{ column.label }}</th>{% endfor %}</tr></thead>
           <tbody>
             {% for row in section['rows'] %}
             <tr>
@@ -98,6 +100,7 @@
             {% endfor %}
           </tbody>
         </table>
+        </div>
       {% elif section.type == 'words' and lesson.words %}
         {% set words_heading_class = "heading-2" %}
         {% include "_lesson_words.html" %}

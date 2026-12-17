@@ -123,7 +123,7 @@ Do not add steps or headings to match the length of another lesson.
 | `text` | `content` | the idea, or a line that introduces what follows |
 | `rule` | `content` | one rule the reader should remember |
 | `examples` | `items`: `catalan`, `english`, optional `note` | Catalan sentences or words |
-| `table` | `columns`: `label`, optional `lang`; `rows` | comparing things side by side; set `lang: "ca"` on Catalan columns |
+| `table` | `columns`: `label`, optional `lang` (the cells' language, and the label's unless `label_lang` is set); `rows` | comparing things side by side; set `lang: "ca"` on Catalan columns |
 | `words` | none | where the words list goes; without it, the list is shown first |
 
 The content rules (word lists, apostrophes, ids that must never change) are in `CONTRIBUTING.md`, items 6 to 10.

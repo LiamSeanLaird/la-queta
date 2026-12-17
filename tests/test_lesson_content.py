@@ -81,18 +81,26 @@ def test_ser_vs_estar_teaches_the_idea_then_the_forms_then_the_words():
         "Meet ser and estar",
         "Each verb changes with the person",
         "Saying where something is",
-        "Ser and estar side by side",
     ]
     # No conjugated form is shown before the lesson says that the verbs change.
     start = next(i for i, s in enumerate(sections) if s.get("content") == headings[2])
     before = set(re.findall(r"\w+", _text({"sections": sections[:start]}).lower()))
     assert not before & {"soc", "ets", "és", "som", "estic", "estàs", "està", "estem"}
-    # The last two things are the full table and the words.
-    table, words = sections[-2:]
-    assert words == {"type": "words"}
-    assert [column["label"] for column in table["columns"]] == ["English", "Ser", "Estar"]
-    assert table["rows"][0] == ["to be", "ser", "estar"]
-    assert len(table["rows"]) == 7
+    # Every form in one table, one row per verb, before any example sentence.
+    forms = next(
+        i for i, s in enumerate(sections) if s["type"] == "table" and i > start
+    )
+    table = sections[forms]
+    assert [column["label"] for column in table["columns"]] == [
+        "Verb", "I am", "you are", "he/she is", "we are", "you all are", "they are"
+    ]
+    assert table["rows"] == [
+        ["ser", "soc", "ets", "és", "som", "sou", "són"],
+        ["estar", "estic", "estàs", "està", "estem", "esteu", "estan"],
+    ]
+    first_example = next(i for i, s in enumerate(sections) if s["type"] == "examples")
+    assert forms < first_example
+    assert sections[-1] == {"type": "words"}
 
 
 def test_lesson_table_rows_fill_every_column():

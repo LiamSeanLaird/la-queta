@@ -78,6 +78,7 @@ def seed_lessons(level_id: str = DEFAULT_LESSON_LEVEL_ID) -> int:
         lesson.summary = raw.get("summary") or ""
         lesson.sort_order = _lesson_sort_order(raw)
         lesson.deck_slug = raw.get("deck")
+        lesson.builds_on_json = [link["lesson"] for link in raw.get("builds_on") or []]
         sections = list(raw.get("sections") or [])
         practice = list(raw.get("practice") or [])
         # Teach surface never keeps inline exercises.

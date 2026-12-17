@@ -97,7 +97,8 @@ lessons
   words_json     -- lesson JSON `words`: [{catalan, english}], every word the test uses (nouns with their article); shown on the Learn tab and the Test intro
   practice_json  -- practice bank: multiple_choice | cloze | type_in | listen_choice | listen_type | speak
   deck_slug      -- matching vocab deck (lesson JSON `deck`), offered when practice ends
-  -- lesson JSON also has `foundation` and `builds_on` (checked by tests/test_builds_on.py); they are not stored yet, until the course map uses them
+  builds_on_json -- ids of the lessons it builds on, from lesson JSON `builds_on` (checked by tests/test_builds_on.py); shown on the Learn tab instead of the summary
+  -- lesson JSON also has `foundation`, which is not stored
 
 decks
   id PK
@@ -188,9 +189,9 @@ Goals only tick when every lesson in them is done, so a plain "0/7 goals complet
 - Cookie: Flask session; HTTP-only; `SameSite=Lax`; `SECRET_KEY`-signed; permanent ~1 year
 - Name (`handle`): 2–40 chars, unique case-insensitive. Email unique lowercased.
 - Unauthenticated API → 401; logged-in-only pages redirect to `/signin`, except public pages
-- The gate (sign-up and sign-in forms, `templates/auth.html` + `gate.js`) lives at `/signup` and `/signin` (`noindex`; logged in → `/levels`).
+- The gate (sign-up and sign-in forms, `templates/auth.html` + `gate.js`) lives at `/signup` and `/signin` (`noindex`; logged in → `/levels/a1`).
   The tabs switch in place and `replaceState` the URL between the two; old `/#signin` links are forwarded to `/signin` by a one-line script on `/`.
-  After a successful submit, `gate.js` first saves any pending logged-out completion and lands on that lesson; with nothing pending, sign-up goes to `/continue` (lesson 1 for a new account) and sign-in to `/levels`.
+  After a successful submit, `gate.js` first saves any pending logged-out completion and lands on that lesson; with nothing pending, sign-up goes to `/continue` (lesson 1 for a new account) and sign-in to `/levels/a1`.
   The blurb under the heading comes from `data-signup` / `data-signin` on `#gate-blurb`, so the template holds both texts once.
 - No OAuth / magic links / password-reset mail in v2
 
@@ -200,7 +201,7 @@ Logged-out visitors can read the landing page and every lesson; everything else 
 Public routes: `/`, `/lessons`, `/faq`, `/signup`, `/signin`, `/lessons/<id>`, `/robots.txt`, `/sitemap.xml`, `/style-guide` and `/api/health`.
 Only `/`, `/lessons`, `/faq` and `/lessons/<id>` are indexable.
 
-- Public pages: `/` is the landing page for logged-out visitors (logged in → `/levels`): the `<h1>`, one sentence, a primary "Start learning - it's free" button to `/signup` with a quiet "or try a lesson first" link to lesson 1, "How it works" in three steps, a screenshot of lesson 1's first test question, a closing sign-up button and a footer linking to `/lessons` and `/faq`.
+- Public pages: `/` is the landing page for logged-out visitors (logged in → `/levels/a1`): the `<h1>`, one sentence, a primary "Start learning - it's free" button to `/signup` with a quiet "or try a lesson first" link to lesson 1, "How it works" in three steps, a screenshot of lesson 1's first test question, a closing sign-up button and a footer linking to `/lessons` and `/faq`.
   The screenshot is a `<picture>` with a dark-mode source; `scripts/landing_screenshot.py` takes both images from the running app at 390px, so rerun it after changing the lesson or test UI.
   It has no lesson list and no FAQ, and its visible copy stays under 150 words (a test checks this).
   `/lessons` lists every A1 lesson grouped by goal (`learn_groups_for_level(user, "a1")`), with a sign-up call to action logged out and each completed lesson's best stars logged in.
@@ -220,7 +221,7 @@ Only `/`, `/lessons`, `/faq` and `/lessons/<id>` are indexable.
   Carry-over: when a logged-out visitor finishes the Test, `practice.js` stores `{lesson_id, exercises_correct, exercises_total, first_try_correct}` in `sessionStorage` (`laqueta.pendingCompletion`, this tab only).
   After register or login succeeds, `gate.js` removes the entry, reads the lesson's `completed` state, re-posts it to `POST /api/lessons/<id>/complete` (the same validation as the logged-in path), and lands on `/lessons/<id>?saved=1`, which shows "Saved to your account." when the lesson is complete.
   It adds `&finished=1` only when the lesson was not already complete before the POST.
-  No redirect target comes from the URL; without a pending entry, or if either request fails (including a network error), the gate falls back to its usual landing page (`/continue` after sign-up, `/levels` after sign-in).
+  No redirect target comes from the URL; without a pending entry, or if either request fails (including a network error), the gate falls back to its usual landing page (`/continue` after sign-up, `/levels/a1` after sign-in).
 - Unknown URLs: the app-wide 404 handler (`register_not_found` in `app/__init__.py`) returns `{"error": "Not found"}` under `/api/` and the branded, noindex `not_found.html` everywhere else.
   A logged-out visit to an unknown `/lessons/<id>` is a real 404 too, not a redirect home, which crawlers would read as a soft 404; logged in, it still redirects to `/levels`.
 - Every lesson's Learn tab ends with a course nav: previous and next lesson in plain course order (`lesson_neighbours`, which ignores progress, so the links are the same for everyone and a crawler can walk the course), plus "All lessons".
@@ -254,7 +255,7 @@ Conventions: `STYLE_GUIDE.md` §3 (layers, statuses, error shape, POST-for-actio
 
 | Method | Route | Description |
 |---|---|---|
-| GET | `/` | Public landing page (logged in → `/levels`) |
+| GET | `/` | Public landing page (logged in → `/levels/a1`) |
 | GET | `/lessons` | Public list of every A1 lesson, grouped by goal |
 | GET | `/faq` | Public FAQ with `FAQPage` JSON-LD |
 | GET | `/signup`, `/signin` | Account forms (gate, `noindex`) |

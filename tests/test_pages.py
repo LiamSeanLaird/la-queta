@@ -194,7 +194,7 @@ def test_auth_pages_redirect_when_logged_in(migrated_client):
     for path in ("/signup", "/signin"):
         response = migrated_client.get(path)
         assert response.status_code == 302
-        assert response.headers["Location"].endswith("/levels")
+        assert response.headers["Location"].endswith("/levels/a1")
 
 
 def test_brand_is_not_a_heading(migrated_client):
@@ -213,7 +213,7 @@ def test_index_redirects_when_logged_in(migrated_client):
     _register(migrated_client)
     response = migrated_client.get("/")
     assert response.status_code == 302
-    assert response.headers["Location"].endswith("/levels")
+    assert response.headers["Location"].endswith("/levels/a1")
 
 
 def test_levels_hub_renders(migrated_app, migrated_client):
