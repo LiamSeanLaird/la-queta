@@ -225,10 +225,10 @@
     {
       "id": "hr-p05",
       "kind": "cloze",
-      "prompt": "A casa ___ ha un menjador.",
-      "hint": "there is",
-      "answer": "hi",
-      "explanation": "Hi ha."
+      "prompt": "A casa ___ un menjador.",
+      "hint": "At home there is a dining room",
+      "answer": "hi ha",
+      "explanation": "Hi ha = there is / there are."
     },
     {
       "id": "hr-p06",

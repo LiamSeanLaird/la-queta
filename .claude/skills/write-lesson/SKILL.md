@@ -131,6 +131,11 @@ The content rules (word lists, apostrophes, ids that must never change) are in `
 ### The test
 
 - Each question tests a block on the map, and each block the goal depends on has a question.
+- **A blank tests what the lesson teaches.** In a fill-in question, blank the choice the lesson is about, and keep the rest of the sentence from giving it away.
+  In Ser vs Estar, 'Som ___ Barcelona.' (answer 'a') had already chosen the verb, so it tested a small word instead; 'El restaurant ___ tancat.' tests the verb.
+  Do not blank a choice the lesson says has two right answers, and do not add words the lesson tells the reader to leave out, such as 'jo'.
+  The hint translates the whole sentence, so every Catalan word around the blank is understood, and names nothing the question tests: 'my mother', not 'my (f)'.
+  Questions use the lesson's own words for things: if the lesson says 'the local health centre', the question does too.
 - Order the questions like the lesson: recognise first, then fill a blank, then type, listen and speak.
 - Typed answers forgive missing accents, so test a difference like `es` / `és` with a multiple choice question.
 - When restructuring, keep the questions unless one asks for something the lesson no longer teaches.
