@@ -3,6 +3,7 @@ from sqlalchemy.pool import StaticPool
 
 from app.config import Config
 from app.extensions import db, migrate
+from app.static_files import init_static_versions
 
 
 def create_app(config_overrides: dict | None = None) -> Flask:
@@ -31,6 +32,7 @@ def create_app(config_overrides: dict | None = None) -> Flask:
     from app.routes.health import bp as health_bp
     from app.routes.pages import bp as pages_bp
 
+    init_static_versions(application)
     application.register_blueprint(health_bp)
     application.register_blueprint(pages_bp)
     application.register_blueprint(crawl_bp)

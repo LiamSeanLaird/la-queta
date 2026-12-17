@@ -36,18 +36,20 @@
     {% endif %}
   </div>
 
-  <div class="tab-bar" role="tablist">
+  <nav class="tab-bar" aria-label="Lesson">
     <a
       class="tab-btn{% if tab == 'learn' %} is-active{% endif %}"
       href="{{ url_for('pages.lesson', lesson_id=lesson.id, tab='learn') }}"
+      {% if tab == 'learn' %}aria-current="page"{% endif %}
       >Learn</a
     >
     <a
       class="tab-btn{% if tab in ('test', 'more') %} is-active{% endif %}"
       href="{{ url_for('pages.lesson', lesson_id=lesson.id, tab='test') }}"
+      {% if tab in ('test', 'more') %}aria-current="page"{% endif %}
       >Test</a
     >
-  </div>
+  </nav>
 
   {% if tab == 'learn' %}
   {% if just_finished_level %}

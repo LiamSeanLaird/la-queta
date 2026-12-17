@@ -8,7 +8,8 @@ running app, so it always matches the real UI:
 
 The app must be running against a seeded database (see CONTRIBUTING.md). The
 script writes static/landing-test-light.png and static/landing-test-dark.png,
-both the same size, and fails without writing if the page shows a console
+both the same size, plus WebP copies at full size (2x screens) and at 390 px
+wide (1x) made with cwebp (`brew install webp`), and fails without writing if the page shows a console
 error or a failed request. Set PLAYWRIGHT_CHROMIUM to a Chromium binary if the
 version Playwright expects is not installed.
 """
@@ -16,6 +17,7 @@ version Playwright expects is not installed.
 from __future__ import annotations
 
 import argparse
+import subprocess
 import sys
 from pathlib import Path
 
@@ -92,6 +94,14 @@ def main() -> int:
         target = out_dir / f"landing-test-{scheme}.png"
         (tmp_dir / f"{scheme}.png").replace(target)
         print(target)
+        # The page serves these, with the PNG as the fallback.
+        for suffix, resize in (("", []), ("-390", ["-resize", "390", "490"])):
+            webp = out_dir / f"landing-test-{scheme}{suffix}.webp"
+            subprocess.run(
+                ["cwebp", "-quiet", "-q", "82", *resize, str(target), "-o", str(webp)],
+                check=True,
+            )
+            print(webp)
     tmp_dir.rmdir()
     return 0
 

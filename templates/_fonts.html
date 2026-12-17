@@ -1,0 +1,8 @@
+  {#- Fonts are served from here, not Google: no third-party request, and no
+      render-blocking stylesheet. The Latin files cover every Catalan letter. #}
+  <link rel="preload" href="{{ url_for('static', filename='fonts/figtree-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ url_for('static', filename='fonts/fraunces-600-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face { font-family: "Figtree"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("{{ url_for('static', filename='fonts/figtree-latin.woff2') }}") format("woff2"); }
+    @font-face { font-family: "Fraunces"; font-style: normal; font-weight: 600; font-display: swap; src: url("{{ url_for('static', filename='fonts/fraunces-600-latin.woff2') }}") format("woff2"); }
+  </style>
