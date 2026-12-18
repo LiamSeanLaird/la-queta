@@ -47,8 +47,9 @@ All 23 sitemap pages are reachable by links from the home page; every image has 
 
 ## 5. Links from other sites
 
-- [ ] **Claude:** list communities and resource lists where Catalan learners look for help (for example r/catalan, r/Barcelona, expat forums, and lists of Catalan learning resources).
-- [ ] **Claude:** draft a post for each community and a short email to each list owner, for Liam to edit.
+- [x] **Claude:** list communities and resource lists where Catalan learners look for help (for example r/catalan, r/Barcelona, expat forums, and lists of Catalan learning resources).
+- [x] **Claude:** draft a post for each community and a short email to each list owner, for Liam to edit.
+  Drafts are in `outreach.md`.
 - [ ] **Liam:** post in the communities and send the emails from his own accounts.
 - [ ] **Liam:** decide whether to do a launch post (for example Show HN or Product Hunt), and post it.
 
