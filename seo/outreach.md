@@ -1,7 +1,6 @@
 # Outreach drafts
 
 Drafts for section 5 of `PLAN.md`, for Liam to edit and post from his own accounts.
-Anything in [square brackets] is for Liam to fill in or cut, because Claude doesn't know it.
 
 Before posting in a community, read its rules (the sidebar and pinned posts).
 Search could not confirm the self-promotion rules for r/catalan or r/Barcelona.
@@ -31,7 +30,6 @@ So I built La Queta: https://la-queta.com
 - Free, and runs in the browser. You can read any lesson and take its test without an account.
 
 It teaches Central Catalan.
-[Say who checked the Catalan, if a native speaker reviewed it.]
 
 I'd really like feedback from native speakers on the Catalan, and from learners on what's confusing.
 If something is wrong, tell me and I'll fix it.
@@ -47,7 +45,6 @@ No account needed to try a lesson.
 For the basics, I built a free online course for English speakers: https://la-queta.com
 It covers A1, the first level, in 20 short lessons: the main grammar, plus the café, shops, the doctor and the town hall.
 After A1, Parla.cat (the Catalan government's online course) is free from A2 upwards.
-[Optional: one line on your own experience learning Catalan in Barcelona.]
 
 ## Facebook group post
 
@@ -65,9 +62,9 @@ Find the contact address on each page; links are in `research.md`.
 
 **Subject:** A free A1 Catalan course for your list
 
-Hi [name or team],
+Hi,
 
-I saw your list of Catalan learning resources on [page].
+I saw your list of Catalan learning resources.
 I'd like to suggest one for it: La Queta (https://la-queta.com), a free course that teaches Catalan from English, from zero to A1.
 
 - 20 short lessons, each explaining one rule in English with a short test.
@@ -79,8 +76,3 @@ It may suit learners who don't speak Spanish, since Duolingo's Catalan course is
 Thanks for considering it.
 
 Liam
-
-## Launch posts
-
-Liam to decide whether to post these (`PLAN.md`, section 5).
-Draft them once he decides.

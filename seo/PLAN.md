@@ -51,7 +51,8 @@ All 23 sitemap pages are reachable by links from the home page; every image has 
 - [x] **Claude:** draft a post for each community and a short email to each list owner, for Liam to edit.
   Drafts are in `outreach.md`.
 - [ ] **Liam:** post in the communities and send the emails from his own accounts.
-- [ ] **Liam:** decide whether to do a launch post (for example Show HN or Product Hunt), and post it.
+- [x] **Liam:** decide whether to do a launch post (for example Show HN or Product Hunt), and post it.
+  Decided (18 December 2026): no launch post for now; Liam will keep using and improving the app first.
 
 ## 6. Review the results
 
