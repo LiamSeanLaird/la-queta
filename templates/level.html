@@ -40,10 +40,10 @@
     {% endif %}
   </div>
 
-  <div class="tab-bar" role="tablist">
-    <a class="tab-btn{% if tab == 'learn' %} is-active{% endif %}" href="{{ url_for('pages.level_home', level_id=level.id) }}">Learn</a>
-    <a class="tab-btn{% if tab == 'vocab' %} is-active{% endif %}" href="{{ url_for('pages.level_home', level_id=level.id, tab='vocab') }}">Vocab</a>
-  </div>
+  <nav class="tab-bar" aria-label="Course">
+    <a class="tab-btn{% if tab == 'learn' %} is-active{% endif %}" href="{{ url_for('pages.level_home', level_id=level.id) }}"{% if tab == 'learn' %} aria-current="page"{% endif %}>Learn</a>
+    <a class="tab-btn{% if tab == 'vocab' %} is-active{% endif %}" href="{{ url_for('pages.level_home', level_id=level.id, tab='vocab') }}"{% if tab == 'vocab' %} aria-current="page"{% endif %}>Vocab</a>
+  </nav>
 
   {% if tab == 'learn' %}
     {% if learn_groups %}
