@@ -58,7 +58,7 @@ def test_lesson_page_title_and_description_helpers():
     )
     assert lesson_page_title("Food & Café").startswith("Food & café in Catalan")
     assert lesson_page_description("Say hello.") == (
-        "Say hello. A free A1 Catalan lesson with a short test, no sign-up needed."
+        "Say hello. A free A1 Catalan lesson in English, with a short test. No sign-up needed."
     )
 
 
@@ -192,7 +192,7 @@ def test_every_page_has_one_h1(migrated_app, migrated_client):
     expected = {
         "/levels": "Your A1 course",
         "/lessons": "All A1 lessons",
-        "/faq": "Questions",
+        "/faq": "Questions about learning Catalan",
         "/levels/a1": "A1 course",
         "/levels/a1/daily": "Daily vocab · A1",
         f"/lessons/{lesson_id}": None,

@@ -1,12 +1,13 @@
 # La Queta - Product Document
 
 ## Goal
-**La Queta** is free Catalan for complete beginners.
+**La Queta** is free Catalan for English speakers, starting from zero.
 It is a short, complete web course that takes someone from zero to A1: 20 grammar and topic lessons, each with a short test, plus vocab flashcard decks.
 Anyone can read every lesson and take its test without an account.
 A free account saves progress, so learners can pick up on any device.
 
-The positioning line is "Free Catalan for complete beginners", with "aprèn català" as the small Catalan accent line under the brand.
+The positioning line is "Learn Catalan from zero, in English", with "aprèn català" as the small Catalan accent line under the brand.
+The gap it fills: Duolingo teaches Catalan only from Spanish, and most free official courses start at A2 (see `seo/research.md`).
 
 ## Principles
 - **Free to use, free to run.**

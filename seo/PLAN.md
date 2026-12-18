@@ -27,10 +27,12 @@ Findings are in `research.md`.
 
 ## 3. Words on the site
 
-- [ ] **Claude:** rewrite the home page title, description, heading and intro around the target searches, on a branch for review.
-- [ ] **Claude:** add a short "who it is for" section to the home page.
-- [ ] **Claude:** add FAQ answers for the questions found in research.
-- [ ] **Claude:** review each lesson's page title and description against how people search for that topic.
+- [x] **Claude:** rewrite the home page title, description, heading and intro around the target searches, on a branch for review.
+- [x] **Claude:** add a short "who it is for" section to the home page.
+- [x] **Claude:** add FAQ answers for the questions found in research.
+- [x] **Claude:** review each lesson's page title and description against how people search for that topic.
+  Titles already follow the search pattern ("Ser vs estar in Catalan"), so they stay; descriptions now say the lesson is in English.
+  Revisit single titles with Search Console data (section 6).
 - [ ] **Liam:** review and approve the changes before they are deployed.
 
 ## 4. Technical checks
@@ -45,10 +47,12 @@ All 23 sitemap pages are reachable by links from the home page; every image has 
 
 ## 5. Links from other sites
 
-- [ ] **Claude:** list communities and resource lists where Catalan learners look for help (for example r/catalan, r/Barcelona, expat forums, and lists of Catalan learning resources).
-- [ ] **Claude:** draft a post for each community and a short email to each list owner, for Liam to edit.
+- [x] **Claude:** list communities and resource lists where Catalan learners look for help (for example r/catalan, r/Barcelona, expat forums, and lists of Catalan learning resources).
+- [x] **Claude:** draft a post for each community and a short email to each list owner, for Liam to edit.
+  Drafts are in `outreach.md`.
 - [ ] **Liam:** post in the communities and send the emails from his own accounts.
-- [ ] **Liam:** decide whether to do a launch post (for example Show HN or Product Hunt), and post it.
+- [x] **Liam:** decide whether to do a launch post (for example Show HN or Product Hunt), and post it.
+  Decided (18 December 2026): no launch post for now; Liam will keep using and improving the app first.
 
 ## 6. Review the results
 

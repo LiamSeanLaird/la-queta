@@ -83,8 +83,9 @@ def index():
     course = _course_overview()
     lessons = course["lessons"]
     description = (
-        "A short, free Catalan course that takes complete beginners from zero to "
-        f"{course['level_code']}: {len(lessons)} lessons with tests, plus vocab flashcards."
+        "A free Catalan course for English speakers, from zero to "
+        f"{course['level_code']}: {len(lessons)} short lessons explained in English, "
+        "each with a test, plus vocab flashcards. Runs in your browser."
     )
     base_url = current_app.config.get("PUBLIC_BASE_URL", "")
     return render_template(
@@ -109,7 +110,7 @@ def lessons_index():
         level_code=course["level_code"],
         page_description=(
             f"All {lesson_count} lessons of a free {course['level_code']} Catalan "
-            "course for complete beginners, grouped by goal. Each has a short test."
+            "course for English speakers, from zero, grouped by goal. Each has a short test."
         ),
         brand_href=url_for("pages.levels") if user else url_for("pages.index"),
     )
@@ -127,8 +128,9 @@ def faq():
         faq=entries,
         first_lesson=course["lessons"][0] if course["lessons"] else None,
         page_description=(
-            "Questions about La Queta, the free Catalan course for complete "
-            "beginners: cost, accounts, which Catalan it teaches and what comes next."
+            "Is Catalan hard? How is it different from Spanish? Do you need it in "
+            "Barcelona? Answers for English speakers starting Catalan, and about "
+            "La Queta, the free course."
         ),
         json_ld=[faq_json_ld(entries)],
         brand_href=url_for("pages.levels") if user else url_for("pages.index"),
@@ -255,7 +257,7 @@ def lesson_page_title(title: str) -> str:
 
 def lesson_page_description(summary: str) -> str:
     return (
-        f"{summary.strip()} A free A1 Catalan lesson with a short test, no sign-up needed."
+        f"{summary.strip()} A free A1 Catalan lesson in English, with a short test. No sign-up needed."
     )
 
 
