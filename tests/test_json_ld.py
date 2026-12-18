@@ -69,7 +69,7 @@ def test_faq_page_has_faq_json_ld(migrated_app, migrated_client):
     assert items[0]["@context"] == "https://schema.org"
     faq = _by_type(items, "FAQPage")
     questions = faq["mainEntity"]
-    assert len(questions) == 5
+    assert len(questions) == 10
     for question in questions:
         assert question["@type"] == "Question"
         assert question["name"].endswith("?")

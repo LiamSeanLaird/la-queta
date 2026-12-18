@@ -27,10 +27,12 @@ Findings are in `research.md`.
 
 ## 3. Words on the site
 
-- [ ] **Claude:** rewrite the home page title, description, heading and intro around the target searches, on a branch for review.
-- [ ] **Claude:** add a short "who it is for" section to the home page.
-- [ ] **Claude:** add FAQ answers for the questions found in research.
-- [ ] **Claude:** review each lesson's page title and description against how people search for that topic.
+- [x] **Claude:** rewrite the home page title, description, heading and intro around the target searches, on a branch for review.
+- [x] **Claude:** add a short "who it is for" section to the home page.
+- [x] **Claude:** add FAQ answers for the questions found in research.
+- [x] **Claude:** review each lesson's page title and description against how people search for that topic.
+  Titles already follow the search pattern ("Ser vs estar in Catalan"), so they stay; descriptions now say the lesson is in English.
+  Revisit single titles with Search Console data (section 6).
 - [ ] **Liam:** review and approve the changes before they are deployed.
 
 ## 4. Technical checks

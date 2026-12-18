@@ -1445,6 +1445,16 @@ a.btn.btn--primary {
   color: var(--ink);
 }
 
+/* "Who it is for": the same rhythm as the steps, without numbers. */
+.landing-points {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
 /* Screenshot of a test question, made by scripts/landing_screenshot.py. */
 .landing-shot {
   margin: 0 auto;

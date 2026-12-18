@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% set canonical_path = url_for('pages.index') %}
-{% block title %}La Queta - Free Catalan for complete beginners{% endblock %}
+{% block title %}Learn Catalan free, from English - a course from zero | La Queta{% endblock %}
 {% block og_description %}{{ page_description }}{% endblock %}
 {% block head %}
 {# Old links pointed at the sign-in form as /#signin; it now lives at /signin. #}
@@ -12,9 +12,11 @@
 {% block content %}
 <div class="stack-lg landing">
   <section class="landing-hero page-intro stack">
-    <h1 class="heading-1">Free Catalan for complete beginners</h1>
+    <h1 class="heading-1">Learn Catalan from zero, in English</h1>
     <p class="text-body">
-      La Queta is a short, free course in your browser that takes you from zero to A1, the first level of Catalan.
+      La Queta is a free Catalan course for English speakers.
+      It explains the grammar in plain English and takes you to A1, the first level of Catalan.
+      It runs in your browser, with nothing to install.
     </p>
     <div class="landing-cta stack">
       <a class="btn btn--primary" href="{{ url_for('pages.signup') }}">Start learning - it's free</a>
@@ -24,12 +26,21 @@
     </div>
   </section>
 
+  <section class="stack" aria-labelledby="for-title">
+    <h2 class="heading-2" id="for-title">Who it is for</h2>
+    <ul class="landing-points">
+      <li class="text-body"><strong>English speakers starting from zero.</strong> You don't need Spanish.</li>
+      <li class="text-body"><strong>People living in, or moving to, Catalonia.</strong> Lessons cover cafés, shops, the doctor and the town hall.</li>
+      <li class="text-body"><strong>Learners who want to know why.</strong> Each lesson explains a rule, then tests it.</li>
+    </ul>
+  </section>
+
   <section class="stack" aria-labelledby="how-title">
     <h2 class="heading-2" id="how-title">How it works</h2>
     <ol class="landing-steps">
       <li>
         <h3 class="heading-3">Learn a short lesson</h3>
-        <p class="text-body">Each lesson covers one topic and lists the words you need.</p>
+        <p class="text-body">Each lesson covers one topic and its words.</p>
       </li>
       <li>
         <h3 class="heading-3">Pass its test</h3>

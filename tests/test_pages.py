@@ -1,8 +1,8 @@
 """Multi-page HTML routes and auth redirects."""
 
+from html import unescape
 import re
 import struct
-from html import unescape
 
 from markupsafe import escape
 from sqlalchemy import select
@@ -36,15 +36,16 @@ def test_index_is_a_short_landing_page_that_leads_to_sign_up(
     response = migrated_client.get("/")
     assert response.status_code == 200
     html = response.get_data(as_text=True)
-    assert "<title>La Queta - Free Catalan for complete beginners</title>" in html
+    assert "<title>Learn Catalan free, from English - a course from zero | La Queta</title>" in html
     assert html.count("<h1") == 1
-    assert '<h1 class="heading-1">Free Catalan for complete beginners</h1>' in html
+    assert '<h1 class="heading-1">Learn Catalan from zero, in English</h1>' in html
     body = html.split("<body>", 1)[1]
     # The main call to action is sign-up, twice; lesson 1 is the quiet option.
     assert body.count(SIGN_UP_LINK) == 2
     assert 'href="/lessons/noun-gender">or try a lesson first</a>' in body
     assert body.index("Start learning") < body.index("or try a lesson first")
-    assert "How it works" in body
+    assert "Who it is for" in body
+    assert body.index("Who it is for") < body.index("How it works")
     for step in ("Learn a short lesson", "Pass its test", "Review the words each day"):
         assert step in body
     assert 'href="/signin"' in body
@@ -145,8 +146,17 @@ def test_faq_page_shows_every_question(migrated_app, migrated_client):
     assert response.status_code == 200
     html = response.get_data(as_text=True)
     assert html.count("<h1") == 1
-    for question in ("Is it free?", "Do I need an account?", "What comes after A1?"):
-        assert question in html
+    for question in (
+        "Is it free?",
+        "Do I need an account?",
+        "Do I need to know Spanish?",
+        "Does Duolingo teach Catalan from English?",
+        "Is Catalan hard to learn for English speakers?",
+        "How is Catalan different from Spanish?",
+        "Do I need Catalan in Barcelona?",
+        "Where can I learn Catalan for free after A1?",
+    ):
+        assert question in unescape(html)
     assert "The course is 20 lessons" in html
     assert SIGN_UP_LINK in html
 
@@ -159,7 +169,7 @@ def test_public_pages_render_before_content_is_seeded(migrated_client):
 def test_index_renders_before_content_is_seeded(migrated_client):
     response = migrated_client.get("/")
     assert response.status_code == 200
-    assert "Free Catalan for complete beginners" in response.get_data(as_text=True)
+    assert "Learn Catalan from zero, in English" in response.get_data(as_text=True)
 
 
 def _gate_blurb(html: str) -> str:
